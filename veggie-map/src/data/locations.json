@@ -1,0 +1,2635 @@
+[
+    {
+        "name": "(Διευθ. 25ης Μαρτίου 14)",
+        "url": "https://www.google.com/maps/place/Falafeleria/@40.5988195,22.952508,15z/data=!4m14!1m7!3m6!1s0x14a8395e74b39a6f:0x55ec93486e301d19!2sFalafeleria!8m2!3d40.5988195!4d22.952508!16s%2Fg%2F11h3gh4dgc!3m5!1s0x14a8395e74b39a6f:0x55ec93486e301d19!8m2!3d40.5988195!4d22.952508!16s%2Fg%2F11h3gh4dgc?entry=ttu",
+        "lat": 40.5988195,
+        "lng": 22.952508,
+        "page": 1
+    },
+    {
+        "name": "(Διευθ. Πλ. Αγίου Γεωργίου Ροτόντα 3)",
+        "url": "https://www.google.com/maps/place/HANDWICH/@40.6333792,22.9520577,15z/data=!4m14!1m7!3m6!1s0x14a83911221154d9:0x573b87da0ba3f8d2!2sHANDWICH!8m2!3d40.6333792!4d22.9520577!16s%2Fg%2F11qgq3brsp!3m5!1s0x14a83911221154d9:0x573b87da0ba3f8d2!8m2!3d40.6333792!4d22.9520577!16s%2Fg%2F11qgq3brsp?entry=ttu",
+        "lat": 40.6333792,
+        "lng": 22.9520577,
+        "page": 1
+    },
+    {
+        "name": "(Διευθ. Eπισκόπου κίτρους Νικολάου, 1)",
+        "url": "https://www.google.com/maps/place/OMG+in+SKG/@40.631925,22.9531294,15z/data=!4m14!1m7!3m6!1s0x14a8398c2fd4d0fb:0xe584fc23ffe1fd30!2sOMG+in+SKG!8m2!3d40.631925!4d22.9531294!16s%2Fg%2F11fn263p49!3m5!1s0x14a8398c2fd4d0fb:0xe584fc23ffe1fd30!8m2!3d40.631925!4d22.9531294!16s%2Fg%2F11fn263p49?entry=ttu",
+        "lat": 40.631925,
+        "lng": 22.9531294,
+        "page": 1
+    },
+    {
+        "name": "(Διευθ. Μπαλανου 4)",
+        "url": "https://www.google.com/maps/place/rOOTS/@40.6346627,22.9439998,15z/data=!4m14!1m7!3m6!1s0x14a83907860e8df1:0xef3ae7171dff2c53!2srOOTS!8m2!3d40.6346627!4d22.9439998!16s%2Fg%2F11bwsv4hmg!3m5!1s0x14a83907860e8df1:0xef3ae7171dff2c53!8m2!3d40.6346627!4d22.9439998!16s%2Fg%2F11bwsv4hmg?entry=ttu",
+        "lat": 40.6346627,
+        "lng": 22.9439998,
+        "page": 1
+    },
+    {
+        "name": "(Διευθ. Ολύμπου 127)",
+        "url": "https://www.google.com/maps/place/Taranto%C3%BAla/@40.6352454,22.9522468,15z/data=!4m14!1m7!3m6!1s0x14a839d8308fcebb:0x6352d172fd8e335a!2sTaranto%C3%BAla!8m2!3d40.6352454!4d22.9522468!16s%2Fg%2F11gzs1gg9h!3m5!1s0x14a839d8308fcebb:0x6352d172fd8e335a!8m2!3d40.6352454!4d22.9522468!16s%2Fg%2F11gzs1gg9h?entry=ttu",
+        "lat": 40.6352454,
+        "lng": 22.9522468,
+        "page": 1
+    },
+    {
+        "name": "(Διευθ. 25ης Μαρτίου 25)",
+        "url": "https://www.google.com/maps/place/Mammy's+Creperie/@40.5997509,22.954968,15z/data=!4m2!3m1!1s0x0:0xe5f9d6cd36e5b0e7?sa=X&ved=2ahUKEwjRlOGJxbuBAxXZRPEDHe96A-AQ_BJ6BAhQEAA&ved=2ahUKEwjRlOGJxbuBAxXZRPEDHe96A-AQ_BJ6BAhlEAg",
+        "lat": 40.5997509,
+        "lng": 22.954968,
+        "page": 1
+    },
+    {
+        "name": "(Διευθ. Καποδιστρίου)",
+        "url": "https://www.google.com/maps/place/Agora+Ouzeri/@40.6369546,22.9398486,15z/data=!4m2!3m1!1s0x0:0x47efa4f310d00e4f?sa=X&ved=2ahUKEwj9p6eg-JCBAxXPVfEDHWF9BmgQ_BJ6BAhPEAA&ved=2ahUKEwj9p6eg-JCBAxXPVfEDHWF9BmgQ_BJ6BAhrEAg",
+        "lat": 40.6369546,
+        "lng": 22.9398486,
+        "page": 1
+    },
+    {
+        "name": "(Διευθ. Μεγάλου Αλεξάνδρου 6, Μακεδονία palace)",
+        "url": "https://www.google.com/maps/place/Makedonia+Palace+Hotel/@40.6182315,22.9522209,15z/data=!4m9!3m8!1s0x14a8391e07b9e837:0xe90875eade4f6b07!5m2!4m1!1i2!8m2!3d40.6182315!4d22.9522209!16s%2Fm%2F02pncfs?entry=ttu",
+        "lat": 40.6182315,
+        "lng": 22.9522209,
+        "page": 1
+    },
+    {
+        "name": "(Διευθ. Λεωφ. Νίκης 49)",
+        "url": "https://www.google.com/maps/place/Basilico/@40.6293284,22.9447711,15z/data=!4m2!3m1!1s0x0:0x73a31c2f3eabbff1?sa=X&ved=2ahUKEwi5_YDZ-ZCBAxUrQvEDHXXnAcAQ_BJ6BAhPEAA&ved=2ahUKEwi5_YDZ-ZCBAxUrQvEDHXXnAcAQ_BJ6BAhrEAg",
+        "lat": 40.6293284,
+        "lng": 22.9447711,
+        "page": 1
+    },
+    {
+        "name": "(Διευθ. Λεωφ. Γεωργικής Σχολής, Πυλαία)",
+        "url": "https://www.google.com/maps/place/Boh%C3%A8me/@40.54681,22.9810528,15z/data=!4m2!3m1!1s0x0:0xe63f15f2fc031de8?sa=X&ved=2ahUKEwidq97c-JCBAxV1X_EDHQgKCGQQ_BJ6BAhFEAA&ved=2ahUKEwidq97c-JCBAxV1X_EDHQgKCGQQ_BJ6BAhZEAg",
+        "lat": 40.54681,
+        "lng": 22.9810528,
+        "page": 1
+    },
+    {
+        "name": "(Διευθ. Παύλου Μελά 30",
+        "url": "https://www.google.com/maps/place/Brothers+in+Law/@40.6307697,22.9476669,15z/data=!4m2!3m1!1s0x0:0xafdff0fc30fae269?sa=X&ved=2ahUKEwjlt-bF-JCBAxU4R_EDHbr-DugQ_BJ6BAhFEAA&ved=2ahUKEwjlt-bF-JCBAxU4R_EDHbr-DugQ_BJ6BAhdEAg",
+        "lat": 40.6307697,
+        "lng": 22.9476669,
+        "page": 1
+    },
+    {
+        "name": "Λεωφ. Βασιλίσσης Όλγας",
+        "url": "https://www.google.com/maps/place/Brothers+In+Law/@40.5905511,22.9591124,15z/data=!4m6!3m5!1s0x14a83f49da01ac97:0x26e282097fb3e433!8m2!3d40.5905511!4d22.9591124!16s%2Fg%2F11h5sn3rzz?entry=ttu",
+        "lat": 40.5905511,
+        "lng": 22.9591124,
+        "page": 1
+    },
+    {
+        "name": "(Διευθ. Δημητρίου Γούναρη 7)",
+        "url": "https://www.google.com/maps/place/Canteen+All+day+Bar+Restaurant/@40.6280366,22.9476987,15z/data=!4m2!3m1!1s0x0:0xbc66fde9815cb566?sa=X&ved=2ahUKEwj9_LmJ-JCBAxUYafEDHbShC5YQ_BJ6BAhSEAA&ved=2ahUKEwj9_LmJ-JCBAxUYafEDHbShC5YQ_BJ6BAhoEAg",
+        "lat": 40.6280366,
+        "lng": 22.9476987,
+        "page": 1
+    },
+    {
+        "name": "(Διευθ. Κομνηνών 10- Μητροπόλεως 23)",
+        "url": "https://www.google.com/maps/place/Clochard/@40.6335218,22.9401407,15z/data=!4m2!3m1!1s0x0:0x950c56de0b91815c?sa=X&ved=2ahUKEwiE9JS4-JCBAxUKRfEDHe6JA8IQ_BJ6BAhKEAA&ved=2ahUKEwiE9JS4-JCBAxUKRfEDHe6JA8IQ_BJ6BAhfEAg",
+        "lat": 40.6335218,
+        "lng": 22.9401407,
+        "page": 1
+    },
+    {
+        "name": "(Διευθ. Χάλκης 13, Πυλαία)",
+        "url": "https://www.google.com/maps/place/Duck/@40.560527,22.9867931,15z/data=!4m2!3m1!1s0x0:0x297acadc44e9a6c7?sa=X&ved=2ahUKEwiqmNDr-ZCBAxXNVvEDHf4OCeEQ_BJ6BAhfEAA&ved=2ahUKEwiqmNDr-ZCBAxXNVvEDHf4OCeEQ_BJ6BAhkEAg",
+        "lat": 40.560527,
+        "lng": 22.9867931,
+        "page": 1
+    },
+    {
+        "name": "(Διευθ. Επισκόπου Αμβροσίου 8, Στοά Πτολεμαίων 29)",
+        "url": "https://www.google.com/maps/place/Extravaganza/@40.6393261,22.9402427,15z/data=!4m2!3m1!1s0x0:0xcb35974abf7ec257?sa=X&ved=2ahUKEwi8gM_C-pCBAxWDRvEDHRExBNEQ_BJ6BAhUEAA&ved=2ahUKEwi8gM_C-pCBAxWDRvEDHRExBNEQ_BJ6BAhwEAg",
+        "lat": 40.6393261,
+        "lng": 22.9402427,
+        "page": 1
+    },
+    {
+        "name": "(Διευθ. Μητροπόλεως 106 & Ρωμανού)",
+        "url": "https://www.google.com/maps/place/Falafel+Taste+Middle+East/@40.6278576,22.9467549,17z/data=!3m1!4b1!4m6!3m5!1s0x14a83903c10ec37b:0x323c2cce2dbe8acc!8m2!3d40.6278536!4d22.9493298!16s%2Fg%2F11ddwxxzz8?entry=ttu",
+        "lat": 40.6278576,
+        "lng": 22.9467549,
+        "page": 1
+    },
+    {
+        "name": "(Διευθ. Μητροπόλεως 125)",
+        "url": "https://www.google.com/maps/place/Feyrouz+SKG/@40.6281997,22.946644,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8390ee06a5417:0xdcaddca8e97d765d!8m2!3d40.6281957!4d22.9492189!16s%2Fg%2F11j_1dx0yw?entry=ttu",
+        "lat": 40.6281997,
+        "lng": 22.946644,
+        "page": 1
+    },
+    {
+        "name": "(Διευθ. Αρμενόπουλου 26)",
+        "url": "https://www.google.com/maps/place/Ntangara/@40.6336284,22.9536125,15z/data=!4m2!3m1!1s0x0:0xda2740d168fb1ba?sa=X&ved=2ahUKEwiby4LHr7uBAxWjQ_EDHWk4BlsQ_BJ6BAhSEAA&ved=2ahUKEwiby4LHr7uBAxWjQ_EDHWk4BlsQ_BJ6BAhfEAg",
+        "lat": 40.6336284,
+        "lng": 22.9536125,
+        "page": 1
+    },
+    {
+        "name": "(Διευθ. Βενιζέλου 1 Πανόραμα)",
+        "url": "https://www.google.com/maps/place/kai%E2%80%A2ros/@40.590662,23.0369691,15z/data=!4m2!3m1!1s0x0:0x5cd4d58bbebe6681?sa=X&ved=2ahUKEwj5xdu4sruBAxUH1wIHHfAUBqUQ_BJ6BAhHEAA&ved=2ahUKEwj5xdu4sruBAxUH1wIHHfAUBqUQ_BJ6BAhVEAg",
+        "lat": 40.590662,
+        "lng": 23.0369691,
+        "page": 1
+    },
+    {
+        "name": "(Διευθ. Κατούνη 9)",
+        "url": "https://www.google.com/maps/place/Kazaviti+Thessaloniki/@40.634891,22.9374251,15z/data=!4m2!3m1!1s0x0:0x10741631efb8938d?sa=X&ved=2ahUKEwj_kPvYr7uBAxUF6aQKHVZCDSwQ_BJ6BAhUEAA&ved=2ahUKEwj_kPvYr7uBAxUF6aQKHVZCDSwQ_BJ6BAhiEAg",
+        "lat": 40.634891,
+        "lng": 22.9374251,
+        "page": 1
+    },
+    {
+        "name": "(Διευθ. Αποθήκη Β2 Α' Προβλήτα Λιμένα)",
+        "url": "https://www.google.com/maps/place/Kitchen+Bar/@40.6320286,22.9355153,15z/data=!4m6!3m5!1s0x14a8390bfc25bdfb:0x1394ec7e433b230a!8m2!3d40.6320286!4d22.9355153!16s%2Fg%2F1pyqpqd2m?entry=ttu",
+        "lat": 40.6320286,
+        "lng": 22.9355153,
+        "page": 1
+    },
+    {
+        "name": "(Διευθ. Ολύμπου 15)",
+        "url": "https://www.google.com/maps/place/KORU+INSPIRED+CUISINE/@40.6419074,22.9391251,15z/data=!4m2!3m1!1s0x0:0xbbb0ec2fbc5fcbeb?sa=X&ved=2ahUKEwjpsI2z-pCBAxVPRPEDHSQ-DRMQ_BJ6BAhUEAA&ved=2ahUKEwjpsI2z-pCBAxVPRPEDHSQ-DRMQ_BJ6BAhoEAg",
+        "lat": 40.6419074,
+        "lng": 22.9391251,
+        "page": 1
+    },
+    {
+        "name": "(Διευθ. Τυρολοης 38)",
+        "url": "https://www.google.com/maps/place/Kritamos+Meze-Bar/@40.6140931,22.9747388,15z/data=!4m14!1m7!3m6!1s0x14a839cd91ded0e9:0xfda6916f68330a7!2sKritamos+Meze-Bar!8m2!3d40.6140931!4d22.9747388!16s%2Fg%2F11kcdh9hxx!3m5!1s0x14a839cd91ded0e9:0xfda6916f68330a7!8m2!3d40.6140931!4d22.9747388!16s%2Fg%2F11kcdh9hxx?entry=ttu",
+        "lat": 40.6140931,
+        "lng": 22.9747388,
+        "page": 1
+    },
+    {
+        "name": "(Διευθ. Φιλίππου 17)",
+        "url": "https://www.google.com/maps/place/L'Albero/@40.6387408,22.9429489,15z/data=!4m2!3m1!1s0x0:0xc962db16134342df?sa=X&ved=2ahUKEwiwpMnjsbuBAxVGs6QKHaj2CUsQ_BJ6BAhQEAA&ved=2ahUKEwiwpMnjsbuBAxVGs6QKHaj2CUsQ_BJ6BAhkEAg",
+        "lat": 40.6387408,
+        "lng": 22.9429489,
+        "page": 1
+    },
+    {
+        "name": "(Διευθ. Θεμιστοκλή Σοφούλη 111, Καλαμαρία)",
+        "url": "https://www.google.com/maps/place/Marrone+Restaurant/@40.5875153,22.9429411,15z/data=!4m14!1m7!3m6!1s0x14a83f18999b6105:0x7e844f6bcd3aa71d!2sMarrone+Restaurant!8m2!3d40.5875153!4d22.9429411!16s%2Fg%2F11hm5kgfr3!3m5!1s0x14a83f18999b6105:0x7e844f6bcd3aa71d!8m2!3d40.5875153!4d22.9429411!16s%2Fg%2F11hm5kgfr3?entry=ttu",
+        "lat": 40.5875153,
+        "lng": 22.9429411,
+        "page": 1
+    },
+    {
+        "name": "(Διευθ. Δημητρίου Γούναρη 5)",
+        "url": "https://www.google.com/maps/place/Merry+Berry+Health+Bar/@40.6279277,22.9448922,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8397b2fa247d7:0x9135186324f1c7ff!8m2!3d40.6279237!4d22.9474671!16s%2Fg%2F11qh4wtprm?entry=ttu",
+        "lat": 40.6279277,
+        "lng": 22.9448922,
+        "page": 1
+    },
+    {
+        "name": "(Διευθ. Φιλικής εταιρίας 1)",
+        "url": "https://www.google.com/maps/place/Ov%C3%A1l/@40.6271795,22.9490318,15z/data=!4m2!3m1!1s0x0:0x22df9a3be8c89fdb?sa=X&ved=2ahUKEwj_mr2W-5CBAxXRRfEDHaxPD8kQ_BJ6BAhHEAA&ved=2ahUKEwj_mr2W-5CBAxXRRfEDHaxPD8kQ_BJ6BAhqEAg",
+        "lat": 40.6271795,
+        "lng": 22.9490318,
+        "page": 1
+    },
+    {
+        "name": "(Διευθ. 25ης Μαρτίου 13)",
+        "url": "https://www.google.com/maps/place/Padella/@40.5990175,22.9497539,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8390680024b35:0x35ea4e9a368607b4!8m2!3d40.5990135!4d22.9523288!16s%2Fg%2F11qnfw8nfn?entry=ttu",
+        "lat": 40.5990175,
+        "lng": 22.9497539,
+        "page": 1
+    },
+    {
+        "name": "(Διευθ. Λεωφ.Νίκης 55)",
+        "url": "https://www.google.com/maps/place/Pepper+%26+Backroom/@40.6289847,22.9454124,15z/data=!4m14!1m7!3m6!1s0x14a83904309bd21b:0xff06e81de8b2470f!2sPepper+%26+Backroom!8m2!3d40.6289847!4d22.9454124!16s%2Fg%2F11h9x3r_7_!3m5!1s0x14a83904309bd21b:0xff06e81de8b2470f!8m2!3d40.6289847!4d22.9454124!16s%2Fg%2F11h9x3r_7_?entry=ttu",
+        "lat": 40.6289847,
+        "lng": 22.9454124,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Αλεξάνδρας Παπαδοπούλου 70, Τσινάρι)",
+        "url": "https://www.google.com/maps/place/Rediviva+Cucina+Povera/@40.6431863,22.947452,15z/data=!4m2!3m1!1s0x0:0x19271476d645f28d?sa=X&ved=2ahUKEwiUi_CT-JCBAxWeSvEDHYYNBvUQ_BJ6BAhOEAA&ved=2ahUKEwiUi_CT-JCBAxWeSvEDHYYNBvUQ_BJ6BAhwEAg",
+        "lat": 40.6431863,
+        "lng": 22.947452,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Αρμενοπούλου 27)",
+        "url": "https://www.google.com/maps/place/Rosticceria+di+Salonicco/@40.6335875,22.9540655,15z/data=!4m6!3m5!1s0x14a838554f25d9cb:0xe6b48d9878fa695f!8m2!3d40.6335875!4d22.9540655!16s%2Fg%2F11c2l9781c?entry=ttu",
+        "lat": 40.6335875,
+        "lng": 22.9540655,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Γεωργίου Θεοχάρη 5-7)",
+        "url": "https://www.google.com/maps/place/Rubik's+Superfood+%26+Coffee/@40.6288408,22.9498414,15z/data=!4m2!3m1!1s0x0:0x46e07a081df7ca78?sa=X&ved=2ahUKEwiehsnX2t6BAxUJgP0HHZwNCMwQ_BJ6BAgUEAA&ved=2ahUKEwiehsnX2t6BAxUJgP0HHZwNCMwQ_BJ6BAg2EAg",
+        "lat": 40.6288408,
+        "lng": 22.9498414,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Αργοναυτών 2, Καλαμαριά)",
+        "url": "https://www.google.com/maps/place/SHARK+Bar+%7C+Restaurant+-+Thessaloniki/@40.5911847,22.9465194,15z/data=!4m2!3m1!1s0x0:0xe65215fd428eeac9?sa=X&ved=2ahUKEwiDs-Sy-5CBAxU7SfEDHZ4yCCkQ_BJ6BAg5EAA&ved=2ahUKEwiDs-Sy-5CBAxU7SfEDHZ4yCCkQ_BJ6BAhTEAg",
+        "lat": 40.5911847,
+        "lng": 22.9465194,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Αγίου Μηνά 3)",
+        "url": "https://www.google.com/maps/place/%CE%91%CE%BA%CE%B1%CE%B4%CE%B7%CE%BC%CE%AF%CE%B1+art+restaurant/@40.6358607,22.9386,15z/data=!4m2!3m1!1s0x0:0x8a53c04c677556bc?sa=X&ved=2ahUKEwi18s6VsruBAxXAQ_EDHfLBA7cQ_BJ6BAhVEAA&ved=2ahUKEwi18s6VsruBAxXAQ_EDHfLBA7cQ_BJ6BAhpEAg",
+        "lat": 40.6358607,
+        "lng": 22.9386,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Κατούνη 11)",
+        "url": "https://www.google.com/maps/place/%CE%86%CE%BA%CF%81%CE%B1%CF%84%CE%BF%CF%82+%CE%9F%CE%AF%CE%BD%CE%BF%CF%82+-+Akratos+Oinos/@40.6350156,22.9374977,15z/data=!4m14!1m7!3m6!1s0x14a83987f0e0dd57:0x4b74e7694828374e!2zzobOus-BzrHPhM6_z4Igzp_Or869zr_PgiAtIEFrcmF0b3MgT2lub3M!8m2!3d40.6350156!4d22.9374977!16s%2Fg%2F11fk1k7m49!3m5!1s0x14a83987f0e0dd57:0x4b74e7694828374e!8m2!3d40.6350156!4d22.9374977!16s%2Fg%2F11fk1k7m49?entry=ttu",
+        "lat": 40.6350156,
+        "lng": 22.9374977,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Τελόγλειο, Αγίου Δημητρίου 159Α)",
+        "url": "https://www.google.com/maps/place/EnfantG%C3%A2t%C3%A9+in+Guadeloupe/@40.6324396,22.9605932,15z/data=!4m2!3m1!1s0x0:0x8b29aee8bd9f7bc4?sa=X&ved=2ahUKEwjug6-s-JCBAxU5a_EDHRtjD-4Q_BJ6BAhPEAA&ved=2ahUKEwjug6-s-JCBAxU5a_EDHRtjD-4Q_BJ6BAhjEAg",
+        "lat": 40.6324396,
+        "lng": 22.9605932,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Επταπυργίου 163, Συκιές)",
+        "url": "https://www.google.com/maps/place/Apenanti+ap'+ta+kastra/@40.6447351,22.9632877,15z/data=!4m6!3m5!1s0x14a8397232329231:0x2bd7a2dbda9df5d9!8m2!3d40.6447351!4d22.9632877!16s%2Fg%2F11kgcnw2q0?entry=ttu",
+        "lat": 40.6447351,
+        "lng": 22.9632877,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Απελλού 6, πλατεία Ναυαρίνου)",
+        "url": "https://www.google.com/maps/place/Argophage%C3%ADo/@40.6311324,22.9496198,15z/data=!4m2!3m1!1s0x0:0xecd2878a7fa0bb15?sa=X&ved=2ahUKEwij9fWn-pCBAxUOVPEDHcQbC4MQ_BJ6BAhTEAA&ved=2ahUKEwij9fWn-pCBAxUOVPEDHcQbC4MQ_BJ6BAhhEAg",
+        "lat": 40.6311324,
+        "lng": 22.9496198,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Ολύμπου 5)",
+        "url": "https://www.google.com/maps/place/aspro+dentro/@40.6423842,22.9383122,17z/data=!3m1!4b1!4m6!3m5!1s0x14a83954e95cc4f3:0x60aeda31c2920d5f!8m2!3d40.6423842!4d22.9383122!16s%2Fg%2F11j8hvbkrs?entry=ttu",
+        "lat": 40.6423842,
+        "lng": 22.9383122,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Απόλλωνος 4)",
+        "url": "https://www.google.com/maps/place/%CE%92%CF%81%CE%B5%CE%B3%CE%BC%CE%AD%CE%BD%CE%B7+%CE%93%CE%AC%CF%84%CE%B1/@40.6053021,22.9745079,15z/data=!4m2!3m1!1s0x0:0xe4f27155ae1c6932?sa=X&ved=2ahUKEwim_u7GsLuBAxWNjKQKHR5sC58Q_BJ6BAhSEAA&ved=2ahUKEwim_u7GsLuBAxWNjKQKHR5sC58Q_BJ6BAhnEAg",
+        "lat": 40.6053021,
+        "lng": 22.9745079,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Αιγαίου 2)",
+        "url": "https://www.google.com/maps/place/%CE%95%CE%BC%CF%80%CE%BF%CF%81%CE%B9%CE%BA%CF%8C%CE%BD/@40.591533,22.9632673,15z/data=!4m14!1m7!3m6!1s0x14a83f2d3ab670fd:0x1c51ff6a2d52d59!2zzpXOvM-Azr_Pgc65zrrPjM69!8m2!3d40.591533!4d22.9632673!16s%2Fg%2F11c6f17_py!3m5!1s0x14a83f2d3ab670fd:0x1c51ff6a2d52d59!8m2!3d40.591533!4d22.9632673!16s%2Fg%2F11c6f17_py?entry=ttu",
+        "lat": 40.591533,
+        "lng": 22.9632673,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Παύλου Μελά 42)",
+        "url": "https://www.google.com/maps/place/ERGON+Agora/@40.6318715,22.9473512,15z/data=!4m2!3m1!1s0x0:0xa1cbf461f2341a61?sa=X&ved=2ahUKEwiErt3x-JCBAxUGbvEDHUPiAf4Q_BJ6BAhaEAA&ved=2ahUKEwiErt3x-JCBAxUGbvEDHUPiAf4Q_BJ6BAhwEAg",
+        "lat": 40.6318715,
+        "lng": 22.9473512,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Γεωργικής Σχολής 50, Πυλαία)",
+        "url": "https://www.google.com/maps/place/ERGON+Agora+(East)/@40.558444,22.976005,15z/data=!4m14!1m7!3m6!1s0x14a83f0eb81efd3b:0xc9878e96f7cb63dc!2sERGON+Agora+(East)!8m2!3d40.558444!4d22.976005!16s%2Fg%2F11r3wx5697!3m5!1s0x14a83f0eb81efd3b:0xc9878e96f7cb63dc!8m2!3d40.558444!4d22.976005!16s%2Fg%2F11r3wx5697?entry=ttu",
+        "lat": 40.558444,
+        "lng": 22.976005,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Κατούνη 5)",
+        "url": "https://www.google.com/maps/place/Zithos/@40.6344125,22.936599,15z/data=!4m2!3m1!1s0x0:0xfcc7978aa268758d?sa=X&ved=2ahUKEwi98tmO-ZCBAxVmVvEDHfBZCjMQ_BJ6BAhZEAA&ved=2ahUKEwi98tmO-ZCBAxVmVvEDHfBZCjMQ_BJ6BAhqEAg",
+        "lat": 40.6344125,
+        "lng": 22.936599,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Στρατηγού Τσιρογιάννη 9)",
+        "url": "https://www.google.com/maps/place/DOR%C3%89+ZYTHOS/@40.6273292,22.9440125,17z/data=!3m1!4b1!4m9!3m8!1s0x14a839039823997b:0x96976e6b2f81f680!5m2!4m1!1i2!8m2!3d40.6273252!4d22.9488834!16s%2Fg%2F11bw82lc64?entry=ttu",
+        "lat": 40.6273292,
+        "lng": 22.9440125,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Καρύπη 28)",
+        "url": "https://www.google.com/maps/place/The+Rouga/@40.6364047,22.940567,15z/data=!4m2!3m1!1s0x0:0x7163880a30160a2a?sa=X&ved=2ahUKEwi6uYzs-pCBAxUXVfEDHSDLAKUQ_BJ6BAhYEAA&ved=2ahUKEwi6uYzs-pCBAxUXVfEDHSDLAKUQ_BJ6BAhpEAg",
+        "lat": 40.6364047,
+        "lng": 22.940567,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Τάσκου Παπαγεωργίου 4)",
+        "url": "https://www.google.com/maps/place/Kanoula/@40.6390006,22.9452289,15z/data=!4m2!3m1!1s0x0:0x7edc4b2b9240122b?sa=X&ved=2ahUKEwjO_t7m95CBAxVthv0HHWuEBZkQ_BJ6BAhUEAA&ved=2ahUKEwjO_t7m95CBAxVthv0HHWuEBZkQ_BJ6BAhzEAg",
+        "lat": 40.6390006,
+        "lng": 22.9452289,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Πατριάρχου Ιωακείμ 26)",
+        "url": "https://www.google.com/maps/place/%CE%9A%CE%B9%CE%B2%CF%89%CF%84%CF%8C%CF%82+%CF%84%CF%89%CE%BD+%CE%93%CE%B5%CF%8D%CF%83%CE%B5%CF%89%CE%BD/@40.6330573,22.9517392,15z/data=!4m2!3m1!1s0x0:0x478d4af679682b99?sa=X&ved=2ahUKEwjBqeyksbuBAxWBa_EDHY4vCg8Q_BJ6BAhcEAA&ved=2ahUKEwjBqeyksbuBAxWBa_EDHY4vCg8Q_BJ6BAhzEAg",
+        "lat": 40.6330573,
+        "lng": 22.9517392,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Ολύμπου 89)",
+        "url": "https://www.google.com/maps/place/%CE%9A%CE%B9%CF%84%CF%82+%CE%BA%CE%B1%CE%B9+%CF%83%E2%80%99+%CE%AD%CF%86%CE%B1%CE%B3%CE%B1.../@40.6373759,22.9479864,15z/data=!4m14!1m7!3m6!1s0x14a839abdc23d253:0xfc3d29407a623477!2zzprOuc-Ez4IgzrrOsc65IM-D4oCZIM6tz4bOsc6zzrEuLi4!8m2!3d40.6373759!4d22.9479864!16s%2Fg%2F11bx45j4kp!3m5!1s0x14a839abdc23d253:0xfc3d29407a623477!8m2!3d40.6373759!4d22.9479864!16s%2Fg%2F11bx45j4kp?entry=ttu",
+        "lat": 40.6373759,
+        "lng": 22.9479864,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Κατούνη 4)",
+        "url": "https://www.google.com/maps/place/Loupino+Restaurant/@40.6342074,22.9370154,15z/data=!4m2!3m1!1s0x0:0xd94540429ea11682?sa=X&ved=2ahUKEwj4y-b1-pCBAxVURvEDHX-CAqoQ_BJ6BAhTEAA&ved=2ahUKEwj4y-b1-pCBAxVURvEDHX-CAqoQ_BJ6BAhvEAg",
+        "lat": 40.6342074,
+        "lng": 22.9370154,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Φράγκων 3)",
+        "url": "https://www.google.com/maps/place/Maitr+%26+Margarita/@40.6386572,22.9349987,15z/data=!4m14!1m7!3m6!1s0x14a839a76acd4fed:0xdcde864d373a3fb1!2sMaitr+%26+Margarita!8m2!3d40.6386572!4d22.9349987!16s%2Fg%2F11clv_3tdl!3m5!1s0x14a839a76acd4fed:0xdcde864d373a3fb1!8m2!3d40.6386572!4d22.9349987!16s%2Fg%2F11clv_3tdl?entry=ttu",
+        "lat": 40.6386572,
+        "lng": 22.9349987,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Ίωνος Δραγούμη 3)",
+        "url": "https://www.google.com/maps/place/Mamalouka/@40.6341057,22.9375294,15z/data=!4m2!3m1!1s0x0:0xc9e1c9bf9f5df170?sa=X&ved=2ahUKEwjCppnn-JCBAxUcXfEDHQWtDJgQ_BJ6BAhQEAA&ved=2ahUKEwjCppnn-JCBAxUcXfEDHQWtDJgQ_BJ6BAhrEAg",
+        "lat": 40.6341057,
+        "lng": 22.9375294,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Κων/νου Καραμανλή 2, Κορδελιό)",
+        "url": "https://www.google.com/maps/place/Meze+Meze/@40.6641663,22.8962238,15z/data=!4m6!3m5!1s0x14a83a1861cbf327:0xdb1d253da8b78dd1!8m2!3d40.6641663!4d22.8962238!16s%2Fg%2F11b6ss6qmc?entry=ttu",
+        "lat": 40.6641663,
+        "lng": 22.8962238,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Καποδιστρίου 9)",
+        "url": "https://www.google.com/maps/place/Mpakal+by+Elia+Lemoni/@40.6372946,22.9401522,15z/data=!4m2!3m1!1s0x0:0x8de604f24dba564c?sa=X&ved=2ahUKEwizldPi-ZCBAxVHVfEDHbiuBQ4Q_BJ6BAhSEAA&ved=2ahUKEwizldPi-ZCBAxVHVfEDHbiuBQ4Q_BJ6BAhuEAg",
+        "lat": 40.6372946,
+        "lng": 22.9401522,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Κατούνη 21)",
+        "url": "https://www.google.com/maps/place/NEGROPONTE+%CE%9C%CE%95%CE%96%CE%95%CE%94%CE%9F%CE%A0%CE%A9%CE%9B%CE%95%CE%99%CE%9F+%CE%98%CE%95%CE%A3%CE%A3%CE%91%CE%9B%CE%9F%CE%9D%CE%99%CE%9A%CE%97/@40.6354382,22.9377275,15z/data=!4m2!3m1!1s0x0:0x5a9c4f0a35a22ef2?sa=X&ved=2ahUKEwjo96PusLuBAxWI1wIHHWIFDnQQ_BJ6BAhXEAA&ved=2ahUKEwjo96PusLuBAxWI1wIHHWIFDnQQ_BJ6BAhmEAg",
+        "lat": 40.6354382,
+        "lng": 22.9377275,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Θερμαϊκού 23, Καλαμαριά)",
+        "url": "https://www.google.com/maps/place/Nikiforos/@40.5885124,22.9566868,15z/data=!4m6!3m5!1s0x14a83f2978e15bcf:0x69a553d892867e4e!8m2!3d40.5885124!4d22.9566868!16s%2Fg%2F11b7lmxt49?entry=ttu",
+        "lat": 40.5885124,
+        "lng": 22.9566868,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Ελ. Βενιζέλου 56)",
+        "url": "https://www.google.com/maps/place/%CE%9F+%CE%9B%CE%BF%CF%85%CF%84%CF%81%CF%8C%CF%82/@40.6384185,22.9429073,15z/data=!4m2!3m1!1s0x0:0xe91a83d0cd8c1cc7?sa=X&ved=2ahUKEwi_of35sbuBAxUfQvEDHYtWAzgQ_BJ6BAhTEAA&ved=2ahUKEwi_of35sbuBAxUfQvEDHYtWAzgQ_BJ6BAhqEAg",
+        "lat": 40.6384185,
+        "lng": 22.9429073,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Λεωφ. Νίκης 5)",
+        "url": "https://www.google.com/maps/place/Olympos+Naoussa/@40.6330983,22.9386473,15z/data=!4m2!3m1!1s0x0:0xd08ed9da9184d745?sa=X&ved=2ahUKEwiWspjIsbuBAxUJVfEDHZxtBP8Q_BJ6BAhUEAA&ved=2ahUKEwiWspjIsbuBAxUJVfEDHZxtBP8Q_BJ6BAhyEAg",
+        "lat": 40.6330983,
+        "lng": 22.9386473,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Κολοκοτρώνη 13, Σταυρούπολη)",
+        "url": "https://www.google.com/maps/place/Porta+Anihti/@40.6577764,22.9329309,15z/data=!4m2!3m1!1s0x0:0x20c03671666a8c8f?sa=X&ved=2ahUKEwjY-pjF-ZCBAxXCSPEDHUHKAUQQ_BJ6BAhQEAA&ved=2ahUKEwjY-pjF-ZCBAxXCSPEDHUHKAUQQ_BJ6BAhnEAg",
+        "lat": 40.6577764,
+        "lng": 22.9329309,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Φράγκων 2)",
+        "url": "https://www.google.com/maps/place/Sebriko/@40.6384237,22.9345439,15z/data=!4m6!3m5!1s0x14a839a0ce3d14cd:0xe91ff0964b51acd4!8m2!3d40.6384237!4d22.9345439!16s%2Fg%2F11bydjzyk1?entry=ttu",
+        "lat": 40.6384237,
+        "lng": 22.9345439,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Καποδιστρίου 7)",
+        "url": "https://www.google.com/maps/place/%CE%A4%CE%B1+%CE%A4%CF%81%CE%AF%CE%B1+%CE%93%CE%BF%CF%85%CF%81%CE%BF%CF%85%CE%BD%CE%AC%CE%BA%CE%B9%CE%B1,+Three+Little+Pigs/@40.637102,22.939976,15z/data=!4m2!3m1!1s0x0:0xdf43da9177cccb45?sa=X&ved=2ahUKEwiPnv_N-pCBAxUZRvEDHSUpDFEQ_BJ6BAhREAA&ved=2ahUKEwiPnv_N-pCBAxUZRvEDHSUpDFEQ_BJ6BAhlEAg",
+        "lat": 40.637102,
+        "lng": 22.939976,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Απέλλου 4)",
+        "url": "https://www.google.com/maps/place/The+Heavy+Melon+-+To+vari+peponi/@40.6309584,22.9469417,17z/data=!3m1!4b1!4m6!3m5!1s0x14a839011ea85c59:0x84d88dbb1a4455b0!8m2!3d40.6309544!4d22.9495166!16s%2Fg%2F12hk3vrrs?entry=ttu",
+        "lat": 40.6309584,
+        "lng": 22.9469417,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Καλλαρη 9)",
+        "url": "https://www.google.com/maps/place/The+Greek/@40.6283303,22.9473519,15z/data=!4m2!3m1!1s0x0:0xaaf699654b74f050?sa=X&ved=2ahUKEwj3rqPX-pCBAxVFRvEDHUipDVgQ_BJ6BAhXEAA&ved=2ahUKEwj3rqPX-pCBAxVFRvEDHUipDVgQ_BJ6BAhuEAg",
+        "lat": 40.6283303,
+        "lng": 22.9473519,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Θεμιστοκλή Σοφούλη 57)",
+        "url": "https://www.google.com/maps/place/To+Manitari/@40.5922596,22.949548,15z/data=!4m2!3m1!1s0x0:0xb8e2b247ab0557bb?sa=X&ved=2ahUKEwiOouPP-ZCBAxX2RvEDHcb5DmYQ_BJ6BAhJEAA&ved=2ahUKEwiOouPP-ZCBAxX2RvEDHcb5DmYQ_BJ6BAhoEAg",
+        "lat": 40.5922596,
+        "lng": 22.949548,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Στεργίου Πολυδώρου 1)",
+        "url": "https://www.google.com/maps/place/Wall+by+Wall/@40.6427839,22.9527089,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8384d6868a4a9:0x5ab7719fad012e1b!8m2!3d40.6427799!4d22.9552838!16s%2Fg%2F1hdz69vt2?entry=ttu",
+        "lat": 40.6427839,
+        "lng": 22.9527089,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Θεμιστοκλή Σοφούλη 71, Καλαμαριά)",
+        "url": "https://www.google.com/maps/place/Halaro/@40.5906295,22.9473102,15z/data=!4m2!3m1!1s0x0:0xb3f445d5feb8e904?sa=X&ved=2ahUKEwj2gPSo-5CBAxXvRvEDHepCAiIQ_BJ6BAheEAA&ved=2ahUKEwj2gPSo-5CBAxXvRvEDHepCAiIQ_BJ6BAhwEAg",
+        "lat": 40.5906295,
+        "lng": 22.9473102,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Δόξης 4)",
+        "url": "https://www.google.com/maps/place/Charoupi/@40.6353082,22.9358496,15z/data=!4m2!3m1!1s0x0:0x14e6873692c9769e?sa=X&ved=2ahUKEwjRvpnApbuBAxWp3wIHHY9hBrwQ_BJ6BAhYEAA&ved=2ahUKEwjRvpnApbuBAxWp3wIHHY9hBrwQ_BJ6BAhpEAg",
+        "lat": 40.6353082,
+        "lng": 22.9358496,
+        "page": 2
+    },
+    {
+        "name": "(Διευθ. Πλατεία Νεομαρτύρος Γεωργίου 17)",
+        "url": "https://www.google.com/maps/place/Balsamico/@39.6703182,20.8574951,15z/data=!4m6!3m5!1s0x135be832e4992563:0x185a7cbad969a021!8m2!3d39.6703182!4d20.8574951!16s%2Fg%2F12hlkhmrv?entry=ttu",
+        "lat": 39.6703182,
+        "lng": 20.8574951,
+        "page": 3
+    },
+    {
+        "name": "(Διευθ. Μητροπόλεως 1 & Αβέρωφ 36)",
+        "url": "https://www.google.com/maps/place/Burger+Home/@39.6686622,20.856585,15z/data=!4m2!3m1!1s0x0:0xe030acf4da68ff5d?sa=X&ved=2ahUKEwi26e6S_N6BAxV8YPEDHVAQA8AQ_BJ6BAgWEAA&ved=2ahUKEwi26e6S_N6BAxV8YPEDHVAQA8AQ_BJ6BAg5EAg",
+        "lat": 39.6686622,
+        "lng": 20.856585,
+        "page": 3
+    },
+    {
+        "name": "(Διευθ. Κ. Παπούλια & Ίκκου)",
+        "url": "https://www.google.com/maps/place/Du+Sel+Restaurant/@39.6581079,20.8622061,15z/data=!4m6!3m5!1s0x135be84968e4facf:0xd86218059724dbe1!8m2!3d39.6581079!4d20.8622061!16s%2Fg%2F11f54m7nn7?entry=ttu",
+        "lat": 39.6581079,
+        "lng": 20.8622061,
+        "page": 3
+    },
+    {
+        "name": "(Διευθ. Πλατεία Νεομάρτυρος Γεωργίου 1)",
+        "url": "https://www.google.com/maps/place/Miam+Miam+%CE%A4%CE%BF+%CE%9C%CE%B1%CE%BA%CE%B1%CF%81%CE%BF%CE%BD%CE%B1%CE%B4%CE%B9%CE%BA%CE%BF/@39.6697616,20.8575134,15z/data=!4m2!3m1!1s0x0:0x64b0989026f4203c?sa=X&ved=2ahUKEwj5sKjY8t6BAxX1VvEDHe7gDIgQ_BJ6BAhBEAA&ved=2ahUKEwj5sKjY8t6BAxX1VvEDHe7gDIgQ_BJ6BAheEAg",
+        "lat": 39.6697616,
+        "lng": 20.8575134,
+        "page": 3
+    },
+    {
+        "name": "(Διευθ. Πάροδος Εθνικής Αντιστάσεως 2)",
+        "url": "https://www.google.com/maps/place/No+ties/@39.6684922,20.8586867,15z/data=!4m6!3m5!1s0x135be9ddff9ee557:0xaabedcb4c86bd910!8m2!3d39.6684922!4d20.8586867!16s%2Fg%2F11rhyvsqqm?entry=ttu",
+        "lat": 39.6684922,
+        "lng": 20.8586867,
+        "page": 3
+    },
+    {
+        "name": "(Διευθ. Διονυσίου Φιλοσόφου 6)",
+        "url": "https://www.google.com/maps/place/Spuntino/@39.6738863,20.8589437,15z/data=!4m2!3m1!1s0x0:0x8411f967a7f7e9ef?sa=X&ved=2ahUKEwjdx_r58d6BAxUYhv0HHeGsBJcQ_BJ6BAgSEAA&ved=2ahUKEwjdx_r58d6BAxUYhv0HHeGsBJcQ_BJ6BAgqEAg",
+        "lat": 39.6738863,
+        "lng": 20.8589437,
+        "page": 3
+    },
+    {
+        "name": "(Διευθ. Πέραμα)",
+        "url": "https://www.google.com/maps/place/%CE%93%CE%95%CE%A5%CE%9F%CE%9C%CE%91%CE%99%E2%80%A6%CE%9C%CE%91%CE%93%CE%95%CE%A5%CE%9F%CE%9C%CE%91%CE%99/@39.6904429,20.8448033,15z/data=!4m2!3m1!1s0x0:0x9a2a216daa693086?sa=X&ved=2ahUKEwjcgab9-96BAxXGg_0HHUJxBAcQ_BJ6BAgTEAA&ved=2ahUKEwjcgab9-96BAxXGg_0HHUJxBAcQ_BJ6BAg8EAg",
+        "lat": 39.6904429,
+        "lng": 20.8448033,
+        "page": 3
+    },
+    {
+        "name": "(Διευθ. Καπετάν Λεπενιώτη 10)",
+        "url": "https://www.google.com/maps/place/Drosia+Restaurant/@39.6630312,20.8373454,17z/data=!3m1!4b1!4m6!3m5!1s0x135be9124544aaff:0xa3fb486da1e2a197!8m2!3d39.6630312!4d20.8399203!16s%2Fg%2F11nxclk1cy?entry=ttu",
+        "lat": 39.6630312,
+        "lng": 20.8373454,
+        "page": 3
+    },
+    {
+        "name": "(Διευθ. Γαριβάλδη 33)",
+        "url": "https://www.google.com/maps/place/%CE%97+%CE%94%CF%89%CE%B4%CF%8E%CE%BD%CE%B7+-+%CE%A0%CE%B1%CF%81%CE%B1%CE%B4%CE%BF%CF%83%CE%B9%CE%B1%CE%BA%CF%8C+%CE%95%CF%83%CF%84%CE%B9%CE%B1%CF%84%CF%8C%CF%81%CE%B9%CE%BF+%CE%99%CF%89%CE%AC%CE%BD%CE%BD%CE%B9%CE%BD%CE%B1/@39.6660233,20.8585295,15z/data=!4m2!3m1!1s0x0:0xf28b9282cd251c55?sa=X&ved=2ahUKEwiN5a33896BAxXyX_EDHdvpCXYQ_BJ6BAgREAA&ved=2ahUKEwiN5a33896BAxXyX_EDHdvpCXYQ_BJ6BAghEAg",
+        "lat": 39.6660233,
+        "lng": 20.8585295,
+        "page": 3
+    },
+    {
+        "name": "(Διευθ. Αβέρωφ 63)",
+        "url": "https://www.google.com/maps/place/Thamon/@39.6684104,20.8562002,15z/data=!4m2!3m1!1s0x0:0x23b69d0f88081d8d?sa=X&ved=2ahUKEwipm42v-96BAxUtQ_EDHW20AnIQ_BJ6BAgWEAA&ved=2ahUKEwipm42v-96BAxUtQ_EDHW20AnIQ_BJ6BAg1EAg",
+        "lat": 39.6684104,
+        "lng": 20.8562002,
+        "page": 3
+    },
+    {
+        "name": "(Διευθ. Ακαδημίας 4)",
+        "url": "https://www.google.com/maps/place/Bite+Bite/@39.6616693,20.8489215,15z/data=!4m2!3m1!1s0x0:0x5b7ad0e1f59ac599?sa=X&ved=2ahUKEwi91Yf68N6BAxXMVPEDHZZ0CPMQ_BJ6BAgNEAA&ved=2ahUKEwi91Yf68N6BAxXMVPEDHZZ0CPMQ_BJ6BAgbEAg",
+        "lat": 39.6616693,
+        "lng": 20.8489215,
+        "page": 3
+    },
+    {
+        "name": "(Διευθ. Στρατάρχου Παπάγου 6)",
+        "url": "https://www.google.com/maps/place/%CE%9C%CF%85%CF%83%CF%84%CE%B1%CE%B3%CF%89%CE%B3%CE%AF%CE%B1/@39.6738801,20.8516059,17z/data=!3m1!4b1!4m6!3m5!1s0x135be832cd9286e3:0x93297a2cda5bc198!8m2!3d39.673876!4d20.8541808!16s%2Fg%2F11bx1qmsjj?entry=ttu",
+        "lat": 39.6738801,
+        "lng": 20.8516059,
+        "page": 3
+    },
+    {
+        "name": "(Διευθ. Κωνσταντίνου Κανάρη 3)",
+        "url": "https://www.google.com/maps/place/%CE%A0%CE%AC%CF%81%CE%BA%CE%BF+%CE%9D%CE%B1%CF%85%CF%84%CE%B9%CE%BA%CE%BF%CF%8D+%CE%9F%CE%BC%CE%AF%CE%BB%CE%BF%CF%85/@39.6779567,20.8410574,15z/data=!4m2!3m1!1s0x0:0x83b7e4dad6021828?sa=X&ved=2ahUKEwj0xfSR-96BAxXTh_0HHaPJBSEQ_BJ6BAghEAA&ved=2ahUKEwj0xfSR-96BAxXTh_0HHaPJBSEQ_BJ6BAhCEAg",
+        "lat": 39.6779567,
+        "lng": 20.8410574,
+        "page": 3
+    },
+    {
+        "name": "(Διευθ. Λεωφ. Καραμανλή 17)",
+        "url": "https://www.google.com/maps/place/PRESVEIA+Restaurant+Meze/@39.6711657,20.8573166,15z/data=!4m2!3m1!1s0x0:0x7cd52fdea5a85343?sa=X&ved=2ahUKEwiGte6s8N6BAxWbRvEDHc1tDXIQ_BJ6BAgjEAA&ved=2ahUKEwiGte6s8N6BAxWbRvEDHc1tDXIQ_BJ6BAhAEAg",
+        "lat": 39.6711657,
+        "lng": 20.8573166,
+        "page": 3
+    },
+    {
+        "name": "(Διευθ. Ευαγγελίδη 1)",
+        "url": "https://www.google.com/maps/place/SEIRIOS+KOUZINA/@39.671828,20.854824,15z/data=!4m2!3m1!1s0x0:0x79a58591c1106a7e?sa=X&ved=2ahUKEwjH4MKa8N6BAxUEVPEDHewwBQAQ_BJ6BAgNEAA&ved=2ahUKEwjH4MKa8N6BAxUEVPEDHewwBQAQ_BJ6BAgqEAg",
+        "lat": 39.671828,
+        "lng": 20.854824,
+        "page": 3
+    },
+    {
+        "name": "(Διευθ. Γιόσεφ Eλιγία 13)",
+        "url": "https://www.google.com/maps/place/%CE%A3%CE%BF%CF%8D%CE%B6%CE%B7+%CE%A4%CF%81%CF%89%CF%82+%CF%83%CF%84%CE%B1+%CE%99%CF%89%CE%AC%CE%BD%CE%BD%CE%B9%CE%BD%CE%B1/@39.6692862,20.8576011,15z/data=!4m2!3m1!1s0x0:0x1e5b9ad4df8e9311?sa=X&ved=2ahUKEwjGn5Cj_t6BAxX5cvEDHQltDUwQ_BJ6BAgSEAA&ved=2ahUKEwjGn5Cj_t6BAxX5cvEDHQltDUwQ_BJ6BAguEAg",
+        "lat": 39.6692862,
+        "lng": 20.8576011,
+        "page": 3
+    },
+    {
+        "name": "(Διευθ. Ανεξαρτησίας 78)",
+        "url": "https://www.google.com/maps/place/Stoa+Louli/@39.6696039,20.8540705,15z/data=!4m6!3m5!1s0x135be9ccc1b3e91b:0x209de3be3f7defe6!8m2!3d39.6696039!4d20.8540705!16s%2Fg%2F1v3wh146?entry=ttu",
+        "lat": 39.6696039,
+        "lng": 20.8540705,
+        "page": 3
+    },
+    {
+        "name": "(Διευθ. Πλατεία Μαβίλη 14)",
+        "url": "https://www.google.com/maps/place/%CE%A4%CE%B1+%CE%BE%CF%8D%CE%B4%CE%B9%CE%B1+%CF%83%CF%84%CE%B7+%CE%BB%CE%AF%CE%BC%CE%BD%CE%B7/@39.6722963,20.8556567,15z/data=!4m2!3m1!1s0x0:0x982714437b2e3f69?sa=X&ved=2ahUKEwjdm6Cy996BAxW5SfEDHavdChYQ_BJ6BAgXEAA&ved=2ahUKEwjdm6Cy996BAxW5SfEDHavdChYQ_BJ6BAhMEAg",
+        "lat": 39.6722963,
+        "lng": 20.8556567,
+        "page": 3
+    },
+    {
+        "name": "(Διευθ. Oπλαρχηγού Παλάσκα 15)",
+        "url": "https://www.google.com/maps/place/%CE%A4%CE%BF+%CE%BA%CE%B1%CE%BD%CF%84%CE%AC%CF%81%CE%B9/@39.6518195,20.8613223,15z/data=!4m6!3m5!1s0x135be919716b447f:0xd8effbb6fbc47860!8m2!3d39.6518195!4d20.8613223!16s%2Fg%2F11rfq_w7k9?entry=ttu",
+        "lat": 39.6518195,
+        "lng": 20.8613223,
+        "page": 3
+    },
+    {
+        "name": "(Διευθ. Εθνικής Αντιστάσεως 44)",
+        "url": "https://www.google.com/maps/place/To+Magazaki+Pou+Legame/@39.6687647,20.8585824,15z/data=!4m2!3m1!1s0x0:0x429a160cb6a5cd01?sa=X&ved=2ahUKEwjgtbHJ8N6BAxUAR_EDHTizCaEQ_BJ6BAgnEAA&ved=2ahUKEwjgtbHJ8N6BAxUAR_EDHTizCaEQ_BJ6BAhiEAg",
+        "lat": 39.6687647,
+        "lng": 20.8585824,
+        "page": 3
+    },
+    {
+        "name": "(Διευθ. Αγίας Τριάδος Λόφος)",
+        "url": "https://www.google.com/maps/place/%CE%A6%CF%81%CF%8C%CE%BD%CF%84%CE%B6%CE%BF%CF%85+%CE%A0%CE%BF%CE%BB%CE%B9%CF%84%CE%B5%CE%AF%CE%B1+-+Frontzu+Politia+Restaurant/@39.6646814,20.8412559,15z/data=!4m2!3m1!1s0x0:0x9a52519f0ffad8a9?sa=X&ved=2ahUKEwignoCz8d6BAxUchf0HHRJmAVQQ_BJ6BAgQEAA&ved=2ahUKEwignoCz8d6BAxUchf0HHRJmAVQQ_BJ6BAgVEAg",
+        "lat": 39.6646814,
+        "lng": 20.8412559,
+        "page": 3
+    },
+    {
+        "name": "(Διευθ. Υψηλών Αλωνιών 26)",
+        "url": "https://www.google.com/maps/place/Abbey/@38.2418049,21.7321188,17z/data=!3m1!4b1!4m6!3m5!1s0x135e49de57c527a1:0xc86a47b466cb0f97!8m2!3d38.2418049!4d21.7346884!16s%2Fg%2F11c2kx7x3d?entry=ttu",
+        "lat": 38.2418049,
+        "lng": 21.7321188,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Κωσταντίνου Τσάτσου & Μαραθωνομαχων 61)",
+        "url": "https://www.google.com/maps/place/AVLI+%CE%92%CE%B5%CE%BD%CE%B9%CE%B6%CE%AD%CE%BB%CE%BF%CF%85/@38.2234281,21.7592302,17z/data=!3m1!4b1!4m6!3m5!1s0x135e35e2ab51bbb7:0x5650e9b2c438a925!8m2!3d38.2234281!4d21.7617998!16s%2Fg%2F11dd_m4x48?entry=ttu",
+        "lat": 38.2234281,
+        "lng": 21.7592302,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Ρήγα Φεραίου 148-150)",
+        "url": "https://www.google.com/maps/place/Bianco/@38.2449157,21.7287841,17z/data=!3m1!4b1!4m6!3m5!1s0x135e496d809498ff:0x9bf388cfdd19990d!8m2!3d38.2449157!4d21.7313537!16s%2Fg%2F11rs2d9fqf?entry=ttu",
+        "lat": 38.2449157,
+        "lng": 21.7287841,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Ρήγα Φεραίου 147)",
+        "url": "https://www.google.com/maps/place/Bodegas/@38.2451527,21.7319346,17z/data=!3m1!4b1!4m6!3m5!1s0x135e49dc0984d72d:0xe049a94319c8e641!8m2!3d38.2451527!4d21.7319346!16s%2Fg%2F11bwn828y4?entry=ttu",
+        "lat": 38.2451527,
+        "lng": 21.7319346,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Ερμού 30)",
+        "url": "https://www.google.com/maps/place/Eataly/@38.2475471,21.7322743,17z/data=!3m1!4b1!4m6!3m5!1s0x135e49dd21d7d029:0x6f4b38faf49c03aa!8m2!3d38.2475471!4d21.7348439!16s%2Fg%2F11c52rbxnt?entry=ttu",
+        "lat": 38.2475471,
+        "lng": 21.7322743,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Φιλοποιμενος 11)",
+        "url": "https://www.google.com/maps/place/Enteka+Pub/@38.2458063,21.7292903,17z/data=!3m1!4b1!4m6!3m5!1s0x135e49dc74fb7993:0x79a6fe4a17a4adc7!8m2!3d38.2458063!4d21.7318599!16s%2Fg%2F11f5bm4j96?entry=ttu",
+        "lat": 38.2458063,
+        "lng": 21.7292903,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Καραϊσκάκη 202 & τριών Ιεραρχών)",
+        "url": "https://www.google.com/maps/place/Festival+by+Salumeria/@38.2414637,21.7292965,17z/data=!3m1!4b1!4m6!3m5!1s0x135e499cd3a90893:0x329bce1c407c4998!8m2!3d38.2414637!4d21.7318661!16s%2Fg%2F11sf7n6jfp?entry=ttu",
+        "lat": 38.2414637,
+        "lng": 21.7292965,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Παντανάσσης 77)",
+        "url": "https://www.google.com/maps/place/Kebaba/@38.2441567,21.7325955,17z/data=!3m1!4b1!4m6!3m5!1s0x135e49dc68381c71:0x6a748f764c13739b!8m2!3d38.2441567!4d21.7351651!16s%2Fg%2F11fx8fpqcx?entry=ttu",
+        "lat": 38.2441567,
+        "lng": 21.7325955,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Τριών ναυάρχων 39)",
+        "url": "https://www.google.com/maps/place/Rooster/@38.2423455,21.7285409,17z/data=!3m1!4b1!4m6!3m5!1s0x135e49c02fcb7fb9:0xd6ac0b7a89daac42!8m2!3d38.2423455!4d21.7311105!16s%2Fg%2F11h3qz8st8?entry=ttu",
+        "lat": 38.2423455,
+        "lng": 21.7285409,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Κολοκοτρώνη 5)",
+        "url": "https://www.google.com/maps/place/Mr+Burger/@38.2494189,21.7339121,17z/data=!3m1!4b1!4m6!3m5!1s0x135e49c2bf5fbb7f:0x14c7526eb7f3eab3!8m2!3d38.2494189!4d21.7364817!16s%2Fg%2F11c1xm8slf?entry=ttu",
+        "lat": 38.2494189,
+        "lng": 21.7339121,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Ρήγα Φεραίου 138)",
+        "url": "https://www.google.com/maps/place/Cuccuvaia/@38.2453808,21.7292955,17z/data=!3m1!4b1!4m6!3m5!1s0x135e49dc0c9d0f01:0x3ebf97f257f3c15a!8m2!3d38.2453808!4d21.7318651!16s%2Fg%2F11cn7wp6z5?entry=ttu",
+        "lat": 38.2453808,
+        "lng": 21.7292955,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Πουκεβιλ 5)",
+        "url": "https://www.google.com/maps/place/Pepper+Kitchen-Bar/@38.2501641,21.7362353,17z/data=!3m1!4b1!4m6!3m5!1s0x135e49e836b8af6b:0xc9f15bf4a5897941!8m2!3d38.2501641!4d21.7388049!16s%2Fg%2F11gcxzbpxf?entry=ttu",
+        "lat": 38.2501641,
+        "lng": 21.7362353,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Παλαιών Πατρών Γερμανού 18)",
+        "url": "https://www.google.com/maps/place/Prego/@38.2429961,21.7352095,17z/data=!3m1!4b1!4m6!3m5!1s0x135e49e0aa6f2ea5:0x85164549e33485f2!8m2!3d38.2429961!4d21.7377791!16s%2Fg%2F1yg6nqwvq?entry=ttu",
+        "lat": 38.2429961,
+        "lng": 21.7352095,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Παλαιών Πατρών Γερμανού 116)",
+        "url": "https://www.google.com/maps/place/Rubik's+Laboratoire/@38.2412588,21.7390772,17z/data=!3m1!4b1!4m6!3m5!1s0x135e49629ad4db69:0x1a836cd0a6180567!8m2!3d38.2412546!4d21.7416521!16s%2Fg%2F11sj50rqvt?entry=ttu",
+        "lat": 38.2412588,
+        "lng": 21.7390772,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Πατρέως 92)",
+        "url": "https://www.google.com/maps/place/Rubik's+Superfood+%26+Coffee/@38.2443428,21.7329807,17z/data=!3m1!4b1!4m6!3m5!1s0x135e49fbc2b13175:0xc9323cc7a6a96c89!8m2!3d38.2443428!4d21.7355503!16s%2Fg%2F11f7g63dmf?entry=ttu",
+        "lat": 38.2443428,
+        "lng": 21.7329807,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Έλληνος Στρατιώτου 51)",
+        "url": "https://www.google.com/maps/place/Square+16+-+Burger+Restaurant/@38.2584672,21.7417486,17z/data=!3m1!4b1!4m6!3m5!1s0x135e49de362fb12d:0x96fd053582c408c0!8m2!3d38.2584672!4d21.7417486!16s%2Fg%2F11b_1nf3b6?entry=ttu",
+        "lat": 38.2584672,
+        "lng": 21.7417486,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Κανάρη & Ρήγα Φεραίου 152)",
+        "url": "https://www.google.com/maps/place/Terra/@38.2447714,21.7311079,17z/data=!3m1!4b1!4m6!3m5!1s0x135e49dbfc6d9747:0x9406a46605d8aa5!8m2!3d38.2447714!4d21.7311079!16s%2Fg%2F11b_1qg10y?entry=ttu",
+        "lat": 38.2447714,
+        "lng": 21.7311079,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Ν.Ε.Ο Πατρών-Αθηνών 4)",
+        "url": "https://www.google.com/maps/place/%CE%98%CF%85%CE%BC%CE%AC%CF%81%CE%B9/@38.2582654,21.7457033,17z/data=!3m1!4b1!4m6!3m5!1s0x135e4929e69e724f:0xd29c6acb32d58d82!8m2!3d38.2582654!4d21.7482729!16s%2Fg%2F11fjsydhf3?entry=ttu",
+        "lat": 38.2582654,
+        "lng": 21.7457033,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Σαχτούρη 77)",
+        "url": "https://www.google.com/maps/place/Tomo's+Open+Kitchen+Bar/@38.2413737,21.7303775,17z/data=!3m1!4b1!4m6!3m5!1s0x135e49df23d3b5b1:0x2bc198dca94508!8m2!3d38.2413737!4d21.7329471!16s%2Fg%2F11c1ljzhjw?entry=ttu",
+        "lat": 38.2413737,
+        "lng": 21.7303775,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Πλ. Υψηλών Αλωνιών 12)",
+        "url": "https://www.google.com/maps/place/Adonis/@38.241178,21.7335446,17z/data=!3m1!4b1!4m6!3m5!1s0x135e49de4af31535:0x9084dd49f118d684!8m2!3d38.241178!4d21.7361142!16s%2Fg%2F11c5rvrly4?entry=ttu",
+        "lat": 38.241178,
+        "lng": 21.7335446,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Δορυλαίου 23)",
+        "url": "https://www.google.com/maps/place/%CE%93%CE%B1%CF%81%CE%B4%CE%AD%CE%BD%CE%B9%CE%B1/@38.233031,21.7429361,17z/data=!3m1!4b1!4m6!3m5!1s0x135e371e259e1273:0xd3074d9d232058ac!8m2!3d38.233031!4d21.7429361!16s%2Fg%2F11h2wbf2mn?entry=ttu",
+        "lat": 38.233031,
+        "lng": 21.7429361,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Τριών Ναυάρχων 74)",
+        "url": "https://www.google.com/maps/place/%CE%97+%CE%9A%CE%BF%CF%85%CE%B6%CE%AF%CE%BD%CE%B1+%CF%84%CE%B7%CF%82+%CE%9D%CF%84%CE%AF%CE%BD%CE%B1%CF%82/@38.241702,21.7290297,17z/data=!3m1!4b1!4m6!3m5!1s0x135e491b14025de9:0x465604a1e6d381b2!8m2!3d38.241702!4d21.7315993!16s%2Fg%2F11h2qnx822?entry=ttu",
+        "lat": 38.241702,
+        "lng": 21.7290297,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Ρήγα Φεραίου 49)",
+        "url": "https://www.google.com/maps/place/%CE%9A%CE%B1%CF%84%CF%83%CE%B1%CF%81%CF%8C%CE%BB%CE%B1+%CF%84%CE%B7%CF%82+%CE%A4%CE%BF%CF%8D%CE%BB%CE%B1%CF%82/@38.249949,21.7354333,17z/data=!3m1!4b1!4m6!3m5!1s0x135e49e826713d85:0xc01b7d00304ef707!8m2!3d38.249949!4d21.7380029!16s%2Fg%2F11bwk_2hl3?entry=ttu",
+        "lat": 38.249949,
+        "lng": 21.7354333,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Πουκεβιλ 44)",
+        "url": "https://www.google.com/maps/place/Labyrinthos/@38.2489603,21.7376156,17z/data=!3m1!4b1!4m6!3m5!1s0x135e49ddb532f9ed:0x2a542e93692e2929!8m2!3d38.2489603!4d21.7401852!16s%2Fg%2F11b6ngc7ph?entry=ttu",
+        "lat": 38.2489603,
+        "lng": 21.7376156,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Ερμού, Ήφαιστου)",
+        "url": "https://www.google.com/maps/place/Mel%C3%A9nia/@38.2449935,21.7382632,17z/data=!3m1!4b1!4m6!3m5!1s0x135e49e847b92c11:0x45c547ad2078102f!8m2!3d38.2449935!4d21.7382632!16s%2Fg%2F11f_p2lddr?entry=ttu",
+        "lat": 38.2449935,
+        "lng": 21.7382632,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Ηφαίστου 36)",
+        "url": "https://www.google.com/maps/place/Mperk%C3%A9ti/@38.2442874,21.7346081,17z/data=!3m1!4b1!4m6!3m5!1s0x135e49a07cc3aa21:0xf0100c2e050240ec!8m2!3d38.2442874!4d21.7371777!16s%2Fg%2F11k9zby7kl?entry=ttu",
+        "lat": 38.2442874,
+        "lng": 21.7346081,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Μαιζώνος 25)",
+        "url": "https://www.google.com/maps/place/O+Mylos-petrino+(Patras)/@38.2501752,21.7370778,17z/data=!3m1!4b1!4m6!3m5!1s0x135e4923d6c4bb5d:0x9b191dd68e1d59a8!8m2!3d38.2501752!4d21.7396474!16s%2Fg%2F11gmdwdsyq?entry=ttu",
+        "lat": 38.2501752,
+        "lng": 21.7370778,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Τριών Ναυάρχων 51)",
+        "url": "https://www.google.com/maps/place/Fork/@38.2419839,21.729039,17z/data=!3m1!4b1!4m6!3m5!1s0x135e49d92ab781d1:0x464cd55b56cfd33b!8m2!3d38.2419839!4d21.7316086!16s%2Fg%2F1tlfs1k3?entry=ttu",
+        "lat": 38.2419839,
+        "lng": 21.729039,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Τριών Ναυάρχων 60)",
+        "url": "https://www.google.com/maps/place/%CE%A1%CE%BF%CE%BA%CF%86%CE%BF%CF%81/@38.2420684,21.7282185,17z/data=!3m1!4b1!4m6!3m5!1s0x135e49d9286beae5:0x8cb386e47e634798!8m2!3d38.2420684!4d21.7307881!16s%2Fg%2F11c67skss9?entry=ttu",
+        "lat": 38.2420684,
+        "lng": 21.7282185,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Καραϊσκάκη 68-70)",
+        "url": "https://www.google.com/maps/place/Sinialo/@38.2469663,21.7390646,17z/data=!3m1!4b1!4m6!3m5!1s0x135e49e7eae43b87:0x6e3933fa6ef3785c!8m2!3d38.2469663!4d21.7390646!16s%2Fg%2F11crstbyx9?entry=ttu",
+        "lat": 38.2469663,
+        "lng": 21.7390646,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Αρχιεπισκόπου Κυρίλλου 14)",
+        "url": "https://www.google.com/maps/place/Our+Great+Circus/@38.2365266,21.7238852,17z/data=!3m1!4b1!4m6!3m5!1s0x135e3626181c901b:0xb7e8463550e9999a!8m2!3d38.2365266!4d21.7264548!16s%2Fg%2F11c57s4qpv?entry=ttu",
+        "lat": 38.2365266,
+        "lng": 21.7238852,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Τριών Ναυάρχων 42)",
+        "url": "https://www.google.com/maps/place/Neon/@38.2428181,21.7269958,17z/data=!3m1!4b1!4m6!3m5!1s0x135e49d91abb461b:0x49fe65fc6d5ee0af!8m2!3d38.2428181!4d21.7295654!16s%2Fg%2F11clv8rv4h?entry=ttu",
+        "lat": 38.2428181,
+        "lng": 21.7269958,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Βασίλειου Ρούφου 7)",
+        "url": "https://www.google.com/maps/place/Fagioum/@38.2435973,21.7374253,17z/data=!3m1!4b1!4m6!3m5!1s0x135e49e724e5af8d:0x13fd1f0d959c5216!8m2!3d38.2435973!4d21.7399949!16s%2Fg%2F11cnc60x3v?entry=ttu",
+        "lat": 38.2435973,
+        "lng": 21.7374253,
+        "page": 4
+    },
+    {
+        "name": "(Διευθ. Μιλάτου 22)",
+        "url": "https://www.google.com/maps/place/Fast+Vegan+Food/@35.3389982,25.131374,17z/data=!3m1!4b1!4m6!3m5!1s0x149a5b53df7ceda9:0xcf2c86e1dc2dce04!8m2!3d35.3389983!4d25.1359874!16s%2Fg%2F11pdvybbxh?entry=ttu",
+        "lat": 35.3389982,
+        "lng": 25.131374,
+        "page": 5
+    },
+    {
+        "name": "(Διευθ. Ακρολεόντος 3)",
+        "url": "https://www.google.com/maps/place/Amalia's+Kitchen/@35.3405358,25.1289993,17z/data=!3m1!4b1!4m6!3m5!1s0x149a5a2eee517665:0xead21a3920dec7a0!8m2!3d35.3405359!4d25.1336127!16s%2Fg%2F11b7q656jx?entry=ttu",
+        "lat": 35.3405358,
+        "lng": 25.1289993,
+        "page": 5
+    },
+    {
+        "name": "(Διευθ. Αγίων Δέκα 5 και Καγιαμπή)",
+        "url": "https://www.google.com/maps/place/Apiri+greek_eatery/@35.3384404,25.1285525,17z/data=!3m1!4b1!4m6!3m5!1s0x149a5bf63cc80d85:0x2e6995bbb9bc3422!8m2!3d35.3384404!4d25.1311274!16s%2Fg%2F11h6l4rzfk?entry=ttu",
+        "lat": 35.3384404,
+        "lng": 25.1285525,
+        "page": 5
+    },
+    {
+        "name": "(Διευθ. Παπαγιαμαλή, Πλατεία Αγ. Τίτου 3)",
+        "url": "https://www.google.com/maps/place/DISH+BAR+PARTY+RESTAURANT/@35.3403265,25.1321278,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1a4aaceb4d2cf:0xfc5369d4e1a965e6!8m2!3d35.3403265!4d25.1347027!16s%2Fg%2F11b6tylhcj?entry=ttu",
+        "lat": 35.3403265,
+        "lng": 25.1321278,
+        "page": 5
+    },
+    {
+        "name": "(Διευθ. Πλατεία Ελευθερίας 29)",
+        "url": "https://www.google.com/maps/place/Ntor%C3%A9+Gastronomy/@35.33755,25.1331805,17z/data=!3m1!4b1!4m6!3m5!1s0x149a5a2be2874a47:0x5a5dd1aac303bd1b!8m2!3d35.33755!4d25.1357554!16s%2Fg%2F12hrt5js1?entry=ttu",
+        "lat": 35.33755,
+        "lng": 25.1331805,
+        "page": 5
+    },
+    {
+        "name": "(Διευθ. Πλατεία Νικηφόρου Φωκά)",
+        "url": "https://www.google.com/maps/place/Street+Project+TILIXTO/@35.3387719,25.1306147,17z/data=!3m1!4b1!4m6!3m5!1s0x149a5bc138686acb:0x51306a4397475345!8m2!3d35.3387719!4d25.1331896!16s%2Fg%2F11s8dflvfv?entry=ttu",
+        "lat": 35.3387719,
+        "lng": 25.1306147,
+        "page": 5
+    },
+    {
+        "name": "(Διευθ. Περδικάρη 1)",
+        "url": "https://www.google.com/maps/place/The+Home/@35.3393077,25.1320692,17z/data=!3m1!4b1!4m6!3m5!1s0x149a5b4b68ae9fed:0x7490136d6562c6a5!8m2!3d35.3393077!4d25.1346441!16s%2Fg%2F11fqtd8mjz?entry=ttu",
+        "lat": 35.3393077,
+        "lng": 25.1320692,
+        "page": 5
+    },
+    {
+        "name": "(Διευθ. Λεωφ. Ανδρέα Παπανδρέου 109 Γάζι,",
+        "url": "https://www.google.com/maps/place/Thigaterra+-+The+Art+of+Slow+Food/@35.3353673,25.0825696,17z/data=!3m1!4b1!4m6!3m5!1s0x149a57122b00c6d5:0x7bdaa7690ee65e2!8m2!3d35.3353673!4d25.0851445!16s%2Fg%2F11k69jgby7?entry=ttu",
+        "lat": 35.3353673,
+        "lng": 25.0825696,
+        "page": 5
+    },
+    {
+        "name": "(Διευθ. Μονής Καρδιωτίσσης 71+Ταξίαρχου",
+        "url": "https://www.google.com/maps/place/Vourvourladikon/@35.3351912,25.1272003,17z/data=!3m1!4b1!4m6!3m5!1s0x149a5a28083cf41f:0xe215b1cbe7557fe2!8m2!3d35.3351912!4d25.1297752!16s%2Fg%2F11bw470rx4?entry=ttu",
+        "lat": 35.3351912,
+        "lng": 25.1272003,
+        "page": 5
+    },
+    {
+        "name": "(Διευθ. Μιλάτου 13)",
+        "url": "https://www.google.com/maps/place/Koukouvagia/@35.3391762,25.1304848,17z/data=!3m1!4b1!4m6!3m5!1s0x149a5a2ea594c3d9:0xcc3ef1e6e7cc777!8m2!3d35.3391763!4d25.1350982!16s%2Fg%2F11c30x_98x?entry=ttu",
+        "lat": 35.3391762,
+        "lng": 25.1304848,
+        "page": 5
+    },
+    {
+        "name": "(Διευθ. Λοχαγού Μαρινέλη 13)",
+        "url": "https://www.google.com/maps/place/Lad%C3%B3kolla/@35.3421765,25.133555,19z/data=!3m1!4b1!4m6!3m5!1s0x14a1a4aaceb4d2cf:0x9f222d05e6cdaddd!8m2!3d35.3421765!4d25.1341987!16s%2Fg%2F11b6qcfqrj?entry=ttu",
+        "lat": 35.3421765,
+        "lng": 25.133555,
+        "page": 5
+    },
+    {
+        "name": "(Διευθ. Κορωναίου 21)",
+        "url": "https://www.google.com/maps/place/Cooking+with+love/@35.3407276,25.131793,17z/data=!3m1!4b1!4m6!3m5!1s0x149a5a2e8e849243:0xbd43ac4d70fabf55!8m2!3d35.3407276!4d25.1343679!16s%2Fg%2F11b805ty_3?entry=ttu",
+        "lat": 35.3407276,
+        "lng": 25.131793,
+        "page": 5
+    },
+    {
+        "name": "(Διευθ. Χρυσοστόμου 17)",
+        "url": "https://www.google.com/maps/place/Merastri/@35.3327362,25.1315595,17z/data=!3m1!4b1!4m6!3m5!1s0x149a59811bdf167b:0x9a207ad665268ec7!8m2!3d35.3327363!4d25.1361729!16s%2Fg%2F1261_1wsf?entry=ttu",
+        "lat": 35.3327362,
+        "lng": 25.1315595,
+        "page": 5
+    },
+    {
+        "name": "(Διευθ. Μιλάτου & Μεραμβέλλου 2)",
+        "url": "https://www.google.com/maps/place/Tempelis/@35.3393978,25.1320941,17z/data=!3m1!4b1!4m6!3m5!1s0x149a5a2ebba97479:0x138ec38c07a7d63!8m2!3d35.3393978!4d25.134669!16s%2Fg%2F11byxf_p66?entry=ttu",
+        "lat": 35.3393978,
+        "lng": 25.1320941,
+        "page": 5
+    },
+    {
+        "name": "(Διευθ. Παπαγιαμαλή, Πλατεία Αγ. Τίτου 1)",
+        "url": "https://www.google.com/maps/place/Pagopoie%C3%AEon/@35.3403507,25.1319975,17z/data=!3m1!4b1!4m9!3m8!1s0x149a5a2ebf71e99d:0xb86dd5965190efd6!5m2!4m1!1i2!8m2!3d35.3403507!4d25.1345724!16s%2Fg%2F126180wtj?entry=ttu",
+        "lat": 35.3403507,
+        "lng": 25.1319975,
+        "page": 5
+    },
+    {
+        "name": "(Διευθ. Αρχιεπίσκοπου Μακαρίου 17)",
+        "url": "https://www.google.com/maps/place/%CE%A0%CE%B1%CF%81%CE%B1%CE%B4%CE%BF%CF%83%CE%B9%CE%B1%CE%BA%CE%AE+%CE%A4%CE%B1%CE%B2%CE%AD%CF%81%CE%BD%CE%B1+%CE%9E%CF%85%CE%BB%CE%BF%CF%8D%CF%81%CE%B7%CF%82/@35.3413966,25.1208117,17z/data=!3m1!4b1!4m6!3m5!1s0x149a5bce22bddbeb:0xd84834d48f0918d7!8m2!3d35.3413966!4d25.1233866!16s%2Fg%2F11fm53ph3q?entry=ttu",
+        "lat": 35.3413966,
+        "lng": 25.1208117,
+        "page": 5
+    },
+    {
+        "name": "(Διευθ. Καπετάν Χαραλάμπη 6-8)",
+        "url": "https://www.google.com/maps/place/Peskesi/@35.3403506,25.1299747,17z/data=!3m1!4b1!4m6!3m5!1s0x149a5a2f2002acfb:0xd611b1278f34b32!8m2!3d35.3403506!4d25.1325496!16s%2Fg%2F11b6nccvkb?entry=ttu",
+        "lat": 35.3403506,
+        "lng": 25.1299747,
+        "page": 5
+    },
+    {
+        "name": "(Διευθ. Λεωφ. Ανδρέα Παπανδρέου 140, Αμμουδάρα)",
+        "url": "https://www.google.com/maps/place/Petousis+Restaurant/@35.3358825,25.0672834,18.42z/data=!4m6!3m5!1s0x149a57461969cfd7:0x4149b191cb371ee3!8m2!3d35.3354008!4d25.0682045!16s%2Fg%2F1td0q5gb?entry=ttu",
+        "lat": 35.3358825,
+        "lng": 25.0672834,
+        "page": 5
+    },
+    {
+        "name": "(Διευθ. Κυδωνίας 20)",
+        "url": "https://www.google.com/maps/place/Petousis+Taverna+(Heraklion+Downtown)/@35.3401886,25.1295734,17z/data=!3m1!4b1!4m6!3m5!1s0x149a5b1c26afa71b:0xc7c82aa604bc229a!8m2!3d35.3401886!4d25.1321483!16s%2Fg%2F11rw_vk1sz?entry=ttu",
+        "lat": 35.3401886,
+        "lng": 25.1295734,
+        "page": 5
+    },
+    {
+        "name": "(Διευθ. Μινώταυρου 2)",
+        "url": "https://www.google.com/maps/place/Siga+Siga/@35.3405263,25.1278292,17z/data=!3m1!4b1!4m6!3m5!1s0x149a5a2f1e6a829d:0x929ca3f280c895a6!8m2!3d35.3405264!4d25.1324426!16s%2Fg%2F11b6bk01w6?entry=ttu",
+        "lat": 35.3405263,
+        "lng": 25.1278292,
+        "page": 5
+    },
+    {
+        "name": "(Διευθ. Μιλάτου 10)",
+        "url": "https://www.google.com/maps/place/Xalavro+Open+Bar/@35.3390141,25.1353126,17z/data=!3m1!4b1!4m6!3m5!1s0x149a5a2ea594c3d9:0x1f752a213a593797!8m2!3d35.3390141!4d25.1353126!16s%2Fg%2F11b7hpsclh?entry=ttu",
+        "lat": 35.3390141,
+        "lng": 25.1353126,
+        "page": 5
+    },
+    {
+        "name": "(Διευθ. Καπετάν Μανώλη Μπαντουβά 43-45)",
+        "url": "https://www.google.com/maps/place/Chi%E1%B9%93t%C4%93s/@35.3322877,25.1422386,17z/data=!3m1!4b1!4m6!3m5!1s0x149a5bd59f43945f:0x2034aa52a20e2f17!8m2!3d35.3322877!4d25.1448135!16s%2Fg%2F1260dkc85?entry=ttu",
+        "lat": 35.3322877,
+        "lng": 25.1422386,
+        "page": 5
+    },
+    {
+        "name": "(Διευθ. Ηροδότου 1 & Ηρακλείτου 19)",
+        "url": "https://www.google.com/maps/place/7+Thalases/@35.3430405,25.1508023,16.08z/data=!4m6!3m5!1s0x149a5bc43b9ffa11:0xb33c57c316d35ab0!8m2!3d35.3427997!4d25.1571299!16s%2Fg%2F1tdjmjgs?entry=ttu",
+        "lat": 35.3430405,
+        "lng": 25.1508023,
+        "page": 5
+    },
+    {
+        "name": "(Διευθ. Παπακυριαζή 36)",
+        "url": "https://www.google.com/maps/place/B%26B+Burgers+%26+Burritos+Bar/@39.6372867,22.413195,17z/data=!3m1!4b1!4m6!3m5!1s0x1358889775a7233b:0x1a7eb774d99748d4!8m2!3d39.6372867!4d22.4157646!16s%2Fg%2F11clyzyfs6?entry=ttu",
+        "lat": 39.6372867,
+        "lng": 22.413195,
+        "page": 6
+    },
+    {
+        "name": "(Διευθ. Ασκληπιού 21)",
+        "url": "https://www.google.com/maps/place/BARRICOU/@39.6374872,22.4158359,17z/data=!3m1!4b1!4m6!3m5!1s0x13588899c6b16411:0xca36abbec408ba2e!8m2!3d39.6374872!4d22.4184055!16s%2Fg%2F11bw4s_86t?entry=ttu",
+        "lat": 39.6374872,
+        "lng": 22.4158359,
+        "page": 6
+    },
+    {
+        "name": "(Διευθ. Πανός 11)",
+        "url": "https://www.google.com/maps/place/Bukowski+Eatery%26Drink/@39.6393341,22.4139356,17z/data=!3m1!4b1!4m6!3m5!1s0x13588620aaa4ca17:0x1b62984aabf2b2c!8m2!3d39.6393341!4d22.4165052!16s%2Fg%2F11bzwqt4p2?entry=ttu",
+        "lat": 39.6393341,
+        "lng": 22.4139356,
+        "page": 6
+    },
+    {
+        "name": "(Διευθ. Αντίπαρου 11)",
+        "url": "https://www.google.com/maps/place/iL+Fiore/@39.625383,22.4103001,17z/data=!4m6!3m5!1s0x135888b09fc47aad:0x9a6a1c19e6870683!8m2!3d39.625383!4d22.412875!16s%2Fg%2F11b70cjd4p?entry=ttu",
+        "lat": 39.625383,
+        "lng": 22.4103001,
+        "page": 6
+    },
+    {
+        "name": "(Διευθ. Απόλλωνος 8)",
+        "url": "https://www.google.com/maps/place/Las+Ramblas+Coffeebar/@39.6390344,22.4125324,17z/data=!3m1!4b1!4m6!3m5!1s0x135888973b59becd:0x764e1d1c44edda85!8m2!3d39.6390344!4d22.415102!16s%2Fg%2F11bwg5g46w?entry=ttu",
+        "lat": 39.6390344,
+        "lng": 22.4125324,
+        "page": 6,
+        "image": "https://lh5.googleusercontent.com/p/AF1QipN-k6Z8gQ9k5Z8gQ9k5Z8gQ9k5Z8gQ9k5Z8gQ9k5=w408-h306-k-no"
+    },
+    {
+        "name": "(Διευθ. Μεγ. Αλέξανδρου 23)",
+        "url": "https://www.google.com/maps/place/Mamakas/@39.6370734,22.4142725,17z/data=!3m2!4b1!5s0x13588897792618ad:0xc083725125c606d8!4m6!3m5!1s0x13588897792b70d5:0xbd8717c5433e2e00!8m2!3d39.6370734!4d22.4168421!16s%2Fg%2F11c0rn7wv6?entry=ttu",
+        "lat": 39.6370734,
+        "lng": 22.4142725,
+        "page": 6
+    },
+    {
+        "name": "(Διευθ. Σκυλοσόφου 9)",
+        "url": "https://www.google.com/maps/place/Nonna+Rossa/@39.6410899,22.4142696,17z/data=!3m1!4b1!4m6!3m5!1s0x13588890e06439d7:0x60fbe9f3fdf105fb!8m2!3d39.6410899!4d22.4142696!16s%2Fg%2F11bytn87sz?entry=ttu",
+        "lat": 39.6410899,
+        "lng": 22.4142696,
+        "page": 6
+    },
+    {
+        "name": "(Διευθ. Φιλελλήνων 56)",
+        "url": "https://www.google.com/maps/place/Ten+Doors+gastrobar/@39.6413143,22.416977,17z/data=!3m1!4b1!4m6!3m5!1s0x1358889083a8a63b:0xc0f166f90911949f!8m2!3d39.6413143!4d22.416977!16s%2Fg%2F11c5t11sd8?entry=ttu",
+        "lat": 39.6413143,
+        "lng": 22.416977,
+        "page": 6
+    },
+    {
+        "name": "(Διευθ. Βύρωνος 5)",
+        "url": "https://www.google.com/maps/place/%CE%91%CE%BA%CE%B1%CE%BC%CE%AC%CF%84%CF%81%CE%B1+-+Akamatra/@39.6407599,22.4144807,17z/data=!3m1!4b1!4m6!3m5!1s0x135888909f252955:0xb262b798c8510a95!8m2!3d39.6407599!4d22.4170503!16s%2Fg%2F11bvvy5718?entry=ttu",
+        "lat": 39.6407599,
+        "lng": 22.4144807,
+        "page": 6
+    },
+    {
+        "name": "(Διευθ. Απόλλωνος 1)",
+        "url": "https://www.google.com/maps/place/%CE%92%CF%8C%CF%83%CF%80%CE%BF%CF%81%CE%BF%CF%82+%7C+Restaurant+%E2%80%A2+Bar/@39.63925,22.4123359,17z/data=!3m1!4b1!4m6!3m5!1s0x135888c43ae01705:0x970e2e41d97f0457!8m2!3d39.63925!4d22.4149055!16s%2Fg%2F1tp5nw9v?entry=ttu",
+        "lat": 39.63925,
+        "lng": 22.4123359,
+        "page": 6
+    },
+    {
+        "name": "(Διευθ. Μανδηλάρα 23)",
+        "url": "https://www.google.com/maps/place/%CE%89%CE%B4%CE%B9%CF%83%CF%84%CE%BF%CE%BD+%CE%98%CE%AD%CE%BC%CE%B7%CF%82/@39.6354461,22.4149932,17z/data=!3m1!4b1!4m6!3m5!1s0x135888981f107ce7:0xac08c943fc22487a!8m2!3d39.6354461!4d22.4175628!16s%2Fg%2F11bzw_vj82?entry=ttu",
+        "lat": 39.6354461,
+        "lng": 22.4149932,
+        "page": 6
+    },
+    {
+        "name": "(Διευθ. 1ο χλμ Λάρισας Αθηνών)",
+        "url": "https://www.google.com/maps/place/Na+me+thimase/@39.6252828,22.4285471,17z/data=!3m1!4b1!4m6!3m5!1s0x135885fd956132cb:0x7c4ce5fd1be773dd!8m2!3d39.6252828!4d22.4311167!16s%2Fg%2F1tgn6xg3?entry=ttu",
+        "lat": 39.6252828,
+        "lng": 22.4285471,
+        "page": 6
+    },
+    {
+        "name": "(Διευθ. Μαρίνου Αντύπα 2)",
+        "url": "https://www.google.com/maps/place/%CE%A1%CE%B5%CF%84%CE%B9%CF%81%CE%AD/@39.6376443,22.4134785,17z/data=!3m1!4b1!4m6!3m5!1s0x135889a4448bbda1:0x3f04a5f0e512d580!8m2!3d39.6376443!4d22.4160481!16s%2Fg%2F11l6zvr1hp?entry=ttu",
+        "lat": 39.6376443,
+        "lng": 22.4134785,
+        "page": 6
+    },
+    {
+        "name": "(Διευθ. Βόλου 58)",
+        "url": "https://www.google.com/maps/place/%CE%A3%CE%BF%CF%85%CE%BB%CE%BF%CF%8D%CE%BA%CE%BF%CF%82+%CE%9C%CE%B1%CE%B3%CE%B5%CE%B9%CF%81%CE%B5%CF%85%CF%84%CF%8C+%CE%A6%CE%B1%CE%B3%CE%B7%CF%84%CF%8C/@39.6329092,22.4347992,17z/data=!3m1!4b1!4m6!3m5!1s0x13588623adec68fd:0xa29137d79aa3066d!8m2!3d39.6329092!4d22.4373688!16s%2Fg%2F11c4svwdjz?entry=ttu",
+        "lat": 39.6329092,
+        "lng": 22.4347992,
+        "page": 6
+    },
+    {
+        "name": "(Διευθ. Κουμουνδούρου 10)",
+        "url": "https://www.google.com/maps/place/%CE%A4%CE%BF+%CE%A3%CF%85%CE%BD%CF%84%CF%81%CE%B9%CE%B2%CE%AC%CE%BD%CE%B9/@39.6358144,22.4132268,17z/data=!3m1!4b1!4m6!3m5!1s0x13588897eabe02cd:0x5fbc0ddaca47cacc!8m2!3d39.6358144!4d22.4157964!16s%2Fg%2F11bw46x1r3?entry=ttu",
+        "lat": 39.6358144,
+        "lng": 22.4132268,
+        "page": 6
+    },
+    {
+        "name": "(Διευθ. Λόφος Φρουρίου)",
+        "url": "https://www.google.com/maps/place/Fortress/@39.6418666,22.4132691,17z/data=!3m1!4b1!4m6!3m5!1s0x13588890f4cc7277:0x7926e748e7ce50a2!8m2!3d39.6418666!4d22.4158387!16s%2Fg%2F11bvv_5mb5?entry=ttu",
+        "lat": 39.6418666,
+        "lng": 22.4132691,
+        "page": 6
+    },
+    {
+        "name": "(Διευθ. Βενιζέλου 137)",
+        "url": "https://www.google.com/maps/place/12+%CF%8E%CF%81%CE%B5%CF%82/@39.6403616,22.4114168,17z/data=!3m1!4b1!4m6!3m5!1s0x135888912ecd197d:0x11008103a3fa604!8m2!3d39.6403616!4d22.4139864!16s%2Fg%2F11bw3dnt3v?entry=ttu",
+        "lat": 39.6403616,
+        "lng": 22.4114168,
+        "page": 6
+    },
+    {
+        "name": "(Διευθ. Κανάρη 2)",
+        "url": "https://www.google.com/maps/place/Barolo+Trattoria/@40.8438187,25.8722234,17z/data=!3m1!4b1!4m6!3m5!1s0x14b21cbd715e68df:0x97dd2924261b3f36!8m2!3d40.8438147!4d25.8747983!16s%2Fg%2F11gh48k1p9?entry=ttu",
+        "lat": 40.8438187,
+        "lng": 25.8722234,
+        "page": 6
+    },
+    {
+        "name": "(Διευθ. Λεωφ. Δημοκρατίας 327)",
+        "url": "https://www.google.com/maps/place/Chicken+Story/@40.8449789,25.872085,17z/data=!3m1!4b1!4m6!3m5!1s0x14b21cbd46f92f2f:0x84447faf81a3400e!8m2!3d40.8449749!4d25.8746599!16s%2Fg%2F11bxj9p1jr?entry=ttu",
+        "lat": 40.8449789,
+        "lng": 25.872085,
+        "page": 6
+    },
+    {
+        "name": "(Διευθ. Απολλωνιάδος 36)",
+        "url": "https://www.google.com/maps/place/Restaurant+Tavern+%2B%CE%BF%CF%85%CF%83%CE%AF%CE%B1/@40.8421026,25.8645528,17z/data=!3m1!4b1!4m6!3m5!1s0x14b21cb970da5835:0xca1afa86e15f29e4!8m2!3d40.8420986!4d25.8671277!16s%2Fg%2F1pp2t_l7g?entry=ttu",
+        "lat": 40.8421026,
+        "lng": 25.8645528,
+        "page": 6
+    },
+    {
+        "name": "(Διευθ. Κανάρη 11)",
+        "url": "https://www.google.com/maps/place/Zopyron+Foods+-+Healthy+Breakfast+%26+Brunch+Restaurant/@40.8445132,25.8716875,17z/data=!3m1!4b1!4m6!3m5!1s0x14b21da246eb73cb:0xcc01e44d64cd83c5!8m2!3d40.8445092!4d25.8742624!16s%2Fg%2F11hzskt0qv?entry=ttu",
+        "lat": 40.8445132,
+        "lng": 25.8716875,
+        "page": 6
+    },
+    {
+        "name": "(Διευθ. Καβύρη 108)",
+        "url": "https://www.google.com/maps/place/Alati+Piperi+AXD/@40.8519577,25.8678311,17z/data=!3m1!4b1!4m6!3m5!1s0x14b21de9e7e7a263:0x33764cc0ac5cfe38!8m2!3d40.8519537!4d25.870406!16s%2Fg%2F11ty71gp5x?entry=ttu",
+        "lat": 40.8519577,
+        "lng": 25.8678311,
+        "page": 6
+    },
+    {
+        "name": "(Διευθ. Σουλίου 8)",
+        "url": "https://www.google.com/maps/place/THEMA/@40.8444906,25.8709472,17z/data=!3m1!4b1!4m6!3m5!1s0x14b21cbd10b6e98b:0x1ae2a8c67eed005a!8m2!3d40.8444866!4d25.8735221!16s%2Fg%2F1ygvstz_l?entry=ttu",
+        "lat": 40.8444906,
+        "lng": 25.8709472,
+        "page": 6
+    },
+    {
+        "name": "(Διευθ. Δικαστηρίων 47)",
+        "url": "https://www.google.com/maps/place/Kellari+Pro/@40.8441256,25.8744607,17z/data=!3m1!4b1!4m6!3m5!1s0x14b21cbd6da53c25:0x51eb5be56a9419f9!8m2!3d40.8441256!4d25.8744607!16s%2Fg%2F12mkqy71l?entry=ttu",
+        "lat": 40.8441256,
+        "lng": 25.8744607,
+        "page": 6
+    },
+    {
+        "name": "(Διευθ. Απολλωνιάδος 12)",
+        "url": "https://www.google.com/maps/place/%CE%9B%CE%BF%CF%8D%CE%BA%CE%BF%CF%85%CE%BB%CE%BF%CF%82/@40.8419758,25.8658358,17z/data=!3m1!4b1!4m6!3m5!1s0x14b21cb95d5584fb:0x805dc2d2aefb4cdc!8m2!3d40.8419718!4d25.8684107!16s%2Fg%2F1hm2_q2_0?entry=ttu",
+        "lat": 40.8419758,
+        "lng": 25.8658358,
+        "page": 6
+    },
+    {
+        "name": "(Διευθ. Ιωακείμ Άκυρη 42)",
+        "url": "https://www.google.com/maps/place/Mageiri%C3%B3/@40.8481475,25.8700102,17z/data=!3m1!4b1!4m6!3m5!1s0x14b21ca31d1b246f:0xbcff1b80cdc44a35!8m2!3d40.8481435!4d25.8725851!16s%2Fg%2F11hctkxf5b?entry=ttu",
+        "lat": 40.8481475,
+        "lng": 25.8700102,
+        "page": 6
+    },
+    {
+        "name": "(Διευθ. Λεονταρίδου 11)",
+        "url": "https://www.google.com/maps/place/Leontaridou+20,+Alexandroupoli+681+00/@40.8459862,25.874053,17z/data=!3m1!4b1!4m6!3m5!1s0x14b21c98120a95d9:0x869a48a67869371!8m2!3d40.8459822!4d25.8766279!16s%2Fg%2F11cs71p8qc?entry=ttu",
+        "lat": 40.8459862,
+        "lng": 25.874053,
+        "page": 6
+    },
+    {
+        "name": "(Διευθ. Κύπρου 12)",
+        "url": "https://www.google.com/maps/place/%CE%A4%CE%B1%CE%BC%CE%AC%CE%BC+Tamam/@40.8446443,25.876292,17z/data=!3m1!4b1!4m6!3m5!1s0x14b21c97e470b59d:0xbd0b037ad299118b!8m2!3d40.8446443!4d25.876292!16s%2Fg%2F11bxjgpbt0?entry=ttu",
+        "lat": 40.8446443,
+        "lng": 25.876292,
+        "page": 6
+    },
+    {
+        "name": "(Διευθ. Ελ.Βενιζέλου 28)",
+        "url": "https://www.google.com/maps/place/Tentzeris+-+%CE%A4%CE%B5%CE%BD%CF%84%CE%B6%CE%B5%CF%81%CE%B7%CF%82/@40.8465161,25.8734446,17z/data=!3m1!4b1!4m6!3m5!1s0x14b21dde0bc336c3:0x1e015d94535b6c5a!8m2!3d40.8465121!4d25.8760195!16s%2Fg%2F11rwpks44g?entry=ttu",
+        "lat": 40.8465161,
+        "lng": 25.8734446,
+        "page": 6
+    },
+    {
+        "name": "(Διευθ. Εθνικής Αντιστάσεως 10)",
+        "url": "https://www.google.com/maps/place/Aparto+Bistro+%E2%80%A2+Cafe+Bar/@40.9353588,24.4048102,17z/data=!3m1!4b1!4m6!3m5!1s0x14aebb736380213d:0x249a0cc4e0a86384!8m2!3d40.9353588!4d24.4073798!16s%2Fg%2F11c5hhyy0q?entry=ttu",
+        "lat": 40.9353588,
+        "lng": 24.4048102,
+        "page": 7
+    },
+    {
+        "name": "(Διευθ. Ερυθρού Σταυρού 4)",
+        "url": "https://www.google.com/maps/place/Palladio+24%2F7/@40.9363047,24.4084579,17z/data=!3m1!4b1!4m6!3m5!1s0x14aebb9264f61529:0x265e2f5636ab347f!8m2!3d40.9363047!4d24.4110275!16s%2Fg%2F11cnb7r10s?entry=ttu",
+        "lat": 40.9363047,
+        "lng": 24.4084579,
+        "page": 7
+    },
+    {
+        "name": "(Διευθ. Ελ Βενιζέλου 26)",
+        "url": "https://www.google.com/maps/place/Pasta+e+Cocktail+Bar/@40.9371269,24.4072697,17z/data=!3m1!4b1!4m6!3m5!1s0x14aebbd50b354bf7:0x5b9a84da1b61601d!8m2!3d40.9371269!4d24.4098393!16s%2Fg%2F11t3223cy5?entry=ttu",
+        "lat": 40.9371269,
+        "lng": 24.4072697,
+        "page": 7
+    },
+    {
+        "name": "(Διευθ. Εθνικής Αντιστάσεως 16)",
+        "url": "https://www.google.com/maps/place/Vouka/@40.9353248,24.4041422,17z/data=!3m1!4b1!4m6!3m5!1s0x14aebb9c49600b6b:0xc5f9ffac615219af!8m2!3d40.9353208!4d24.4067171!16s%2Fg%2F11p73c9_j3?entry=ttu",
+        "lat": 40.9353248,
+        "lng": 24.4041422,
+        "page": 7
+    },
+    {
+        "name": "(Διευθ. Εθνάρχου Μακαρίου 20)",
+        "url": "https://www.google.com/maps/place/%CE%95%CE%BB%CE%AD%CF%86%CE%B1%CE%BD%CF%84%CE%B1%CF%82+Gastrobar/@40.9394815,24.4067819,17z/data=!3m1!4b1!4m6!3m5!1s0x14aebb73b9e50301:0xd2284df31718aa00!8m2!3d40.9394815!4d24.4093515!16s%2Fg%2F11l308lmkf?entry=ttu",
+        "lat": 40.9394815,
+        "lng": 24.4067819,
+        "page": 7
+    },
+    {
+        "name": "(Διευθ. Ελ. Βενιζέλου 8)",
+        "url": "https://www.google.com/maps/place/%CE%97+%CE%93%CE%AC%CF%83%CF%84%CF%81%CE%B1+%CE%A3%CF%84%CE%BF%CE%BD+%CE%9E%CF%85%CE%BB%CF%8C%CF%86%CE%BF%CF%85%CF%81%CE%BD%CE%BF/@40.9360164,24.4100836,17z/data=!3m1!4b1!4m6!3m5!1s0x14aebb7877c6b803:0x815baf0ea147220d!8m2!3d40.9360164!4d24.4126532!16s%2Fg%2F11ghlk1dn5?entry=ttu",
+        "lat": 40.9360164,
+        "lng": 24.4100836,
+        "page": 7
+    },
+    {
+        "name": "(Διευθ. Σπετσών 31)",
+        "url": "https://www.google.com/maps/place/Kantinara/@40.9361394,24.4110669,17z/data=!3m1!4b1!4m6!3m5!1s0x14aebb39d0f32237:0xcdef7676500f2cd9!8m2!3d40.9361394!4d24.4136365!16s%2Fg%2F11fj6jqvg2?entry=ttu",
+        "lat": 40.9361394,
+        "lng": 24.4110669,
+        "page": 7
+    },
+    {
+        "name": "(Διευθ. Πλατεία Καραολή και Δημητρίου 36)",
+        "url": "https://www.google.com/maps/place/%CE%A4%CF%83%CE%B1%CE%BB%CE%B1%CF%80%CE%B5%CF%84%CE%B5%CE%B9%CE%BD%CF%8C%CF%82+(Tsalapeteinos+Urban+Farm)/@40.9355266,24.4105135,17z/data=!3m1!4b1!4m6!3m5!1s0x14aebb7113ad73d7:0xb5c4d8a24c6bbef!8m2!3d40.9355266!4d24.4130831!16s%2Fg%2F11cn8s30d3?entry=ttu",
+        "lat": 40.9355266,
+        "lng": 24.4105135,
+        "page": 7
+    },
+    {
+        "name": "(Διευθ. Δημητριάδος 168)",
+        "url": "https://www.google.com/maps/place/Anthema/@39.3591881,22.9465619,17z/data=!3m1!4b1!4m6!3m5!1s0x14a76c633f74ae4b:0x65c437c11922a5e9!8m2!3d39.3591881!4d22.9491315!16s%2Fg%2F11h461s99l?entry=ttu",
+        "lat": 39.3591881,
+        "lng": 22.9465619,
+        "page": 7
+    },
+    {
+        "name": "(Διευθ. Καρταλη Ιωάννη 39)",
+        "url": "https://www.google.com/maps/place/Avli+Eatery/@39.3601726,22.9516326,17z/data=!3m1!4b1!4m6!3m5!1s0x14a76d99fa1a9851:0xa1c589fcb998ada3!8m2!3d39.3601726!4d22.9542022!16s%2Fg%2F11skzhvq12?entry=ttu",
+        "lat": 39.3601726,
+        "lng": 22.9516326,
+        "page": 7
+    },
+    {
+        "name": "(Διευθ. Τάκη Οικονομάκη 53 Β)",
+        "url": "https://www.google.com/maps/place/Black+Sheep+Street+Food/@39.361068,22.9481681,17z/data=!3m1!4b1!4m6!3m5!1s0x14a76d2e67ea6169:0x176e7534927926ce!8m2!3d39.361068!4d22.9507377!16s%2Fg%2F11kn0blsq5?entry=ttu",
+        "lat": 39.361068,
+        "lng": 22.9481681,
+        "page": 7
+    },
+    {
+        "name": "(Διευθ. Δον Δαλεζιου 6)",
+        "url": "https://www.google.com/maps/place/Don+Restaurant+%7C+Volos/@39.3613713,22.9469217,17z/data=!3m1!4b1!4m6!3m5!1s0x14a76d9285ea1de9:0xf5be748c02bcc60b!8m2!3d39.3613713!4d22.9494913!16s%2Fg%2F11rmt_jj3n?entry=ttu",
+        "lat": 39.3613713,
+        "lng": 22.9469217,
+        "page": 7
+    },
+    {
+        "name": "(Διευθ. Ιάσωνος 131)",
+        "url": "https://www.google.com/maps/place/IL+BUCO/@39.3588909,22.9463122,17z/data=!3m1!4b1!4m6!3m5!1s0x14a76d8b9dcd5fa1:0xaa7d8c75030ad5de!8m2!3d39.3588909!4d22.9488818!16s%2Fg%2F11h12d923_?entry=ttu",
+        "lat": 39.3588909,
+        "lng": 22.9463122,
+        "page": 7
+    },
+    {
+        "name": "(Διευθ. Εργατικού κέντρου 13)",
+        "url": "https://www.google.com/maps/place/It's+greek+to+me/@39.3607314,22.9447132,17z/data=!3m1!4b1!4m6!3m5!1s0x14a76da9694d33c9:0xad2e166917670bd5!8m2!3d39.3607314!4d22.9472828!16s%2Fg%2F11fp7tspwq?entry=ttu",
+        "lat": 39.3607314,
+        "lng": 22.9447132,
+        "page": 7
+    },
+    {
+        "name": "(Διευθ. Φιλίππου Ιωάννη 2)",
+        "url": "https://www.google.com/maps/place/Lola+%26+Luna/@39.3539472,22.9548801,17z/data=!3m1!4b1!4m6!3m5!1s0x14a76c6805c931bf:0xc92ea809776df6f7!8m2!3d39.3539472!4d22.9574497!16s%2Fg%2F11b8_qyx4q?entry=ttu",
+        "lat": 39.3539472,
+        "lng": 22.9548801,
+        "page": 7
+    },
+    {
+        "name": "(Διευθ. Κουμουνδούρου 21)",
+        "url": "https://www.google.com/maps/place/Mamakas/@39.3594934,22.946986,17z/data=!3m1!4b1!4m6!3m5!1s0x14a76c6316f15007:0x84952f68d9b36aae!8m2!3d39.3594934!4d22.9495556!16s%2Fg%2F11gdkq_03z?entry=ttu",
+        "lat": 39.3594934,
+        "lng": 22.946986,
+        "page": 7
+    },
+    {
+        "name": "(Διευθ. Δον Δαλεζιου 8)",
+        "url": "https://www.google.com/maps/place/Red+Nose+Bar/@39.3614557,22.9495635,17z/data=!3m1!4b1!4m6!3m5!1s0x14a76d5a3fd7cf4d:0x241c90d27a03513d!8m2!3d39.3614557!4d22.9495635!16s%2Fg%2F11g0tl3ntr?entry=ttu",
+        "lat": 39.3614557,
+        "lng": 22.9495635,
+        "page": 7
+    },
+    {
+        "name": "(Διευθ. Αργοναυτών 45)",
+        "url": "https://www.google.com/maps/place/TERRA+RESTO/@39.3589818,22.944584,17z/data=!3m1!4b1!4m6!3m5!1s0x14a76c64ade29c3f:0xc1d432665a617a6c!8m2!3d39.3589818!4d22.9471536!16s%2Fg%2F11bxc3_gby?entry=ttu",
+        "lat": 39.3589818,
+        "lng": 22.944584,
+        "page": 7
+    },
+    {
+        "name": "(Διευθ. Αλοννήσου 3)",
+        "url": "https://www.google.com/maps/place/Vinsanto/@39.3595144,22.9454665,17z/data=!3m1!4b1!4m6!3m5!1s0x14a76c63593ada27:0x837387c5cd72dbd8!8m2!3d39.3595144!4d22.9480361!16s%2Fg%2F11f15mwhjk?entry=ttu",
+        "lat": 39.3595144,
+        "lng": 22.9454665,
+        "page": 7
+    },
+    {
+        "name": "(Διευθ. Σαρανταπόρου 39.41)",
+        "url": "https://www.google.com/maps/place/Veggera/@39.3631725,22.936103,17z/data=!3m1!4b1!4m6!3m5!1s0x14a76c6e78eb5515:0x86155f257fa02539!8m2!3d39.3631725!4d22.936103!16s%2Fg%2F11cjk5z4yv?entry=ttu",
+        "lat": 39.3631725,
+        "lng": 22.936103,
+        "page": 7
+    },
+    {
+        "name": "(Διευθ. Δήμαρχου Γεωργιάδου 152)",
+        "url": "https://www.google.com/maps/place/%CE%98%CE%95%CE%9F%CE%9B%CE%9F%CE%93%CE%97%CE%A3+%CE%A4%CE%91%CE%92%CE%95%CE%A1%CE%9D%CE%91/@39.364941,22.9491396,17z/data=!3m1!4b1!4m6!3m5!1s0x14a76c604ac39297:0x1af5f00b78dcd1d2!8m2!3d39.364941!4d22.9517092!16s%2Fg%2F11cjnpr9hk?entry=ttu",
+        "lat": 39.364941,
+        "lng": 22.9491396,
+        "page": 7
+    },
+    {
+        "name": "(Διευθ. Σκύρου 12-16)",
+        "url": "https://www.google.com/maps/place/Plagios/@39.3597037,22.9483478,17z/data=!3m1!4b1!4m6!3m5!1s0x14a76c62fb437699:0x611d187c8ad5e4a8!8m2!3d39.3597037!4d22.9509174!16s%2Fg%2F11c1p6f9qh?entry=ttu",
+        "lat": 39.3597037,
+        "lng": 22.9483478,
+        "page": 7
+    },
+    {
+        "name": "(Διευθ. Γαμβέτα 4)",
+        "url": "https://www.google.com/maps/place/%CE%A3%CF%80%CE%B9%CF%84%CE%B9%CE%BA%CE%AE+%CE%9C%CF%80%CE%BF%CF%85%CE%BA%CE%B9%CE%AC/@39.3579289,22.9475356,17z/data=!3m1!4b1!4m6!3m5!1s0x14a76c632cb31deb:0x5deb646ba61b5c83!8m2!3d39.3579289!4d22.9501052!16s%2Fg%2F11c0r5hjws?entry=ttu",
+        "lat": 39.3579289,
+        "lng": 22.9475356,
+        "page": 7
+    },
+    {
+        "name": "(Διευθ. Μελούνας 6)",
+        "url": "https://www.google.com/maps/place/Staphylos/@39.362749,22.9343484,17z/data=!3m1!4b1!4m6!3m5!1s0x14a76c6e668648d9:0x9641568938b80195!8m2!3d39.3627449!4d22.9369233!16s%2Fg%2F11ckfd_1d9?entry=ttu",
+        "lat": 39.362749,
+        "lng": 22.9343484,
+        "page": 7
+    },
+    {
+        "name": "(Διευθ. Αγχίαλου 6)",
+        "url": "https://www.google.com/maps/place/The+Fat+Pea/@39.361555,22.9362227,17z/data=!3m1!4b1!4m6!3m5!1s0x14a76c6e0f0a622b:0x79ed2f69645337aa!8m2!3d39.361555!4d22.9362227!16s%2Fg%2F11c2pkwmm7?entry=ttu",
+        "lat": 39.361555,
+        "lng": 22.9362227,
+        "page": 7
+    },
+    {
+        "name": "(Διευθ. Κουμουνδούρου 7)",
+        "url": "https://www.google.com/maps/place/%CE%A4%CF%85%CF%81%CE%AC%CE%BA%CE%B9+%CE%92%CF%8C%CE%BB%CE%BF%CF%82/@39.3590476,22.9465644,17z/data=!3m1!4b1!4m6!3m5!1s0x14a76d5bde4baccb:0x101d47914107ee63!8m2!3d39.3590476!4d22.949134!16s%2Fg%2F11q56x9lvp?entry=ttu",
+        "lat": 39.3590476,
+        "lng": 22.9465644,
+        "page": 7
+    },
+    {
+        "name": "(Διευθ. Καπετάν Κρόμπα 8)",
+        "url": "https://www.google.com/maps/place/Bottiglia+food+wine+love/@37.0424308,22.1097379,17z/data=!3m1!4b1!4m6!3m5!1s0x1361b19b4db3a985:0xedc4b415c2b8599!8m2!3d37.0424308!4d22.1123182!16s%2Fg%2F11sd7rlf5v?entry=ttu",
+        "lat": 37.0424308,
+        "lng": 22.1097379,
+        "page": 8
+    },
+    {
+        "name": "(Διευθ. Πέτρου Καρακούση 1)",
+        "url": "https://www.google.com/maps/place/Horizon+Blu/@37.022773,22.1317407,17z/data=!3m1!4b1!4m9!3m8!1s0x1361ba0701da300b:0x13540fcf67e58217!5m2!4m1!1i2!8m2!3d37.022773!4d22.134321!16s%2Fg%2F11b63cgbrc?entry=ttu",
+        "lat": 37.022773,
+        "lng": 22.1317407,
+        "page": 8
+    },
+    {
+        "name": "(Διευθ. Ναυαρίνου 237)",
+        "url": "https://www.google.com/maps/place/Yiamas+Gastro+Bar/@37.0213188,22.1396119,17z/data=!3m1!4b1!4m6!3m5!1s0x1361bb5bc3eca411:0x326ca33b4c3d29a2!8m2!3d37.0213188!4d22.1421922!16s%2Fg%2F11g0hyzbmd?entry=ttu",
+        "lat": 37.0213188,
+        "lng": 22.1396119,
+        "page": 8
+    },
+    {
+        "name": "(Διευθ. Βαλαωρίτου 13)",
+        "url": "https://www.google.com/maps/place/(%CE%9A%CE%B1%CF%84%CE%B5%CE%BB%CE%AC%CE%BD%CE%BF%CF%82)+%CE%91%CE%BC%CE%B1%CE%BB%CE%B9%CE%B1'%CF%82+%CE%BC%CF%85%CF%83%CF%84%CE%B9%CE%BA%CE%AD%CF%82+%CF%83%CF%85%CE%BD%CF%84%CE%B1%CE%B3%CE%AD%CF%82/@37.0371209,22.1104259,17z/data=!3m1!4b1!4m6!3m5!1s0x1361b094f21726f5:0x838d2af598fd71d1!8m2!3d37.0371209!4d22.1130062!16s%2Fg%2F1tfv793l?entry=ttu",
+        "lat": 37.0371209,
+        "lng": 22.1104259,
+        "page": 8
+    },
+    {
+        "name": "(Διευθ. Νέδοντος 61)",
+        "url": "https://www.google.com/maps/place/Bros+Angelou+Chouliara+O.E./@37.0430968,22.1092563,17z/data=!3m1!4b1!4m6!3m5!1s0x1361b0911890cebf:0x217809ea4598894b!8m2!3d37.0430968!4d22.1118366!16s%2Fg%2F11xj4rlsv?entry=ttu",
+        "lat": 37.0430968,
+        "lng": 22.1092563,
+        "page": 8
+    },
+    {
+        "name": "(Διευθ. Μιαούλη 30)",
+        "url": "https://www.google.com/maps/place/Aphr%C3%A1lato/@37.0264276,22.1084323,17z/data=!3m1!4b1!4m6!3m5!1s0x1361bbb4cca63c4b:0x8c7fa3d50c6a0534!8m2!3d37.0264276!4d22.1110126!16s%2Fg%2F11q97qgj3t?entry=ttu",
+        "lat": 37.0264276,
+        "lng": 22.1084323,
+        "page": 8
+    },
+    {
+        "name": "(Διευθ. Υπαπαντής 7)",
+        "url": "https://www.google.com/maps/place/Thiasos/@37.0432761,22.1113431,17z/data=!3m1!4b1!4m6!3m5!1s0x1361b096c8c97539:0xb8f30065ddcc8a34!8m2!3d37.0432761!4d22.1139234!16s%2Fg%2F11cm05p7xn?entry=ttu",
+        "lat": 37.0432761,
+        "lng": 22.1113431,
+        "page": 8
+    },
+    {
+        "name": "(Διευθ. Σαλαμίνος 46)",
+        "url": "https://www.google.com/maps/place/%CE%9A%CE%AC%CF%80%CF%89%CF%82+%CE%B1%CE%BB%CE%BB%CE%B9%CF%8E%CF%82/@37.0251192,22.1025345,17z/data=!3m1!4b1!4m6!3m5!1s0x1361ba7a3af40533:0x4eda226789efd084!8m2!3d37.0251192!4d22.1051148!16s%2Fg%2F11hbpzpcx0?entry=ttu",
+        "lat": 37.0251192,
+        "lng": 22.1025345,
+        "page": 8
+    },
+    {
+        "name": "(Διευθ. Αρτέμιδος 104)",
+        "url": "https://www.google.com/maps/place/Kentrikon+Restaurant+-+Meze/@37.0413848,22.1085531,17z/data=!3m1!4b1!4m6!3m5!1s0x1361b090ed2c004b:0xc7fdd4ba23de563a!8m2!3d37.0413848!4d22.1111334!16s%2Fg%2F11ckh0wqp_?entry=ttu",
+        "lat": 37.0413848,
+        "lng": 22.1085531,
+        "page": 8
+    },
+    {
+        "name": "(Διευθ. Αμφείας & Υπαπάντη 3)",
+        "url": "https://www.google.com/maps/place/Ladolemono/@37.0432021,22.0953225,15z/data=!3m1!4b1!4m6!3m5!1s0x1361b096c8c8b595:0xc1dc05caf180894!8m2!3d37.0432035!4d22.1137549!16s%2Fg%2F11cnsdtzx3?entry=ttu",
+        "lat": 37.0432021,
+        "lng": 22.0953225,
+        "page": 8
+    },
+    {
+        "name": "(Διευθ. Υπαπάντης 10)",
+        "url": "https://www.google.com/maps/place/%CE%9C%CE%B5+%CF%84%CE%B1+%CE%BA%CF%81%CE%B5%CE%BC%CE%BC%CF%85%CE%B4%CE%AC%CE%BA%CE%B9%CE%B1/@37.0431319,22.111405,17z/data=!3m1!4b1!4m6!3m5!1s0x1361b1250adf2aa1:0xcc80fd1783d71da9!8m2!3d37.0431319!4d22.1139853!16s%2Fg%2F11fsvphr5c?entry=ttu",
+        "lat": 37.0431319,
+        "lng": 22.111405,
+        "page": 8
+    },
+    {
+        "name": "(Διευθ. Διοσυθομάτων 5)",
+        "url": "https://www.google.com/maps/place/Mosaiko/@37.0440557,22.1104244,17z/data=!3m1!4b1!4m6!3m5!1s0x1361b0914dc99e71:0x8bc9ad6fd9bff23c!8m2!3d37.0440557!4d22.1130047!16s%2Fg%2F11csrxtcqb?entry=ttu",
+        "lat": 37.0440557,
+        "lng": 22.1104244,
+        "page": 8
+    },
+    {
+        "name": "(Διευθ. Τσαμάδου 7)",
+        "url": "https://www.google.com/maps/place/%CE%A3%CF%80%CE%B9%CF%84%CE%B9%CE%BA%CF%8C+%CF%86%CE%B1%CE%B3%CE%B7%CF%84%CF%8C+%C2%AB%CE%9F+%CE%A0%CE%BF%CE%BB%CF%85%CF%87%CF%81%CF%8C%CE%BD%CE%B7%CF%82%C2%BB/@37.0265931,22.109254,17z/data=!3m1!4b1!4m6!3m5!1s0x1361ba7692a87989:0x22107d5e122065a1!8m2!3d37.0265931!4d22.1118343!16s%2Fg%2F11b76q3rv3?entry=ttu",
+        "lat": 37.0265931,
+        "lng": 22.109254,
+        "page": 8
+    },
+    {
+        "name": "(Διευθ. Υπαπάντης 32)",
+        "url": "https://www.google.com/maps/place/Oinopantop%C5%8Dleion/@37.0437203,22.1125911,17z/data=!3m1!4b1!4m6!3m5!1s0x1361b09699e53781:0xb28cfb519ab3adbe!8m2!3d37.0437203!4d22.1151714!16s%2Fg%2F11b7hfp8t4?entry=ttu",
+        "lat": 37.0437203,
+        "lng": 22.1125911,
+        "page": 8
+    },
+    {
+        "name": "(Διευθ. Ναυαρίνου 167)",
+        "url": "https://www.google.com/maps/place/Sto+Kyma/@37.0241525,22.1091528,15z/data=!3m1!4b1!4m6!3m5!1s0x1361ba09a850a9db:0x653ea8045600b8ee!8m2!3d37.0241539!4d22.1275852!16s%2Fg%2F11byl2g0_v?entry=ttu",
+        "lat": 37.0241525,
+        "lng": 22.1091528,
+        "page": 8
+    },
+    {
+        "name": "(Διευθ. Σπάρτης 53)",
+        "url": "https://www.google.com/maps/place/Ta+Rolla/@37.0446521,22.1102542,17z/data=!3m1!4b1!4m6!3m5!1s0x1361b0940f9f245d:0xe75a1fa56df7f742!8m2!3d37.0446521!4d22.1128345!16s%2Fg%2F11btn14fhh?entry=ttu",
+        "lat": 37.0446521,
+        "lng": 22.1102542,
+        "page": 8
+    },
+    {
+        "name": "(Διευθ. Υπαπαντής 35)",
+        "url": "https://www.google.com/maps/place/Foino/@37.0440133,22.1127323,17z/data=!3m1!4b1!4m6!3m5!1s0x1361b11286eed3cb:0xa243cb8fd8e3e4f9!8m2!3d37.0440133!4d22.1153126!16s%2Fg%2F11ny1jggd2?entry=ttu",
+        "lat": 37.0440133,
+        "lng": 22.1127323,
+        "page": 8
+    },
+    {
+        "name": "(Διευθ. Σοφού 11 & Δημοσθένους, Βέροια)",
+        "url": "https://www.google.com/maps/place/12+Grada/@40.5228047,22.1977865,17z/data=!3m1!4b1!4m6!3m5!1s0x135792849280463b:0x1714fd08001a219f!8m2!3d40.5228047!4d22.2003614!16s%2Fg%2F11h0pb5cn?entry=ttu",
+        "lat": 40.5228047,
+        "lng": 22.1977865,
+        "page": 9
+    },
+    {
+        "name": "(Διευθ. Ελιάς 14, Βέροια)",
+        "url": "https://www.google.com/maps/place/Beluga+Cafe+%26+Restaurant+Bar/@40.5231838,22.2041762,17z/data=!3m1!4b1!4m6!3m5!1s0x1357929a49b0001b:0x99f38efa88548396!8m2!3d40.5231838!4d22.2067511!16s%2Fg%2F11ddxv5fkh?entry=ttu",
+        "lat": 40.5231838,
+        "lng": 22.2041762,
+        "page": 9
+    },
+    {
+        "name": "(Διευθ. Πολυχώρος πάρκου ελιάς, Βέροια)",
+        "url": "https://www.google.com/maps/place/MASNA+Restaurant/@40.5231997,22.2051636,17z/data=!3m1!4b1!4m6!3m5!1s0x135793707065be61:0x2e98c26bc1b4ac2c!8m2!3d40.5231997!4d22.2077385!16s%2Fg%2F11h6s25fch?entry=ttu",
+        "lat": 40.5231997,
+        "lng": 22.2051636,
+        "page": 9
+    },
+    {
+        "name": "(Διευθ. Μερκούριου Καρακωστή 13, Βέροια)",
+        "url": "https://www.google.com/maps/place/B%C3%A1trachos/@40.52438,22.2028113,17z/data=!3m1!4b1!4m6!3m5!1s0x1357929a8ab593c5:0xcc2a0b71517bb061!8m2!3d40.52438!4d22.2053862!16s%2Fg%2F1hc1nvhxs?entry=ttu",
+        "lat": 40.52438,
+        "lng": 22.2028113,
+        "page": 9
+    },
+    {
+        "name": "(Διευθ. Τσαλδάρη 37- Kεντρικής 74, Βέροια)",
+        "url": "https://www.google.com/maps/place/Kivotos+Cafe+Bar/@40.5237565,22.2005132,17z/data=!3m1!4b1!4m6!3m5!1s0x1357929ad7a6080d:0x658570e1b773845f!8m2!3d40.5237565!4d22.2030881!16s%2Fg%2F1q6h_qt9y?entry=ttu",
+        "lat": 40.5237565,
+        "lng": 22.2005132,
+        "page": 9
+    },
+    {
+        "name": "(Διευθ. Θεσσαλονίκης 12, Βέροια)",
+        "url": "https://www.google.com/maps/place/%CE%A6%CE%B9%CE%BB%CE%AF%CF%80%CF%80%CE%B5%CE%B9%CE%BF+%CE%95%CF%83%CF%84%CE%B9%CE%B1%CF%84%CF%8C%CF%81%CE%B9%CE%BF/@40.531811,22.201206,17z/data=!3m1!4b1!4m6!3m5!1s0x135793167589c1f7:0xb617da30f752dd9b!8m2!3d40.531811!4d22.2037809!16s%2Fg%2F11g4g2_y16?entry=ttu",
+        "lat": 40.531811,
+        "lng": 22.201206,
+        "page": 9
+    },
+    {
+        "name": "(Διευθ. Ιθάκης 1, Βέροια)",
+        "url": "https://www.google.com/maps/place/%CE%A6%CE%9B%CE%91%CE%9C%CE%9F%CE%A5%CE%A1%CE%99%CE%95%CE%A3/@40.5095274,22.1891252,17z/data=!3m1!4b1!4m6!3m5!1s0x13578d781c90d8b3:0xd658e0e73a226b8e!8m2!3d40.5095274!4d22.1917001!16s%2Fg%2F11gbl33v3d?entry=ttu",
+        "lat": 40.5095274,
+        "lng": 22.1891252,
+        "page": 9
+    },
+    {
+        "name": "(Διευθ. Αγίου Νικολάου, Νάουσα)",
+        "url": "https://www.google.com/maps/place/Ger%C3%A1nia/@40.6136684,22.0457927,17z/data=!3m1!4b1!4m6!3m5!1s0x135790a790251913:0xeceb9f9f3d8f4749!8m2!3d40.6136684!4d22.0483676!16s%2Fg%2F11c5rtv2vf?entry=ttu",
+        "lat": 40.6136684,
+        "lng": 22.0457927,
+        "page": 9
+    },
+    {
+        "name": "(Διευθ. Αλεξάνδρου Χωνου 32, Νάουσα)",
+        "url": "https://www.google.com/maps/place/%221902%22+(+The+Palea+Poli+Restaurant)/@40.630061,22.0680083,17z/data=!3m1!4b1!4m6!3m5!1s0x1357977eb18f83bd:0xcdbd99875be9c497!8m2!3d40.630061!4d22.0705832!16s%2Fg%2F11h11bgmkn?entry=ttu",
+        "lat": 40.630061,
+        "lng": 22.0680083,
+        "page": 9
+    },
+    {
+        "name": "(Διευθ. Καρατάσου 17, Νάουσα)",
+        "url": "https://www.google.com/maps/place/%CE%95%CF%83%CF%84%CE%B9%CE%B1%CF%84%CF%8C%CF%81%CE%B9%CE%BF+%CE%A3%CF%80%CE%BF%CE%BD%CE%B4%CE%AE/@40.6309298,22.0672043,17z/data=!3m1!4b1!4m6!3m5!1s0x13579727b07f62c9:0x14088bf55af97926!8m2!3d40.6309298!4d22.0697792!16s%2Fg%2F11h6s8lhm9?entry=ttu",
+        "lat": 40.6309298,
+        "lng": 22.0672043,
+        "page": 9
+    },
+    {
+        "name": "(Διευθ. Αναγεννήσεως 1, Βεργίνα)",
+        "url": "https://www.google.com/maps/place/Stou+Charatsi/@40.4860444,22.3151379,17z/data=!3m1!4b1!4m6!3m5!1s0x1357f20e5f55cdf1:0x2a0313b65b2524b8!8m2!3d40.4860444!4d22.3177128!16s%2Fg%2F11gf9dy0bh?entry=ttu",
+        "lat": 40.4860444,
+        "lng": 22.3151379,
+        "page": 9
+    },
+    {
+        "name": "(Διευθ. Μ. Παπασιβένα 6, Έδεσσα)",
+        "url": "https://www.google.com/maps/place/Stelle+Ristorante/@40.8009403,22.0467016,17z/data=!3m1!4b1!4m6!3m5!1s0x1357bbe856f2d281:0x5dd01192d521818f!8m2!3d40.8009363!4d22.0492765!16s%2Fg%2F11rmn62t4x?entry=ttu",
+        "lat": 40.8009403,
+        "lng": 22.0467016,
+        "page": 10
+    },
+    {
+        "name": "(Διευθ. Πάρκο Καταρρακτών, Έδεσσα)",
+        "url": "https://www.google.com/maps/place/Katarraktes+Complex+-+Restaurant/@40.8040762,22.0525128,17z/data=!3m1!4b1!4m6!3m5!1s0x1357bb316c7fb173:0x39115b6a1d03cb13!8m2!3d40.8040722!4d22.0550877!16s%2Fg%2F11fy_qgjk5?entry=ttu",
+        "lat": 40.8040762,
+        "lng": 22.0525128,
+        "page": 10
+    },
+    {
+        "name": "(Διευθ. Σαφραμπολεως, Σκύδρα)",
+        "url": "https://www.google.com/maps/place/Gustosa/@40.7659353,22.1533858,17z/data=!3m1!4b1!4m6!3m5!1s0x1357b9981b3d2def:0x10f1fa0cda4a3546!8m2!3d40.7659313!4d22.1559607!16s%2Fg%2F11ry3hy2hl?entry=ttu",
+        "lat": 40.7659353,
+        "lng": 22.1533858,
+        "page": 10
+    },
+    {
+        "name": "(Διευθ. ΟΣΕ Σκύδρα)",
+        "url": "https://www.google.com/maps/place/Bagonia/@40.7692186,22.1542053,17z/data=!3m1!4b1!4m6!3m5!1s0x1357b933b8d0cad1:0xa203269d3f720337!8m2!3d40.7692146!4d22.1567802!16s%2Fg%2F11fr6z1n8t?entry=ttu",
+        "lat": 40.7692186,
+        "lng": 22.1542053,
+        "page": 10
+    },
+    {
+        "name": "(Διευθ. Κύπρου 5, Αριδαία)",
+        "url": "https://www.google.com/maps/place/Capriccioza+Pizza+%26+Pasta/@40.9736,22.0598611,17z/data=!3m1!4b1!4m6!3m5!1s0x1357b2892631db8d:0xac759e9725d87731!8m2!3d40.973596!4d22.062436!16s%2Fg%2F11crstqy8v?entry=ttu",
+        "lat": 40.9736,
+        "lng": 22.0598611,
+        "page": 10
+    },
+    {
+        "name": "(Διευθ. Κύπρου 14, Αριδαία)",
+        "url": "https://www.google.com/maps/place/Coup+Espresso+%26+Wine+Bar/@40.9740994,22.0597087,17z/data=!3m1!4b1!4m6!3m5!1s0x1357b288d884f787:0x2b1e4c9d469edaf8!8m2!3d40.9740954!4d22.0622836!16s%2Fg%2F11c70cck_4?entry=ttu",
+        "lat": 40.9740994,
+        "lng": 22.0597087,
+        "page": 10
+    },
+    {
+        "name": "(Διευθ. Αθανάσιου Διάκου 9, Αριδαία)",
+        "url": "https://www.google.com/maps/place/Restaurant+%22Kosmas%22/@40.9742642,22.0606599,17z/data=!3m1!4b1!4m6!3m5!1s0x1357b2892b10217f:0x321874d1dbde5db0!8m2!3d40.9742602!4d22.0632348!16s%2Fg%2F11c52lms3x?entry=ttu",
+        "lat": 40.9742642,
+        "lng": 22.0606599,
+        "page": 10
+    },
+    {
+        "name": "(Διευθ. Αθανάσιου Διάκου 15 Αριδαία)",
+        "url": "https://www.google.com/maps/place/Kitchen/@40.9740176,22.0600449,17z/data=!3m1!4b1!4m6!3m5!1s0x1357b391628df833:0x8fb41a3c575be13!8m2!3d40.9740136!4d22.0626198!16s%2Fg%2F11smvm7npz?entry=ttu",
+        "lat": 40.9740176,
+        "lng": 22.0600449,
+        "page": 10
+    },
+    {
+        "name": "(Διευθ. Διοικητηρίου 8, Αριδαία)",
+        "url": "https://www.google.com/maps/place/Mageireio/@40.9717992,22.0603954,17z/data=!3m1!4b1!4m6!3m5!1s0x1357b3b4bcd171eb:0xa13d3a8566725395!8m2!3d40.9717952!4d22.0629703!16s%2Fg%2F11j7hmzkg9?entry=ttu",
+        "lat": 40.9717992,
+        "lng": 22.0603954,
+        "page": 10
+    },
+    {
+        "name": "(Διευθ. Λουτράκι Αλμωπίας)",
+        "url": "https://www.google.com/maps/place/%CE%9E%CE%B5%CE%BD%CF%8E%CE%BD%CE%B1%CF%82+%22%CE%A4%CE%BF+%CE%A7%CF%89%CF%81%CE%B9%CE%AC%CF%84%CE%B9%CE%BA%CE%BF%22/@40.9691709,21.9206933,17z/data=!3m1!4b1!4m6!3m5!1s0x1357abc35757cd6d:0xfa61a7690e8884b7!8m2!3d40.9691669!4d21.9232682!16s%2Fg%2F1hc3p_scm?entry=ttu",
+        "lat": 40.9691709,
+        "lng": 21.9206933,
+        "page": 10
+    },
+    {
+        "name": "(Διευθ. Όρμα)",
+        "url": "https://www.google.com/maps/place/%CE%94%CE%B9%CF%8C%CE%BD%CF%85%CF%83%CE%BF%CF%82+%7C+Dionisos/@40.9515987,21.9240825,17z/data=!3m1!4b1!4m6!3m5!1s0x1357a967126dc3c1:0x6deeaf548baa3ae1!8m2!3d40.9515947!4d21.9266574!16s%2Fg%2F1tn_wmg2?entry=ttu",
+        "lat": 40.9515987,
+        "lng": 21.9240825,
+        "page": 10
+    },
+    {
+        "name": "(Διευθ. Όρμα)",
+        "url": "https://www.google.com/maps/place/Red+pepper/@40.9644101,21.9216213,17z/data=!3m1!4b1!4m6!3m5!1s0x1357abdc6a7a10df:0x10337e909b08c5f8!8m2!3d40.9644061!4d21.9241962!16s%2Fg%2F11bx8b2m_s?entry=ttu",
+        "lat": 40.9644101,
+        "lng": 21.9216213,
+        "page": 10
+    },
+    {
+        "name": "(Διευθ. Παλαιός Άγιος Αθανάσιος)",
+        "url": "https://www.google.com/maps/place/Kal%C3%BDva/@40.8411496,21.7678693,17z/data=!3m1!4b1!4m6!3m5!1s0x135709511fb77e27:0xfd39d21c108056c3!8m2!3d40.8411456!4d21.7704442!16s%2Fg%2F11c2mw8462?entry=ttu",
+        "lat": 40.8411496,
+        "lng": 21.7678693,
+        "page": 10
+    },
+    {
+        "name": "(Διευθ. Παλαιός Άγιος Αθανάσιος)",
+        "url": "https://www.google.com/maps/place/Katafygio+Tavern/@40.840861,21.7672534,17z/data=!3m1!4b1!4m6!3m5!1s0x1357a4cba76c6293:0xf6f8a055b2b1d1a!8m2!3d40.840857!4d21.7698283!16s%2Fg%2F1q5bl9v48?entry=ttu",
+        "lat": 40.840861,
+        "lng": 21.7672534,
+        "page": 10
+    },
+    {
+        "name": "(Διευθ. Ακροπόλεως Πέλλα)",
+        "url": "https://www.google.com/maps/place/The+Lemon/@40.7607322,22.5217254,17z/data=!3m1!4b1!4m6!3m5!1s0x1357d0aaacbfb30f:0x882725cda6ef495d!8m2!3d40.7607282!4d22.5243003!16s%2Fg%2F11byp6j0dt?entry=ttu",
+        "lat": 40.7607322,
+        "lng": 22.5217254,
+        "page": 10
+    },
+    {
+        "name": "(Διευθ, Καλλιθέα)",
+        "url": "https://www.google.com/maps/place/Agathi+koozina+bar/@40.0744401,23.4461647,17z/data=!3m1!4b1!4m6!3m5!1s0x14a62a4611a4480f:0x71e53db68be3abeb!8m2!3d40.074436!4d23.448745!16s%2Fg%2F1q62kshgf?entry=ttu",
+        "lat": 40.0744401,
+        "lng": 23.4461647,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Πευκοχώρι)",
+        "url": "https://www.google.com/maps/place/Bakalis/@39.9887116,23.6175079,17z/data=!3m1!4b1!4m6!3m5!1s0x14a6267ffc3dacab:0x381daf82df4c2f73!8m2!3d39.9887075!4d23.6200882!16s%2Fg%2F1hf3l924x?entry=ttu",
+        "lat": 39.9887116,
+        "lng": 23.6175079,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Κρυοπηγή)",
+        "url": "https://www.google.com/maps/place/Melisma/@40.0343709,23.4705072,17z/data=!3m1!4b1!4m6!3m5!1s0x14a62bbb6db45601:0x490de18f4cdf87a7!8m2!3d40.0343668!4d23.4730875!16s%2Fg%2F11ssd6hdsr?entry=ttu",
+        "lat": 40.0343709,
+        "lng": 23.4705072,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Παραλία Πολυχρόνου)",
+        "url": "https://www.google.com/maps/place/Nefeli+Garden+Restaurant/@40.0185305,23.5247417,17z/data=!3m1!4b1!4m6!3m5!1s0x14a628d825143d8d:0x794eeb8db862eba8!8m2!3d40.0185264!4d23.527322!16s%2Fg%2F11bz4trwqn?entry=ttu",
+        "lat": 40.0185305,
+        "lng": 23.5247417,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Πευκοχώρι)",
+        "url": "https://www.google.com/maps/place/OUZERI+%22LAS-PAS%22/@39.9868132,23.6105896,17z/data=!3m1!4b1!4m6!3m5!1s0x14a625f3557739b9:0x513c85efeb094c21!8m2!3d39.9868091!4d23.6131699!16s%2Fg%2F11h18wngmw?entry=ttu",
+        "lat": 39.9868132,
+        "lng": 23.6105896,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Πευκοχώρι)",
+        "url": "https://www.google.com/maps/place/Aknos+Restaurant/@39.986969,23.6098291,17z/data=!3m1!4b1!4m6!3m5!1s0x14a625f1464607c7:0x5fc4bc1c864a6c08!8m2!3d39.9869649!4d23.6124094!16s%2Fg%2F11sz49lhsc?entry=ttu",
+        "lat": 39.986969,
+        "lng": 23.6098291,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Παλιά πλατεία Κρυοπηγής)",
+        "url": "https://www.google.com/maps/place/Anthoulas+Restaurant/@40.0342211,23.4703187,17z/data=!3m1!4b1!4m6!3m5!1s0x14a62be3e1317313:0xa966a3c5f428f1cc!8m2!3d40.034217!4d23.472899!16s%2Fg%2F12m9g5h69?entry=ttu",
+        "lat": 40.0342211,
+        "lng": 23.4703187,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Κρυοπηγή)",
+        "url": "https://www.google.com/maps/place/Ouzo+%22Balatsos%22/@40.0349125,23.4708393,17z/data=!3m1!4b1!4m6!3m5!1s0x14a62be168173113:0xc6738e690a72d94a!8m2!3d40.0349084!4d23.4734196!16s%2Fg%2F11c7v_w6k1?entry=ttu",
+        "lat": 40.0349125,
+        "lng": 23.4708393,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Καλλιθέα)",
+        "url": "https://www.google.com/maps/place/the+Meraki/@40.0739812,23.4443016,17z/data=!3m1!4b1!4m6!3m5!1s0x14a62a4f6f74d3e9:0x64addc3875a74603!8m2!3d40.0739771!4d23.4468819!16s%2Fg%2F11dfq2yc4x?entry=ttu",
+        "lat": 40.0739812,
+        "lng": 23.4443016,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Όρμος Παναγιάς)",
+        "url": "https://www.google.com/maps/place/Barsilico/@40.234006,23.7289921,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8976b41f5a423:0x9f51dd5dad07b47c!8m2!3d40.2340019!4d23.7315724!16s%2Fg%2F11kpb0lnwm?entry=ttu",
+        "lat": 40.234006,
+        "lng": 23.7289921,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Βουρβουρού)",
+        "url": "https://www.google.com/maps/place/Bokeh/@40.1872215,23.7893009,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8bd8064f31e2f:0x31a1356d63bb1193!8m2!3d40.1872174!4d23.7918812!16s%2Fg%2F11kqm9jxt8?entry=ttu",
+        "lat": 40.1872215,
+        "lng": 23.7893009,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Λιμάνι Πόρτο Καρράς)",
+        "url": "https://www.google.com/maps/place/Cavos+Cafe+Bar+Bistrot/@40.0737536,23.7938446,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8a142d2b1526d:0xb6f4e77b9a5843f7!8m2!3d40.0737495!4d23.7964249!16s%2Fg%2F11vq3ssbzp?entry=ttu",
+        "lat": 40.0737536,
+        "lng": 23.7938446,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Νικήτη)",
+        "url": "https://www.google.com/maps/place/CRISPY/@40.2180469,23.6638827,17z/data=!3m1!4b1!4m6!3m5!1s0x14a891a94860befb:0x8584967d7d11b6cc!8m2!3d40.2180428!4d23.666463!16s%2Fg%2F11jb27jhwk?entry=ttu",
+        "lat": 40.2180469,
+        "lng": 23.6638827,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Ιωάννη Καρρά, Ν. Μαρμαράς)",
+        "url": "https://www.google.com/maps/place/Deluxe+Pizza/@40.0949786,23.7824647,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8a1c9a5176125:0x4ccff45efd32c896!8m2!3d40.0949745!4d23.785045!16s%2Fg%2F11kyp7p_m2?entry=ttu",
+        "lat": 40.0949786,
+        "lng": 23.7824647,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Επαρ. Οδός Νικήτης Σάρτης)",
+        "url": "https://www.google.com/maps/place/Domestik/@40.2238988,23.6640703,17z/data=!3m1!4b1!4m6!3m5!1s0x14a89148a5ff4e87:0x8ecf52426c447225!8m2!3d40.2238947!4d23.6666506!16s%2Fg%2F11kq1brpqr?entry=ttu",
+        "lat": 40.2238988,
+        "lng": 23.6640703,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Πυργαδίκια)",
+        "url": "https://www.google.com/maps/place/Kouros+%CE%9A%CE%B1%CF%86%CE%B5%CE%BD%CE%B5%CE%AF%CE%BF+%CE%9C%CE%B5%CE%B6%CE%B5%CE%B4%CE%BF%CF%80%CE%BF%CE%BB%CE%B5%CE%B9%CE%BF/@40.3366998,23.7181423,17z/data=!3m1!4b1!4m6!3m5!1s0x14a895219d7850d3:0x87e5360c730b6b8e!8m2!3d40.3366957!4d23.7207226!16s%2Fg%2F11byl4l65y?entry=ttu",
+        "lat": 40.3366998,
+        "lng": 23.7181423,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Ακτή Ελιά, Νικήτη)",
+        "url": "https://www.google.com/maps/place/Lemoni+Restaurant/@40.1622829,23.7246918,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8999245f67f49:0x49028121da2b819d!8m2!3d40.1622788!4d23.7272721!16s%2Fg%2F11gmz8lxqz?entry=ttu",
+        "lat": 40.1622829,
+        "lng": 23.7246918,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Πλατεία Αγίου Νικολάου)",
+        "url": "https://www.google.com/maps/place/Marathos+Gastro+Tavern/@40.2491782,23.6916504,17z/data=!3m1!4b1!4m6!3m5!1s0x14a897683d180e95:0x750cb3e4d7455f2!8m2!3d40.2491741!4d23.6942307!16s%2Fg%2F11kptk5804?entry=ttu",
+        "lat": 40.2491782,
+        "lng": 23.6916504,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Ψακούδια)",
+        "url": "https://www.google.com/maps/place/Mesogios+Mediterranean+food/@40.2592675,23.4954999,17z/data=!3m1!4b1!4m6!3m5!1s0x14a88f430743b007:0x485a8f2b78b9f8f3!8m2!3d40.2592634!4d23.4980802!16s%2Fg%2F11d_bbzgvt?entry=ttu",
+        "lat": 40.2592675,
+        "lng": 23.4954999,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Βουρβουρού)",
+        "url": "https://www.google.com/maps/place/Pizza+Top/@40.1896659,23.8047294,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8bd28838084cd:0x2ea2f93abecea440!8m2!3d40.1896618!4d23.8073097!16s%2Fg%2F11cs13_1bb?entry=ttu",
+        "lat": 40.1896659,
+        "lng": 23.8047294,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Επαρ. Οδός Νικήτης Σάρτης)",
+        "url": "https://www.google.com/maps/place/Rivelia+Restaurant/@40.1251686,23.7620934,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8a30fcd5e6351:0x59457d71c35cdc29!8m2!3d40.1251645!4d23.7646683!16s%2Fg%2F11k6d_jygw?entry=ttu",
+        "lat": 40.1251686,
+        "lng": 23.7620934,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Σάρτη)",
+        "url": "https://www.google.com/maps/place/Sarti+Paradise/@40.0817858,23.9774868,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8af3f0574b2a1:0xb53b5a9616b001c8!8m2!3d40.0817817!4d23.9800671!16s%2Fg%2F11yl612c0?entry=ttu",
+        "lat": 40.0817858,
+        "lng": 23.9774868,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Συκιά)",
+        "url": "https://www.google.com/maps/place/Taverna+Mimoza/@40.0376582,23.9376159,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8a63272959de1:0x218887d27ea849c7!8m2!3d40.0376541!4d23.9401962!16s%2Fg%2F11c0xs6x6k?entry=ttu",
+        "lat": 40.0376582,
+        "lng": 23.9376159,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Σιθωνία)",
+        "url": "https://www.google.com/maps/place/Taverna+Sonia/@40.2297141,23.6275452,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8908582f1eaad:0x9216f2591825aac4!8m2!3d40.22971!4d23.6301255!16s%2Fg%2F11dfsvzhs4?entry=ttu",
+        "lat": 40.2297141,
+        "lng": 23.6275452,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Λεωφ. Σιθωνίας, Νικήτη)",
+        "url": "https://www.google.com/maps/place/The+kitchen......+%CE%A4%CE%BF+%CE%9C%CE%B1%CE%B3%CE%B5%CE%B9%CF%81%CE%B5%CE%B9%CE%BF/@40.2219507,23.6671023,17z/data=!3m1!4b1!4m6!3m5!1s0x14a897e07f4e2e3b:0x5a7f4b27752c67bd!8m2!3d40.2219466!4d23.6696826!16s%2Fg%2F11f9xrh6rl?entry=ttu",
+        "lat": 40.2219507,
+        "lng": 23.6671023,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. N. Μαρμαράς)",
+        "url": "https://www.google.com/maps/place/Tucan+Pizza+%CE%92ar+Restaurant/@40.0891497,23.7917769,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8a1968cda8121:0x78f67208e06a01ed!8m2!3d40.0891456!4d23.7943572!16s%2Fg%2F11bzywcwd4?entry=ttu",
+        "lat": 40.0891497,
+        "lng": 23.7917769,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Μεταμόρφωση)",
+        "url": "https://www.google.com/maps/place/Taverna+Vasilis+1985,+%CE%A4%CE%B1%CE%B2%CE%AD%CF%81%CE%BD%CE%B1+%CE%92%CE%B1%CF%83%CE%AF%CE%BB%CE%B7%CF%82/@40.2283976,23.6013788,17z/data=!3m1!4b1!4m6!3m5!1s0x14a89076b9202809:0xd9138e7bf8768f46!8m2!3d40.2283935!4d23.6039591!16s%2Fg%2F11ckkz2kpb?entry=ttu",
+        "lat": 40.2283976,
+        "lng": 23.6013788,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Πλάνας - Σαλονικού, Πυργαδίκια)",
+        "url": "https://www.google.com/maps/place/%CE%86%CF%86%CE%B8%CE%BF%CE%BD%CE%B7/@40.3364745,23.7175536,17z/data=!3m1!4b1!4m6!3m5!1s0x14a89521a2ae1b6d:0x38400fef68571122!8m2!3d40.3364704!4d23.7201339!16s%2Fg%2F11cfhfw4b?entry=ttu",
+        "lat": 40.3364745,
+        "lng": 23.7175536,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Πυργαδίκια)",
+        "url": "https://www.google.com/maps/place/%CE%97+%CE%A0%CE%B1%CE%BB%CE%B9%CE%AC+%CE%91%CF%86%CE%B8%CF%8C%CE%BD%CE%B7+-+%CE%9A%CE%B1%CF%86%CE%AD+%CE%9F%CF%85%CE%B6%CE%B5%CF%81%CE%AF/@40.3364789,23.71775,17z/data=!3m1!4b1!4m6!3m5!1s0x14a895a633db4c29:0x8b33276a34b6eb8d!8m2!3d40.3364748!4d23.7203303!16s%2Fg%2F11pxrdbsz3?entry=ttu",
+        "lat": 40.3364789,
+        "lng": 23.71775,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Μεταγκίτσι Χαλκιδικής)",
+        "url": "https://www.google.com/maps/place/Klimataria+Tavern/@40.3239008,23.6536896,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8939ca3c4e893:0x203d9347762d447c!8m2!3d40.3238967!4d23.6562699!16s%2Fg%2F1hc21hsn9?entry=ttu",
+        "lat": 40.3239008,
+        "lng": 23.6536896,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Πόρτο Κουφό)",
+        "url": "https://www.google.com/maps/place/%CE%A4%CE%B1%CE%B2%CE%AD%CF%81%CE%BD%CE%B1+%22%CE%9F+%CE%A0%CE%B5%CF%8D%CE%BA%CE%BF%CF%82%22+%7C+Restaurant+%22O+Pefkos%22/@39.9712747,23.9159414,17z/data=!3m1!4b1!4m6!3m5!1s0x14a61d1aba22e311:0x9f982749f37ca205!8m2!3d39.9712706!4d23.9185217!16s%2Fg%2F11c0qhrxr7?entry=ttu",
+        "lat": 39.9712747,
+        "lng": 23.9159414,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Ν. Μαρμαράς)",
+        "url": "https://www.google.com/maps/place/Par%C3%A1deisos/@40.1037408,23.7736681,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8a1f0bd108e61:0x53a97bc3ed3dee3d!8m2!3d40.1037367!4d23.7762484!16s%2Fg%2F11by_mlltg?entry=ttu",
+        "lat": 40.1037408,
+        "lng": 23.7736681,
+        "page": 11
+    },
+    {
+        "name": "(Διευθ. Παραλία Συκιάς)",
+        "url": "https://www.google.com/maps/place/Theano+Tavern/@40.0413896,23.9811909,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8a8e95de1107f:0x506fb4bfc6bf936e!8m2!3d40.0413855!4d23.9837712!16s%2Fg%2F11b8t83mph?entry=ttu",
+        "lat": 40.0413896,
+        "lng": 23.9811909,
+        "page": 12
+    },
+    {
+        "name": "(Διευθ. Πόρτο Κουφό)",
+        "url": "https://www.google.com/maps/place/Taverna+Tzitzikas/@39.9713186,23.9157387,17z/data=!3m1!4b1!4m6!3m5!1s0x14a61d1ab0cef605:0x4827cbeb9c030998!8m2!3d39.9713145!4d23.918319!16s%2Fg%2F11bw4syq57?entry=ttu",
+        "lat": 39.9713186,
+        "lng": 23.9157387,
+        "page": 12
+    },
+    {
+        "name": "(Διευθ. Παραλία Νικήτης)",
+        "url": "https://www.google.com/maps/place/Olympus+Grill+Nikiti/@40.2165709,23.6637028,17z/data=!3m1!4b1!4m6!3m5!1s0x14a891155093bd9f:0x7536afaed8574912!8m2!3d40.2165668!4d23.6662831!16s%2Fg%2F11ll9zb1kg?entry=ttu",
+        "lat": 40.2165709,
+        "lng": 23.6637028,
+        "page": 12
+    },
+    {
+        "name": "(Διευθ. Ουρανούπολη)",
+        "url": "https://www.google.com/maps/place/Acropoli/@40.3325512,23.9732972,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8c860c77add9b:0x6ad925d3f58d987d!8m2!3d40.3325471!4d23.9758775!16s%2Fg%2F11b_00029g?entry=ttu",
+        "lat": 40.3325512,
+        "lng": 23.9732972,
+        "page": 12
+    },
+    {
+        "name": "(Διευθ. Αμμουλιανή)",
+        "url": "https://www.google.com/maps/place/Amelliti+Homemade+Food/@40.3319493,23.9176244,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8c7a44fac9d1d:0x90605b594e1347d5!8m2!3d40.3319452!4d23.9202047!16s%2Fg%2F11f6kwk3s7?entry=ttu",
+        "lat": 40.3319493,
+        "lng": 23.9176244,
+        "page": 12
+    },
+    {
+        "name": "(Διευθ. Ιωάννου Παπαευστρατίου 1, Νέα Μουδανιά)",
+        "url": "https://www.google.com/maps/place/Bottice/@40.2384644,23.2833488,17z/data=!3m1!4b1!4m6!3m5!1s0x14a87c76125fdf8d:0x23c7add0e0652a7f!8m2!3d40.2384603!4d23.2859291!16s%2Fg%2F11c2qv9vzk?entry=ttu",
+        "lat": 40.2384644,
+        "lng": 23.2833488,
+        "page": 12
+    },
+    {
+        "name": "(Διευθ. Αριστοτέλους 93, Αρναία)",
+        "url": "https://www.google.com/maps/place/Kabamaru'/@40.5161796,23.5786183,17.37z/data=!4m6!3m5!1s0x14a8ee48f58ddbbf:0xd9388c9b5762bdc3!8m2!3d40.4874505!4d23.5996438!16s%2Fg%2F11ddzq182h?entry=ttu",
+        "lat": 40.5161796,
+        "lng": 23.5786183,
+        "page": 12
+    },
+    {
+        "name": "(Διευθ. Ουρανούπολη)",
+        "url": "https://www.google.com/maps/place/Kritikos+Gallery+%26+Restaurants/@40.3262321,23.9777477,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8c85d2a17812f:0xb432fd713439051d!8m2!3d40.326228!4d23.980328!16s%2Fg%2F12jsfsy8b?entry=ttu",
+        "lat": 40.3262321,
+        "lng": 23.9777477,
+        "page": 12
+    },
+    {
+        "name": "(Διευθ. Ολυμπιάδα)",
+        "url": "https://www.google.com/maps/place/Kuzina/@40.59193,23.781288,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8df9930bba907:0x4da2e035102bf2ab!8m2!3d40.591926!4d23.7838683!16s%2Fg%2F11hyzywlrk?entry=ttu",
+        "lat": 40.59193,
+        "lng": 23.781288,
+        "page": 12
+    },
+    {
+        "name": "(Διευθ. Παραλία Ιερισσού)",
+        "url": "https://www.google.com/maps/place/Local/@40.4019056,23.8758978,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8c4193ab38ceb:0x8361ad5e16457462!8m2!3d40.4019015!4d23.8784781!16s%2Fg%2F11bxfhz6z6?entry=ttu",
+        "lat": 40.4019056,
+        "lng": 23.8758978,
+        "page": 12
+    },
+    {
+        "name": "(Διευθ. Μεγάλη Παναγιά)",
+        "url": "https://www.google.com/maps/place/Mamasikas/@40.4425424,23.6807078,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8e959740faef5:0xabc0077bcb2360f4!8m2!3d40.4425383!4d23.6832881!16s%2Fg%2F11g6p449gm?entry=ttu",
+        "lat": 40.4425424,
+        "lng": 23.6807078,
+        "page": 12
+    },
+    {
+        "name": "(Διευθ. Ουρανούπολη)",
+        "url": "https://www.google.com/maps/place/MARE+RESTAURANT+A+TASTE+OF+THE+SEA/@40.3263412,23.9771884,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8c9be004ffc39:0xe24ba55bfc3d97b1!8m2!3d40.3263371!4d23.9797687!16s%2Fg%2F11kj2wpgdp?entry=ttu",
+        "lat": 40.3263412,
+        "lng": 23.9771884,
+        "page": 12
+    },
+    {
+        "name": "(Διευθ. Αμμουλιανή)",
+        "url": "https://www.google.com/maps/place/Profumo+Di+Grecia/@40.3337554,23.917802,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8c7d6dc0a69b5:0x8854fecac4a99ade!8m2!3d40.3337513!4d23.9203823!16s%2Fg%2F11v0t4zss0?entry=ttu",
+        "lat": 40.3337554,
+        "lng": 23.917802,
+        "page": 12
+    },
+    {
+        "name": "(Διευθ. Ουρανούπολη)",
+        "url": "https://www.google.com/maps/place/Restaurant+Kokkinos/@40.3262521,23.9778867,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8c85d2a39b6ef:0x173ced5c9962eae1!8m2!3d40.326248!4d23.980467!16s%2Fg%2F1tcy1m7w?entry=ttu",
+        "lat": 40.3262521,
+        "lng": 23.9778867,
+        "page": 12
+    },
+    {
+        "name": "(Διευθ. Ουρανούπολη)",
+        "url": "https://www.google.com/maps/place/Lemoniadis+Restaurant/@40.3259863,23.9772977,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8c842d319f3bf:0x433ebfa2cc0a54fe!8m2!3d40.3259822!4d23.979878!16s%2Fg%2F11cn7sgzhm?entry=ttu",
+        "lat": 40.3259863,
+        "lng": 23.9772977,
+        "page": 12
+    },
+    {
+        "name": "(Διευθ. Παραλία Ιερισσού)",
+        "url": "https://www.google.com/maps/place/Simos+pizza+house/@40.3987077,23.8788826,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8c59bcd0076f1:0xb65c326ad2853927!8m2!3d40.3987036!4d23.8814629!16s%2Fg%2F11hzwbnknd?entry=ttu",
+        "lat": 40.3987077,
+        "lng": 23.8788826,
+        "page": 12
+    },
+    {
+        "name": "(Διευθ. Αμμουλιανή)",
+        "url": "https://www.google.com/maps/place/Tzanis/@40.3310816,23.9199135,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8c7bdca09380f:0x4cba037dc81029f3!8m2!3d40.3310775!4d23.9224884!16s%2Fg%2F11bw46ysg_?entry=ttu",
+        "lat": 40.3310816,
+        "lng": 23.9199135,
+        "page": 12
+    },
+    {
+        "name": "(Διευθ. Αγίου Γεωργίου, Νέα Μουδανιά)",
+        "url": "https://www.google.com/maps/place/%CE%86%CF%81%CF%89%CE%BC%CE%B1+%CE%9A%CE%BF%CF%85%CE%B6%CE%AF%CE%BD%CE%B1%CF%82/@40.2398562,23.278251,17z/data=!3m1!4b1!4m6!3m5!1s0x14a87b8052913093:0xd8e6d8d3399b1751!8m2!3d40.2398521!4d23.2808313!16s%2Fg%2F11fd4b_h2q?entry=ttu",
+        "lat": 40.2398562,
+        "lng": 23.278251,
+        "page": 12
+    },
+    {
+        "name": "(Διευθ. Κύπρου 1, Νέα Μουδανιά)",
+        "url": "https://www.google.com/maps/place/ERODIOS/@40.2390839,23.2786496,17z/data=!3m1!4b1!4m6!3m5!1s0x14a87b8bf50d1c4d:0x2f757e5101590b39!8m2!3d40.2390798!4d23.2812299!16s%2Fg%2F11clsx5xb0?entry=ttu",
+        "lat": 40.2390839,
+        "lng": 23.2786496,
+        "page": 12
+    },
+    {
+        "name": "(Διευθ. Ολυμπιάδα)",
+        "url": "https://www.google.com/maps/place/Captain+Manolis/@40.5911804,23.7822227,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8de3fcf47b08f:0xf6397164593495b2!8m2!3d40.5911764!4d23.784803!16s%2Fg%2F1tlk3tfq?entry=ttu",
+        "lat": 40.5911804,
+        "lng": 23.7822227,
+        "page": 12
+    },
+    {
+        "name": "(Διευθ. Νεοχώρι)",
+        "url": "https://www.google.com/maps/place/Magemeno+Dasos/@40.5109861,23.6657335,17z/data=!3m1!4b1!4m6!3m5!1s0x14a8e97c62eb7569:0x71726c8da4a5fd82!8m2!3d40.5109821!4d23.6683138!16s%2Fg%2F11fkt922px?entry=ttu",
+        "lat": 40.5109861,
+        "lng": 23.6657335,
+        "page": 12
+    },
+    {
+        "name": "(Διευθ. Συγγρού 1)",
+        "url": "https://www.google.com/maps/place/Artima/@39.1632163,23.4863606,17z/data=!3m1!4b1!4m6!3m5!1s0x14a6e73ec8177b65:0xb943ab8042a0f040!8m2!3d39.1632122!4d23.4889409!16s%2Fg%2F11fl_s9zj5?entry=ttu",
+        "lat": 39.1632163,
+        "lng": 23.4863606,
+        "page": 13
+    },
+    {
+        "name": "(Διευθ. Παπαδιαμάντη 24)",
+        "url": "https://www.google.com/maps/place/Ergon+Skiathos/@39.1636965,23.4875024,17z/data=!3m1!4b1!4m6!3m5!1s0x14a6e7505882f54b:0xee25a7925a73f19c!8m2!3d39.1636965!4d23.4875024!16s%2Fg%2F11bv6lb6sg?entry=ttu",
+        "lat": 39.1636965,
+        "lng": 23.4875024,
+        "page": 13
+    },
+    {
+        "name": "(Διευθ. Μεγάλη Άμμος)",
+        "url": "https://www.google.com/maps/place/Exantas+Restaurant/@39.1629501,23.4782284,17z/data=!3m1!4b1!4m6!3m5!1s0x14a6e75a677b48a3:0x340df04c65b7bbe8!8m2!3d39.162946!4d23.4808087!16s%2Fg%2F11fx7tdlyn?entry=ttu",
+        "lat": 39.1629501,
+        "lng": 23.4782284,
+        "page": 13
+    },
+    {
+        "name": "(Διευθ. Ευαγγελίστριας 14)",
+        "url": "https://www.google.com/maps/place/Giardino+Segreto/@39.1641921,23.4881668,17z/data=!3m1!4b1!4m6!3m5!1s0x14a6e75066681ddf:0x15e8a2f019d92eae!8m2!3d39.1641921!4d23.4881668!16s%2Fg%2F11f1jx501k?entry=ttu",
+        "lat": 39.1641921,
+        "lng": 23.4881668,
+        "page": 13
+    },
+    {
+        "name": "(Διευθ. Συμεώνος, Χώρα)",
+        "url": "https://www.google.com/maps/place/Maria's+Pizza/@39.1627279,23.4873003,17z/data=!3m1!4b1!4m6!3m5!1s0x14a6e7508d54e291:0xd480a4d9dc6b2c55!8m2!3d39.1627238!4d23.4898806!16s%2Fg%2F11crzk1thm?entry=ttu",
+        "lat": 39.1627279,
+        "lng": 23.4873003,
+        "page": 13
+    },
+    {
+        "name": "(Διευθ. Ευαγγελίστριας 30)",
+        "url": "https://www.google.com/maps/place/Marmita/@39.1644898,23.4857849,17z/data=!3m1!4b1!4m6!3m5!1s0x14a6e750693d1dfb:0x9a0be6c886d863f4!8m2!3d39.1644857!4d23.4883652!16s%2Fg%2F1jmcdl8sz?entry=ttu",
+        "lat": 39.1644898,
+        "lng": 23.4857849,
+        "page": 13
+    },
+    {
+        "name": "(Διευθ. Καλύβια)",
+        "url": "https://www.google.com/maps/place/Mega+Gialos+Taverna/@39.1885468,23.4978558,17z/data=!3m1!4b1!4m6!3m5!1s0x14a6e721eee17fa5:0x2a82ebd66b1c4004!8m2!3d39.1885427!4d23.5004361!16s%2Fg%2F11c0w0rp8f?entry=ttu",
+        "lat": 39.1885468,
+        "lng": 23.4978558,
+        "page": 13
+    },
+    {
+        "name": "(Διευθ. Νέο λιμάνι Σκιάθου)",
+        "url": "https://www.google.com/maps/place/Meltemi+Cafe+Bistro+Bar/@39.163813,23.4889005,17z/data=!3m1!4b1!4m6!3m5!1s0x14a6e75adb735bed:0x56bb20ee028d1896!8m2!3d39.1638089!4d23.4914808!16s%2Fg%2F11dxdlcbst?entry=ttu",
+        "lat": 39.163813,
+        "lng": 23.4889005,
+        "page": 13
+    },
+    {
+        "name": "(Διευθ. Αχλαδιές)",
+        "url": "https://www.google.com/maps/place/Octopus+Beach+Bar+%26+Restaurant/@39.1474821,23.4617219,17z/data=!3m1!4b1!4m6!3m5!1s0x14a6df10d5d008df:0xc64c0451ec4c08a7!8m2!3d39.147478!4d23.4643022!16s%2Fg%2F11t2c55pgv?entry=ttu",
+        "lat": 39.1474821,
+        "lng": 23.4617219,
+        "page": 13
+    },
+    {
+        "name": "(Διευθ. Παραλιακός)",
+        "url": "https://www.google.com/maps/place/Scuna+%CE%95%CF%83%CF%84%CE%B9%CE%B1%CF%84%CF%8C%CF%81%CE%B9%CE%BF/@39.1662859,23.4916571,17z/data=!3m1!4b1!4m6!3m5!1s0x14a6e74495200ef7:0x438da0ed908814a4!8m2!3d39.1662818!4d23.4942374!16s%2Fg%2F1263lyr10?entry=ttu",
+        "lat": 39.1662859,
+        "lng": 23.4916571,
+        "page": 13
+    },
+    {
+        "name": "(Διευθ. Αμμούδια)",
+        "url": "https://www.google.com/maps/place/Skiathos+Tennis+Club+%26+Leisure+Center/@39.1684802,23.4916461,17z/data=!3m1!4b1!4m6!3m5!1s0x14a6e7c95cabdc87:0x76632dd53ed3fa9a!8m2!3d39.1684761!4d23.4942264!16s%2Fg%2F11f6f_5yhd?entry=ttu",
+        "lat": 39.1684802,
+        "lng": 23.4916461,
+        "page": 13
+    },
+    {
+        "name": "(Διευθ. Βίγλες)",
+        "url": "https://www.google.com/maps/place/Agnadio/@39.174117,23.4906265,17z/data=!3m1!4b1!4m6!3m5!1s0x14a6e73925a24257:0xb048f2b024ca8ea3!8m2!3d39.1741129!4d23.4932068!16s%2Fg%2F1261wkwv5?entry=ttu",
+        "lat": 39.174117,
+        "lng": 23.4906265,
+        "page": 13
+    },
+    {
+        "name": "(Διευθ. Παλιό Λιμάνι)",
+        "url": "https://www.google.com/maps/place/%CE%99%CF%84%CE%B1%CE%BB%CE%B9%CE%BA%CF%8C+%CE%B5%CF%83%CF%84%CE%B9%CE%B1%CF%84%CF%8C%CF%81%CE%B9%CE%BF+%CE%A3%CE%BA%CE%B9%CE%AC%CE%B8%CE%BF%CF%82+Il+Migliore+pizza+pasta/@39.161042,23.4858601,17z/data=!3m1!4b1!4m6!3m5!1s0x14a6e7f6f5fba00b:0x10a51d8d6e9621e7!8m2!3d39.1610379!4d23.4884404!16s%2Fg%2F11q34_s14c?entry=ttu",
+        "lat": 39.161042,
+        "lng": 23.4858601,
+        "page": 13
+    },
+    {
+        "name": "(Διευθ. Μεγάλη Άμμος)",
+        "url": "https://www.google.com/maps/place/Taverna+Thessaloniki/@39.1625821,23.4764757,17z/data=!3m1!4b1!4m6!3m5!1s0x14a6e7549b73ba7f:0x10b5624f90d40d4c!8m2!3d39.162578!4d23.479056!16s%2Fg%2F11r9lpdm7?entry=ttu",
+        "lat": 39.1625821,
+        "lng": 23.4764757,
+        "page": 13
+    },
+    {
+        "name": "(Διευθ. Παλιά Χώρα)",
+        "url": "https://www.google.com/maps/place/Astrofegia+Restaurant/@39.1500541,23.8428464,17z/data=!3m1!4b1!4m6!3m5!1s0x14a694056340453f:0x61680f8e6e983f8b!8m2!3d39.15005!4d23.845416!16s%2Fg%2F11b_2z9f88?entry=ttu",
+        "lat": 39.1500541,
+        "lng": 23.8428464,
+        "page": 14
+    },
+    {
+        "name": "(Διευθ. Παλιό Χωριό)",
+        "url": "https://www.google.com/maps/place/Demi's+Restaurant/@39.1501622,23.8415296,17z/data=!3m1!4b1!4m6!3m5!1s0x14a6958961d2e671:0x2af844694ad92f76!8m2!3d39.1501581!4d23.8440992!16s%2Fg%2F11fmh73rk_?entry=ttu",
+        "lat": 39.1501622,
+        "lng": 23.8415296,
+        "page": 14
+    },
+    {
+        "name": "(Διευθ. Λεφτός Γυαλός)",
+        "url": "https://www.google.com/maps/place/Dolopes+-+Island+Restaurant+Alonnisos/@39.1738087,23.9044539,17z/data=!3m1!4b1!4m6!3m5!1s0x14a690e2b1880a2b:0x105a7486d00a6497!8m2!3d39.1738046!4d23.9070235!16s%2Fg%2F11c1q65_5r?entry=ttu",
+        "lat": 39.1738087,
+        "lng": 23.9044539,
+        "page": 14
+    },
+    {
+        "name": "(Διευθ. Στενή Βάλα)",
+        "url": "https://www.google.com/maps/place/Ikion+Caf%C3%A8/@39.1924513,23.9221726,17z/data=!3m1!4b1!4m6!3m5!1s0x14a69043772d72e3:0xbbb290c11a1627b8!8m2!3d39.1924472!4d23.9247422!16s%2Fg%2F11c6cqpny4?entry=ttu",
+        "lat": 39.1924513,
+        "lng": 23.9221726,
+        "page": 14
+    },
+    {
+        "name": "(Διευθ. Στενή Βάλα)",
+        "url": "https://www.google.com/maps/place/Sossinola/@39.1921959,23.9232533,17z/data=!3m1!4b1!4m9!3m8!1s0x14a69043a31a1519:0xcd1c0fb6dbb138bb!5m2!4m1!1i2!8m2!3d39.1921918!4d23.9258229!16s%2Fg%2F11btm9ssd3?entry=ttu",
+        "lat": 39.1921959,
+        "lng": 23.9232533,
+        "page": 14
+    },
+    {
+        "name": "(Διευθ. Στενή Βάλα)",
+        "url": "https://www.google.com/maps/place/Tassia's+Cooking/@39.1924643,23.9219201,17z/data=!3m1!4b1!4m6!3m5!1s0x14a690437bd464cf:0x4c254412ef628ab4!8m2!3d39.1924602!4d23.9244897!16s%2Fg%2F11cjpbz4wx?entry=ttu",
+        "lat": 39.1924643,
+        "lng": 23.9219201,
+        "page": 14
+    },
+    {
+        "name": "(Διευθ. Παλιό Χωριό)",
+        "url": "https://www.google.com/maps/place/Archontostasi/@39.1506994,23.8409136,17z/data=!3m1!4b1!4m6!3m5!1s0x14a6940e4d676285:0x77fd1d962f20764e!8m2!3d39.1506953!4d23.8434832!16s%2Fg%2F11d_9dx2vv?entry=ttu",
+        "lat": 39.1506994,
+        "lng": 23.8409136,
+        "page": 14
+    },
+    {
+        "name": "(Διευθ. Χρυσή Μηλιά)",
+        "url": "https://www.google.com/maps/place/Restaurant+and+Bar+Chrisi+Milia/@39.1627838,23.8917722,17z/data=!3m1!4b1!4m6!3m5!1s0x14a6913b4efde45b:0x78eb70ad6cdc8d6c!8m2!3d39.1627797!4d23.8943418!16s%2Fg%2F11c1nvl323?entry=ttu",
+        "lat": 39.1627838,
+        "lng": 23.8917722,
+        "page": 14
+    },
+    {
+        "name": "(Διευθ. Μεγάλος Μουρτιάς)",
+        "url": "https://www.google.com/maps/place/Megalos+Mourtias/@39.1405479,23.8425902,17z/data=!3m1!4b1!4m9!3m8!1s0x14a69528e304e6ff:0xbfa88e28f706ad9a!5m2!4m1!1i2!8m2!3d39.1405438!4d23.8451598!16s%2Fg%2F11tb_tndmg?entry=ttu",
+        "lat": 39.1405479,
+        "lng": 23.8425902,
+        "page": 14
+    },
+    {
+        "name": "(Διευθ. Μεγάλος Μουρτιάς)",
+        "url": "https://www.google.com/maps/place/Melt%C3%A9mi/@39.1408478,23.8421015,17z/data=!3m1!4b1!4m6!3m5!1s0x14a69417a5bd3d93:0x431a20c369e5c496!8m2!3d39.1408437!4d23.8446711!16s%2Fg%2F11dztqjlbn?entry=ttu",
+        "lat": 39.1408478,
+        "lng": 23.8421015,
+        "page": 14
+    },
+    {
+        "name": "(Διευθ. Βότση)",
+        "url": "https://www.google.com/maps/place/PANOULIS/@39.1492695,23.873344,17z/data=!3m1!4b1!4m6!3m5!1s0x14a696b3820e764d:0xc9f8072623e14425!8m2!3d39.1492654!4d23.8759136!16s%2Fg%2F11g8x971km?entry=ttu",
+        "lat": 39.1492695,
+        "lng": 23.873344,
+        "page": 14
+    },
+    {
+        "name": "(Διευθ. Παλιό Χωριό)",
+        "url": "https://www.google.com/maps/place/Panselinos+Restaurant/@39.1502599,23.8419538,17z/data=!3m1!4b1!4m6!3m5!1s0x14a6940fbb921e7d:0x93ee20dc8e3251e3!8m2!3d39.1502558!4d23.8445234!16s%2Fg%2F11g6p0rqz4?entry=ttu",
+        "lat": 39.1502599,
+        "lng": 23.8419538,
+        "page": 14
+    },
+    {
+        "name": "(Διευθ. Μητροπόλεως 59, Αθήνα)",
+        "url": "https://www.google.com/maps/place/Athens+Vegan+Burgers/@37.9759548,23.7245423,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd8ee6ea70af:0xe29045f0fc7673e3!8m2!3d37.9759548!4d23.7271226!16s%2Fg%2F11sxy9jnyc?entry=ttu",
+        "lat": 37.9759548,
+        "lng": 23.7245423,
+        "page": 15
+    },
+    {
+        "name": "(Διευθ. Μαραγκού 19, Γλυφάδα)",
+        "url": "https://www.google.com/maps/place/''AVIT'/@37.8649182,23.74709,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bf8b2370ffe1:0xa968245ea6d2eb11!8m2!3d37.8649182!4d23.7496703!16s%2Fg%2F11gjh92qcg?entry=ttu",
+        "lat": 37.8649182,
+        "lng": 23.74709,
+        "page": 15
+    },
+    {
+        "name": "(Διευθ. Νίκης 30, Αθήνα)",
+        "url": "https://www.google.com/maps/place/Avocado/@37.9739126,23.7303016,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd3ddd144f73:0xa0e7dc6703afd4a5!8m2!3d37.9739126!4d23.7328819!16s%2Fg%2F1td82p_c?entry=ttu",
+        "lat": 37.9739126,
+        "lng": 23.7303016,
+        "page": 15
+    },
+    {
+        "name": "(Διευθ. Εμπεδοκλέους 25-27, Πλατεία Βαρνάβα,",
+        "url": "https://www.google.com/maps/place/Baba+Ghanoush+Vegetarian+Restaurant/@37.9654428,23.7436689,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd6b899d6667:0x3641302fd1ad900a!8m2!3d37.9654428!4d23.7436689!16s%2Fg%2F11c3k547lk?entry=ttu",
+        "lat": 37.9654428,
+        "lng": 23.7436689,
+        "page": 15
+    },
+    {
+        "name": "(Διευθ. Ζωοδόχου Πηγής 36, Εξάρχεια)",
+        "url": "https://www.google.com/maps/place/Bamboo+Vegan/@37.9847284,23.7332994,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd3736df3197:0xef00b53f4b3bb6a7!8m2!3d37.9847284!4d23.7358797!16s%2Fg%2F11b7hp0pkb?entry=ttu",
+        "lat": 37.9847284,
+        "lng": 23.7332994,
+        "page": 15
+    },
+    {
+        "name": "(Διευθ. Snack Bar - Μητροπόλεως 66, Αθήνα)",
+        "url": "https://www.google.com/maps/place/CRUDO+-+vegan+meals+by+Biologiko+Xorio/@37.9758391,23.7260731,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd0abf4871e3:0xf221b288305be977!8m2!3d37.9758391!4d23.7286534!16s%2Fg%2F11t9y1_4yl?entry=ttu",
+        "lat": 37.9758391,
+        "lng": 23.7260731,
+        "page": 15
+    },
+    {
+        "name": "(Διευθ. Θεμιστοκλέους 43, Εξάρχεια)",
+        "url": "https://www.google.com/maps/place/Cookoomela+Grill/@37.9858253,23.7309454,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd7ac3b63e41:0xf2147cdc56ee8334!8m2!3d37.9858253!4d23.7335257!16s%2Fg%2F11q2t0qf8k?entry=ttu",
+        "lat": 37.9858253,
+        "lng": 23.7309454,
+        "page": 15
+    },
+    {
+        "name": "(Διευθ. Αριστοτέλους 98, Βικτώρια)",
+        "url": "https://www.google.com/maps/place/Enjoy+Just+Falafel/@37.994311,23.7268822,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1a2cd3969b247:0x7865c298470240cf!8m2!3d37.994311!4d23.7294625!16s%2Fg%2F11b7y70_9w?entry=ttu",
+        "lat": 37.994311,
+        "lng": 23.7268822,
+        "page": 15
+    },
+    {
+        "name": "(Διευθ. Παρθενώνος 1, Κουκάκι)",
+        "url": "https://www.google.com/maps/place/falafel+bar+%CE%A4%CE%9F+%CE%A1%CE%95%CE%92%CE%99%CE%98%CE%99/@37.9663123,23.7235299,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd1b4febd4f5:0x6c850e9e3aa603b7!8m2!3d37.9663123!4d23.7261102!16s%2Fg%2F11h6395989?entry=ttu",
+        "lat": 37.9663123,
+        "lng": 23.7235299,
+        "page": 15
+    },
+    {
+        "name": "(Διευθ. Νίκης 23, Αθήνα)",
+        "url": "https://www.google.com/maps/place/Holy+Llama/@37.9739625,23.7305405,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd2796696b6f:0x493fc3d621310937!8m2!3d37.9739625!4d23.7331208!16s%2Fg%2F11t9jj0w02?entry=ttu",
+        "lat": 37.9739625,
+        "lng": 23.7305405,
+        "page": 15
+    },
+    {
+        "name": "(Διευθ. Αναπαύσεως 13, Μετς)",
+        "url": "https://www.google.com/maps/place/Joshua+Tree+Cafe/@37.9661864,23.7321725,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bdcd0ed0c6c5:0xf1b40605e3fb60e8!8m2!3d37.9661864!4d23.7347528!16s%2Fg%2F11j83r_h87?entry=ttu",
+        "lat": 37.9661864,
+        "lng": 23.7321725,
+        "page": 15
+    },
+    {
+        "name": "(Διευθ. 1. Ακαδημίας 84, Εξάρχεια",
+        "url": "https://www.google.com/maps/place/Mama+Tierra/@37.984381,23.7296067,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd30c228ae2d:0x4011d6e554d3be51!8m2!3d37.984381!4d23.732187!16s%2Fg%2F11b7vjhs8j?entry=ttu",
+        "lat": 37.984381,
+        "lng": 23.7296067,
+        "page": 15
+    },
+    {
+        "name": "2. Χατζηχρήστου 29, Ακρόπολη, Αθήνα)",
+        "url": "https://www.google.com/maps/place/Mama+Tierra+Acropolis+-+Vegan+street+food/@37.9675411,23.7272823,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd53bbee0d95:0x292904d1d28d057e!8m2!3d37.9675411!4d23.7298626!16s%2Fg%2F11sr890wfr?entry=ttu",
+        "lat": 37.9675411,
+        "lng": 23.7272823,
+        "page": 15
+    },
+    {
+        "name": "(Διευθ. Πλατεία Αργεντινής Δημοκρατίας 4)",
+        "url": "https://www.google.com/maps/place/Mimi's+Cafe+Vegan/@37.9892825,23.7406957,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd09dbf17e39:0xf6a26436736d4b34!8m2!3d37.9892825!4d23.743276!16s%2Fg%2F11r_x4r_fs?entry=ttu",
+        "lat": 37.9892825,
+        "lng": 23.7406957,
+        "page": 15
+    },
+    {
+        "name": "(Διευθ. Δημητρακοπούλου 95, Κουκάκι)",
+        "url": "https://www.google.com/maps/place/Mother+Vegan+Cafe+Bistro/@37.9627119,23.7189839,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd42b8dec379:0x443f09245b371cb3!8m2!3d37.9627119!4d23.7215642!16s%2Fg%2F11fs32dwg2?entry=ttu",
+        "lat": 37.9627119,
+        "lng": 23.7189839,
+        "page": 15
+    },
+    {
+        "name": "(Διευθ. Αρχελάου 32, Παγκράτι)",
+        "url": "https://www.google.com/maps/place/Ohh+Boy/@37.972498,23.7427817,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd422ace3905:0x2e45af25e470a10e!8m2!3d37.972498!4d23.745362!16s%2Fg%2F11c6t0pj3h?entry=ttu",
+        "lat": 37.972498,
+        "lng": 23.7427817,
+        "page": 15
+    },
+    {
+        "name": "(Διευθ. Φαλήρου 40, Κουκάκι)",
+        "url": "https://www.google.com/maps/place/Peas+Vegan+%26+raw+food/@37.9653054,23.7239015,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd1a9608d2e1:0x3fd6f6b6dc2f670b!8m2!3d37.9653054!4d23.7264818!16s%2Fg%2F11f2wf5jxz?entry=ttu",
+        "lat": 37.9653054,
+        "lng": 23.7239015,
+        "page": 15
+    },
+    {
+        "name": "(Διευθ. Κλεισόβης 4)",
+        "url": "https://www.google.com/maps/place/The+Others/@37.9852118,23.7297481,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bdd184ae9261:0xc90944c78c4f3ca3!8m2!3d37.9852118!4d23.7323284!16s%2Fg%2F11g0gnjn81?entry=ttu",
+        "lat": 37.9852118,
+        "lng": 23.7297481,
+        "page": 15
+    },
+    {
+        "name": "(Διευθ. Αμύντα 15, Παγκράτι)",
+        "url": "https://www.google.com/maps/place/The+Vegan+Vandal/@37.9718824,23.7455615,17z/data=!4m15!1m8!3m7!1s0x14a1bda0223739b1:0x62f792dc7267b3e3!2sThe+Vegan+Vandal!8m2!3d37.9719148!4d23.7455685!10e5!16s%2Fg%2F11jn__j2v2!3m5!1s0x14a1bda0223739b1:0x62f792dc7267b3e3!8m2!3d37.9719148!4d23.7455685!16s%2Fg%2F11jn__j2v2?entry=ttu",
+        "lat": 37.9718824,
+        "lng": 23.7455615,
+        "page": 15
+    },
+    {
+        "name": "(Διευθ. Λεωφόρος Μαρίνου Αντύπα 107Α, Ηλιούπολη)",
+        "url": "https://www.google.com/maps/place/Trivoli+Vegan+Restaurant/@37.9327638,23.7522191,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd69aa6b8849:0x229bae919507c288!8m2!3d37.9327638!4d23.7547994!16s%2Fg%2F11tnj_nhrg?entry=ttu",
+        "lat": 37.9327638,
+        "lng": 23.7522191,
+        "page": 15
+    },
+    {
+        "name": "(Διευθ. Περικλέους 56, Αθήνα )",
+        "url": "https://www.google.com/maps/place/Vegan+Beat+Athens/@37.976809,23.7272237,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bdee12f90f03:0xab8bbda74c910ee3!8m2!3d37.976809!4d23.729804!16s%2Fg%2F11f5q85mfr?entry=ttu",
+        "lat": 37.976809,
+        "lng": 23.7272237,
+        "page": 15
+    },
+    {
+        "name": "(Διευθ. Ανδρέα Παπανδρέου 63, Χαλάνδρι)",
+        "url": "https://www.google.com/maps/place/Veganonlypizza/@38.0199205,23.7953088,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd40258c8733:0x7b00f623efb46698!8m2!3d38.0199205!4d23.7978891!16s%2Fg%2F11rfsb_drz?entry=ttu",
+        "lat": 38.0199205,
+        "lng": 23.7953088,
+        "page": 15
+    },
+    {
+        "name": "(Διευθ. Ανδρέα Παπανδρέου 63, Χαλάνδρι)",
+        "url": "https://www.google.com/maps/place/vegan+souvlaki/@38.0199376,23.7952988,17z/data=!3m1!4b1!4m6!3m5!1s0x14a199a82ebecdb3:0xa87bbb79eb0daac8!8m2!3d38.0199376!4d23.7978791!16s%2Fg%2F11s2ns817t?entry=ttu",
+        "lat": 38.0199376,
+        "lng": 23.7952988,
+        "page": 15
+    },
+    {
+        "name": "(Διευθ. Αθανασίου Διάκου 38)",
+        "url": "https://www.google.com/maps/place/Veganaki/@37.9675667,23.732929,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd115295c52b:0xf5b85af6090c6106!8m2!3d37.9675667!4d23.732929!16s%2Fg%2F1vqzfjxr?entry=ttu",
+        "lat": 37.9675667,
+        "lng": 23.732929,
+        "page": 15
+    },
+    {
+        "name": "(Διευθ. Πλαταιών 37, Κεραμικός)",
+        "url": "https://www.google.com/maps/place/Veganfool/@37.9815346,23.7134492,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd692418618f:0x2b23ad4a7035fa62!8m2!3d37.9815346!4d23.7160295!16s%2Fg%2F11s3ck40lk?entry=ttu",
+        "lat": 37.9815346,
+        "lng": 23.7134492,
+        "page": 15
+    },
+    {
+        "name": "(Διευθ. Νίκης 27, Αθήνα)",
+        "url": "https://www.google.com/maps/place/Winners+Vegan/@37.9737618,23.7330083,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd4bf1c2a393:0x839a06557f50d5f!8m2!3d37.9737618!4d23.7330083!16s%2Fg%2F11frt5qcs3?entry=ttu",
+        "lat": 37.9737618,
+        "lng": 23.7330083,
+        "page": 15
+    },
+    {
+        "name": "(Διευθ. Γρηγορίου Λαμπράκη 69, Γλυφάδα )",
+        "url": "https://www.google.com/maps/place/Yi/@37.867757,23.7544921,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bfd3551fb8a1:0x7704591a0e852f56!8m2!3d37.867757!4d23.7570724!16s%2Fg%2F11b6t35_fz?entry=ttu",
+        "lat": 37.867757,
+        "lng": 23.7544921,
+        "page": 15
+    },
+    {
+        "name": "(Διευθ. Περσεφόνης 19, Γκάζι)",
+        "url": "https://www.google.com/maps/place/%CE%A4%CF%81%CE%B5%CE%B9%CF%82+%CE%9B%CE%B1%CE%BB%CE%BF%CF%8D%CE%BD+-+Treis+Laloun/@37.9774275,23.7102067,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1a2d308edc513:0xbc7a7dcfbef0f9a1!8m2!3d37.9774275!4d23.712787!16s%2Fg%2F11g7325q3t?entry=ttu",
+        "lat": 37.9774275,
+        "lng": 23.7102067,
+        "page": 15
+    },
+    {
+        "name": "(Διευθ. Αδραμυττίου 33, Νέα Σμύρνη )",
+        "url": "https://www.google.com/maps/place/Fakafel/@37.9459745,23.7080502,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bda069fbd133:0x5b3b8b53dae38872!8m2!3d37.9459745!4d23.7106305!16s%2Fg%2F11jskr_xq1?entry=ttu",
+        "lat": 37.9459745,
+        "lng": 23.7080502,
+        "page": 15
+    },
+    {
+        "name": "( ς 2. Ερμού & ευαγγελίστριας 9",
+        "url": "https://www.google.com/maps/place/The+Greco's+Project/@37.9761108,23.7271122,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd8d01b0f671:0x226d0b2819c7ff67!8m2!3d37.9761066!4d23.7296925!16s%2Fg%2F11h5028m_h?entry=ttu&g_ep=EgoyMDI0MTAwNS4yIKXMDSoASAFQAw%3D%3D",
+        "lat": 37.9761108,
+        "lng": 23.7271122,
+        "page": 16
+    },
+    {
+        "name": "ς 3. Πλατεία",
+        "url": "https://www.google.com/maps/place/The+Greco's+Project/@37.976212,23.7236418,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd22ddc50287:0xa549d02ee9c786e2!8m2!3d37.9762078!4d23.7262221!16s%2Fg%2F11c74j1nrh?entry=ttu&g_ep=EgoyMDI0MTAwNS4yIKXMDSoASAFQAw%3D%3D",
+        "lat": 37.976212,
+        "lng": 23.7236418,
+        "page": 16
+    },
+    {
+        "name": "(Διευθ. Κυνέτου 4, Μοναστηράκι)",
+        "url": "https://www.google.com/maps/place/Omorphi+Polis/@37.9761668,23.7209155,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd12e06c9a51:0xdd719087a4a69f8b!8m2!3d37.9761626!4d23.7234958!16s%2Fg%2F11fmd8_tkj?entry=ttu&g_ep=EgoyMDI0MTAwNS4yIKXMDSoASAFQAw%3D%3D",
+        "lat": 37.9761668,
+        "lng": 23.7209155,
+        "page": 17
+    },
+    {
+        "name": "(Διευθ. Μεγ. Αλέξανδρου 7, Ομόνοια)",
+        "url": "https://www.google.com/maps/place/MIRONI+Greek+Restaurant/@37.9846541,23.7188274,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd269d878795:0xd2e12b82e54f59e6!8m2!3d37.9846499!4d23.7214077!16s%2Fg%2F11f5455ym1?entry=ttu&g_ep=EgoyMDI0MTAwNS4yIKXMDSoASAFQAw%3D%3D",
+        "lat": 37.9846541,
+        "lng": 23.7188274,
+        "page": 17
+    },
+    {
+        "name": "(Διευθ. Καλαμιώτου & Αθηναΐδος 3)",
+        "url": "https://www.google.com/maps/place/Louis+Bistrot/@37.9767599,23.7289318,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd83e0feebe5:0xfac1fc0a9bf5a655!8m2!3d37.9767599!4d23.7289318!16s%2Fg%2F11fsk9z1xy?entry=ttu&g_ep=EgoyMDI0MTAwNS4yIKXMDSoASAFQAw%3D%3D",
+        "lat": 37.9767599,
+        "lng": 23.7289318,
+        "page": 17
+    },
+    {
+        "name": "(Διευθ. Αδριανού 68 & Αιόλου, Πλάκα)",
+        "url": "https://www.google.com/maps/place/Ydria+Cafe+-+Restaurant/@37.9748723,23.7248603,17z/data=!4m14!1m7!3m6!1s0x14a1bd22b4faeb79:0xaaccdeeb4f148fec!2sYdria+Cafe+-+Restaurant!8m2!3d37.9748681!4d23.7274352!16s%2Fg%2F1q5bndsxc!3m5!1s0x14a1bd22b4faeb79:0xaaccdeeb4f148fec!8m2!3d37.9748681!4d23.7274352!16s%2Fg%2F1q5bndsxc?entry=ttu&g_ep=EgoyMDI0MTAwNS4yIKXMDSoASAFQAw%3D%3D",
+        "lat": 37.9748723,
+        "lng": 23.7248603,
+        "page": 17
+    },
+    {
+        "name": "(Διευθ. Αρριανού 37 & Αρχελάου, Παγκράτι)",
+        "url": "https://www.google.com/maps/place/Musique+Cafe/@37.9721657,23.7428109,17.5z/data=!4m14!1m7!3m6!1s0x14a1bd4227908155:0x622fb40ca75b4d6a!2sMusique+Cafe!8m2!3d37.9717813!4d23.7454832!16s%2Fg%2F11bc8c1fm2!3m5!1s0x14a1bd4227908155:0x622fb40ca75b4d6a!8m2!3d37.9717813!4d23.7454832!16s%2Fg%2F11bc8c1fm2?entry=ttu&g_ep=EgoyMDI0MTAwNS4yIKXMDSoASAFQAw%3D%3D",
+        "lat": 37.9721657,
+        "lng": 23.7428109,
+        "page": 17
+    },
+    {
+        "name": "(Διευθ. Συγγρού 24, Θησείο)",
+        "url": "https://www.google.com/maps/place/Smile+Restaurant/@37.9676061,23.7274004,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd10db89f42b:0xfdb4566904484a54!8m2!3d37.9676019!4d23.7299753!16s%2Fg%2F1tp68qmm?entry=ttu&g_ep=EgoyMDI0MTAwNS4yIKXMDSoASAFQAw%3D%3D",
+        "lat": 37.9676061,
+        "lng": 23.7274004,
+        "page": 17
+    },
+    {
+        "name": "(Διευθ. Κολοκοτρώνη 38 & Λεωχάρους)",
+        "url": "https://www.google.com/maps/place/Amber+Athens/@37.9777282,23.7299409,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bdf08f53e299:0x14664216c27ee13!8m2!3d37.9777282!4d23.7299409!16s%2Fg%2F11gxjx326k?entry=ttu&g_ep=EgoyMDI0MTAwNS4yIKXMDSoASAFQAw%3D%3D",
+        "lat": 37.9777282,
+        "lng": 23.7299409,
+        "page": 17
+    },
+    {
+        "name": "(Διευθ. Χατζηγιάννη Μέξη 2Α)",
+        "url": "https://www.google.com/maps/place/Cookoovaya/@37.9769747,23.7513274,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd5acccde5ef:0xe976808e2612a6fd!8m2!3d37.9769747!4d23.7513274!16s%2Fg%2F11bw1s2zjt?entry=ttu&g_ep=EgoyMDI0MTAwNS4yIKXMDSoASAFQAw%3D%3D",
+        "lat": 37.9769747,
+        "lng": 23.7513274,
+        "page": 17
+    },
+    {
+        "name": "(Διευθ. Μεγ.Βασιλείου 52 & Κωσταντινουπόλεως 4)",
+        "url": "https://www.google.com/maps/place/prosopa+restaurant/@37.7446443,23.61069,10z/data=!4m10!1m2!2m1!1sprospora+restaurant!3m6!1s0x14a1bcdee82fc8e7:0xbdecadbccd17cd0c!8m2!3d37.9755156!4d23.7063852!15sChNwcm9zcG9yYSByZXN0YXVyYW50WhUiE3Byb3Nwb3JhIHJlc3RhdXJhbnSSARhtZWRpdGVycmFuZWFuX3Jlc3RhdXJhbnTgAQA!16s%2Fg%2F1tdnhf6x?entry=ttu&g_ep=EgoyMDI0MTAwNS4yIKXMDSoASAFQAw%3D%3D",
+        "lat": 37.7446443,
+        "lng": 23.61069,
+        "page": 17
+    },
+    {
+        "name": "(Διευθ. Αδριανού 49Α)",
+        "url": "https://www.google.com/maps/place/Efcharis+restaurant/@37.9757505,23.7242519,17z/data=!4m14!1m7!3m6!1s0x14a1bd22edb94633:0x1e46e049dabea27a!2sEfcharis+restaurant!8m2!3d37.9756659!4d23.7254964!16s%2Fg%2F11b76fpnjp!3m5!1s0x14a1bd22edb94633:0x1e46e049dabea27a!8m2!3d37.9756659!4d23.7254964!16s%2Fg%2F11b76fpnjp?entry=ttu&g_ep=EgoyMDI0MTAwNS4yIKXMDSoASAFQAw%3D%3D",
+        "lat": 37.9757505,
+        "lng": 23.7242519,
+        "page": 17
+    },
+    {
+        "name": "(Διευθ. Μητροπόλεως 26)",
+        "url": "https://www.google.com/maps/place/Ella+Greek+Cooking/@37.975385,23.732075,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bdb971d64117:0x440cddc8ae49aab7!8m2!3d37.975385!4d23.732075!16s%2Fg%2F11f9xwbwxk?entry=ttu&g_ep=EgoyMDI0MTAwNS4yIKXMDSoASAFQAw%3D%3D",
+        "lat": 37.975385,
+        "lng": 23.732075,
+        "page": 17
+    },
+    {
+        "name": "(Διευθ. Βουλής 29)",
+        "url": "https://www.google.com/maps/place/V1935+Roof+Garden/@37.974995,23.7324513,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd53eac687b3:0x892d505f65953974!8m2!3d37.974995!4d23.7324513!16s%2Fg%2F11fqxwnsq4?entry=ttu&g_ep=EgoyMDI0MTAwNS4yIKXMDSoASAFQAw%3D%3D",
+        "lat": 37.974995,
+        "lng": 23.7324513,
+        "page": 17
+    },
+    {
+        "name": "(Διευθ. Αρριανού 33, Παγκράτι)",
+        "url": "https://www.google.com/maps/place/Mavro+Provato+of+Press+Caf%C3%A9/@37.971509,23.7450926,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd418c7b66c1:0xc0c4b7bdfe51a4ba!8m2!3d37.971509!4d23.7450926!16s%2Fg%2F1pv6xp72r?entry=ttu&g_ep=EgoyMDI0MTAwNS4yIKXMDSoASAFQAw%3D%3D",
+        "lat": 37.971509,
+        "lng": 23.7450926,
+        "page": 17
+    },
+    {
+        "name": "(Διευθ. Χατζηγιάννη Μέξη 8 & Βεντήρη 9)",
+        "url": "https://www.google.com/maps/place/Agora+Select/@37.9762635,23.7514567,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd44d4b36f13:0xfa053d4f8a5db036!8m2!3d37.9762635!4d23.7514567!16s%2Fg%2F1hc6wg754?entry=ttu&g_ep=EgoyMDI0MTAwNS4yIKXMDSoASAFQAw%3D%3D",
+        "lat": 37.9762635,
+        "lng": 23.7514567,
+        "page": 17
+    },
+    {
+        "name": "(Διευθ. Ερμού 121)",
+        "url": "https://www.google.com/maps/place/Chelona/@37.9770746,23.7227257,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bdd6c52b1c33:0x8ff2118552bd173d!8m2!3d37.9770746!4d23.7227257!16s%2Fg%2F11fnpm4wj_?entry=ttu&g_ep=EgoyMDI0MTAwNS4yIKXMDSoASAFQAw%3D%3D",
+        "lat": 37.9770746,
+        "lng": 23.7227257,
+        "page": 17
+    },
+    {
+        "name": "(Διευθ. Τάκη 16, Ψυρρή)",
+        "url": "https://www.google.com/maps/place/Thes+''Greek+Creative+Cuisine''/@37.9784024,23.7238391,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bdb88642d835:0x8a3fb88ee49f52e4!8m2!3d37.9784024!4d23.7238391!16s%2Fg%2F11fm_42b_8?entry=ttu&g_ep=EgoyMDI0MTAwNS4yIKXMDSoASAFQAw%3D%3D",
+        "lat": 37.9784024,
+        "lng": 23.7238391,
+        "page": 17
+    },
+    {
+        "name": "(Διευθ. Ηφαίστου 39)",
+        "url": "https://www.google.com/maps/place/HAPPY+BLENDER/@37.9763524,23.7227686,17z/data=!4m6!3m5!1s0x14a1bd22468c40f9:0xcd12aebb13cf3ffa!8m2!3d37.9763355!4d23.7232943!16s%2Fg%2F11g8kt3r_y?entry=ttu&g_ep=EgoyMDI0MTAwNS4yIKXMDSoASAFQAw%3D%3D",
+        "lat": 37.9763524,
+        "lng": 23.7227686,
+        "page": 17
+    },
+    {
+        "name": "(Διευθ. Αισώπου 17, Ψυρρή)",
+        "url": "https://www.google.com/maps/place/Lithos+Tavern/@37.9781961,23.7235401,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd23bdcec95d:0xb68b18fdea0c3184!8m2!3d37.9781961!4d23.7235401!16s%2Fg%2F1tfvw4df?entry=ttu&g_ep=EgoyMDI0MTAwNS4yIKXMDSoASAFQAw%3D%3D",
+        "lat": 37.9781961,
+        "lng": 23.7235401,
+        "page": 17
+    },
+    {
+        "name": "(Διευθ. Βέικου 86, Κουκάκι)",
+        "url": "https://www.google.com/maps/place/KARMINIO+-+All+Day+Eatery/@37.9633634,23.721076,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd45fe326491:0xce90e826092a64b0!8m2!3d37.9633634!4d23.721076!16s%2Fg%2F11sq3hlyn6?entry=ttu&g_ep=EgoyMDI0MTAwNS4yIKXMDSoASAFQAw%3D%3D",
+        "lat": 37.9633634,
+        "lng": 23.721076,
+        "page": 17
+    },
+    {
+        "name": "(Διευθ. Αναστασίου Τσόχα 27)",
+        "url": "https://www.google.com/maps/place/Balthazar/@37.9854485,23.7565156,17.75z/data=!4m6!3m5!1s0x14a1bd536f8f0d63:0x2caf46d7f71df5ca!8m2!3d37.9858334!4d23.7562225!16s%2Fg%2F1tv40mvw?entry=ttu&g_ep=EgoyMDI0MTAwNS4yIKXMDSoASAFQAw%3D%3D",
+        "lat": 37.9854485,
+        "lng": 23.7565156,
+        "page": 17
+    },
+    {
+        "name": "(Διευθ. Σκουλενίου 1, Αθήνα 105 61)",
+        "url": "https://www.google.com/maps/place/Dopios/@37.979158,23.729896,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd3b47f0f2b1:0xcf2f2da32df5fb13!8m2!3d37.979158!4d23.729896!16s%2Fg%2F1thv1vz2?entry=ttu&g_ep=EgoyMDI0MTAwNS4yIKXMDSoASAFQAw%3D%3D",
+        "lat": 37.979158,
+        "lng": 23.729896,
+        "page": 17
+    },
+    {
+        "name": "(Διευθ. Χάρητος 43, Αθήνα)",
+        "url": "https://www.google.com/maps/place/Feeling+Tipsy/@37.9788102,23.7451488,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bd002f748da7:0xa99629357889d360!8m2!3d37.9788102!4d23.7451488!16s%2Fg%2F11y4p79m_c?entry=ttu&g_ep=EgoyMDI0MTAwNS4yIKXMDSoASAFQAw%3D%3D",
+        "lat": 37.9788102,
+        "lng": 23.7451488,
+        "page": 17
+    },
+    {
+        "name": "(Διευθ. Λουκιανού 6, Αθήνα)",
+        "url": "https://www.google.com/maps/place/Rock+n+Roll/@37.9763889,23.735412,15z/data=!4m10!1m2!2m1!1srock+n+roll+athens!3m6!1s0x14a1bd46bfa615cd:0x4dcddbee5ed8ba34!8m2!3d37.9763889!4d23.7441667!15sChJyb2NrIG4gcm9sbCBhdGhlbnNaFCIScm9jayBuIHJvbGwgYXRoZW5zkgEDYmFy4AEA!16s%2Fg%2F1264k4jjx?entry=ttu&g_ep=EgoyMDI0MTAwNS4yIKXMDSoASAFQAw%3D%3D",
+        "lat": 37.9763889,
+        "lng": 23.735412,
+        "page": 17
+    }
+]

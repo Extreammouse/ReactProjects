@@ -1,0 +1,614 @@
+[
+  {
+    "name_en": "Falafeleria",
+    "category": "veggie",
+    "address": "25ης Μαρτίου 14, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "HANDWICH",
+    "category": "veggie",
+    "address": "Πλ. Αγίου Γεωργίου Ροτόντα 3, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "OMG in SKG",
+    "category": "veggie",
+    "address": "Eπισκόπου κίτρους Νικολάου, 1, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Roots",
+    "category": "veggie",
+    "address": "Μπαλανου 4, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Tarantoúla",
+    "category": "veggie",
+    "address": "Ολύμπου 127, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Vegan Lab",
+    "category": "veggie",
+    "address": "25ης Μαρτίου 25, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Avenue - Modern Cuisine",
+    "category": "vegan_friendly",
+    "address": "Μεγάλου Αλεξάνδρου 6, Μακεδονία palace, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Basilico",
+    "category": "vegan_friendly",
+    "address": "Λεωφ. Νίκης 49, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Boheme",
+    "category": "vegan_friendly",
+    "address": "Λεωφ. Γεωργικής Σχολής, Πυλαία, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Brothers in law",
+    "category": "vegan_friendly",
+    "address": "Παύλου Μελά 30 και Λεωφ. Βασιλίσσης Όλγας, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Canteen All day Bar Restaurant",
+    "category": "vegan_friendly",
+    "address": "Δημητρίου Γούναρη 7, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Clochard",
+    "category": "vegan_friendly",
+    "address": "Κομνηνών 10- Μητροπόλεως 23, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Duck",
+    "category": "vegan_friendly",
+    "address": "Χάλκης 13, Πυλαία, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Extravaganza",
+    "category": "vegan_friendly",
+    "address": "Επισκόπου Αμβροσίου 8, Στοά Πτολεμαίων 29, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Falafel Taste Middle East",
+    "category": "vegan_friendly",
+    "address": "Μητροπόλεως 106 & Ρωμανού, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Feyrouz SKG",
+    "category": "vegan_friendly",
+    "address": "Μητροπόλεως 125, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "H Νταγκάρα",
+    "category": "vegan_friendly",
+    "address": "Αρμενόπουλου 26, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "kai•ros",
+    "category": "vegan_friendly",
+    "address": "Βενιζέλου 1 Πανόραμα, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Kazaviti Thessaloniki",
+    "category": "vegan_friendly",
+    "address": "Κατούνη 9, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Kitchen Bar",
+    "category": "vegan_friendly",
+    "address": "Αποθήκη Β2 Α' Προβλήτα Λιμένα, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Koru inspired cuisine",
+    "category": "vegan_friendly",
+    "address": "Ολύμπου 15, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Kritamos Meze-Bar",
+    "category": "vegan_friendly",
+    "address": "Τυρολοης 38, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "L Albero",
+    "category": "vegan_friendly",
+    "address": "Φιλίππου 17, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Marrone Restaurant",
+    "category": "vegan_friendly",
+    "address": "Θεμιστοκλή Σοφούλη 111, Καλαμαρία, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Merry Berry",
+    "category": "vegan_friendly",
+    "address": "Δημητρίου Γούναρη 5, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Menu με…νου",
+    "category": "vegan_friendly",
+    "address": "Αλεξάνδρου Παπαναστασίου, Δ 87, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Ovál",
+    "category": "vegan_friendly",
+    "address": "Φιλικής εταιρίας 1, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Padella",
+    "category": "vegan_friendly",
+    "address": "25^{ης} Μαρτίου 13, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Pepper & Backroom",
+    "category": "vegan_friendly",
+    "address": "Λεωφ.Νίκης 55, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Rediviva cucina povera",
+    "category": "vegan_friendly",
+    "address": "Αλεξάνδρας Παπαδοπούλου 70, Τσινάρι, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Rosticceria di Salonicco",
+    "category": "vegan_friendly",
+    "address": "Αρμενοπούλου 27, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Rubik’s Superfood & Coffee",
+    "category": "vegan_friendly",
+    "address": "Γεωργίου Θεοχάρη 5-7, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "SHARK bar",
+    "category": "vegan_friendly",
+    "address": "Αργοναυτών 2, Καλαμαριά, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Ακαδημία art restaurant",
+    "category": "vegan_friendly",
+    "address": "Αγίου Μηνά 3, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Άκρατος οίνος",
+    "category": "vegan_friendly",
+    "address": "Κατούνη 11, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "ΑνφανΓκατέ",
+    "category": "vegan_friendly",
+    "address": "Τελόγλειο, Αγίου Δημητρίου 159Α, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Απέναντι από τα Κάστρα",
+    "category": "vegan_friendly",
+    "address": "Επταπυργίου 163, Συκιές, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Αργοφαγείο",
+    "category": "vegan_friendly",
+    "address": "Απελλού 6, πλατεία Ναυαρίνου, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Άσπρο Δέντρο",
+    "category": "vegan_friendly",
+    "address": "Ολύμπου 5, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Βρεγμένη Γάτα",
+    "category": "vegan_friendly",
+    "address": "Απόλλωνος 4, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Εμπορικόν",
+    "category": "vegan_friendly",
+    "address": "Αιγαίου 2, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Έργον Αγορά",
+    "category": "vegan_friendly",
+    "address": "Παύλου Μελά 42, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Έργον Αγορά (East)",
+    "category": "vegan_friendly",
+    "address": "Γεωργικής Σχολής 50, Πυλαία, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Ζύθος λαδάδικα",
+    "category": "vegan_friendly",
+    "address": "Κατούνη 5, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Ζύθος ντορέ",
+    "category": "vegan_friendly",
+    "address": "Στρατηγού Τσιρογιάννη 9, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Η Ρούγα",
+    "category": "vegan_friendly",
+    "address": "Καρύπη 28, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Κάνουλα",
+    "category": "vegan_friendly",
+    "address": "Τάσκου Παπαγεωργίου 4, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Κιβωτός των Γεύσεων",
+    "category": "vegan_friendly",
+    "address": "Πατριάρχου Ιωακείμ 26, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Κιτς Και Σε Έφαγα",
+    "category": "vegan_friendly",
+    "address": "Ολύμπου 89, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Λούπινο",
+    "category": "vegan_friendly",
+    "address": "Κατούνη 4, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Μαιτρ & Μαργαρίτα",
+    "category": "vegan_friendly",
+    "address": "Φράγκων 3, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Μαμαλούκα",
+    "category": "vegan_friendly",
+    "address": "Ίωνος Δραγούμη 3, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Μεζέ Μεζέ",
+    "category": "vegan_friendly",
+    "address": "Κων/νου Καραμανλή 2, Κορδελιό, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Μπακαλ",
+    "category": "vegan_friendly",
+    "address": "Καποδιστρίου 9, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Νεγροπόντε",
+    "category": "vegan_friendly",
+    "address": "Κατούνη 21, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Νικηφόρος",
+    "category": "vegan_friendly",
+    "address": "Θερμαϊκού 23, Καλαμαριά, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Ο Λουτρος",
+    "category": "vegan_friendly",
+    "address": "Ελ. Βενιζέλου 56, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Όλυμπος Νάουσα",
+    "category": "vegan_friendly",
+    "address": "Λεωφ. Νίκης 5, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Πόρτα ανοιχτή",
+    "category": "vegan_friendly",
+    "address": "Κολοκοτρώνη 13, Σταυρούπολη, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Σέμπρικο",
+    "category": "vegan_friendly",
+    "address": "Φράγκων 2, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Τα Τρία Γουρουνάκια",
+    "category": "vegan_friendly",
+    "address": "Καποδιστρίου 7, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Το βαρύ πεπόνι",
+    "category": "vegan_friendly",
+    "address": "Απέλλου 4, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Το Ελληνικό",
+    "category": "vegan_friendly",
+    "address": "Καλλαρη 9, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Το μανιτάρι",
+    "category": "vegan_friendly",
+    "address": "Θεμιστοκλή Σοφούλη 57, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Τοίχο Τοίχο",
+    "category": "vegan_friendly",
+    "address": "Στεργίου Πολυδώρου 1, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Χάλαρο",
+    "category": "vegan_friendly",
+    "address": "Θεμιστοκλή Σοφούλη 71, Καλαμαριά, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Χαρούπι",
+    "category": "vegan_friendly",
+    "address": "Δόξης 4, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  },
+  {
+    "name_en": "Agora ouzeri",
+    "category": "vegan_friendly",
+    "address": "Καποδιστρίου, Greece",
+    "city": "Thessaloniki",
+    "lat": null,
+    "lng": null,
+    "geocode_error": true
+  }
+]
